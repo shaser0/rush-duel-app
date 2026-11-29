@@ -3380,7 +3380,7 @@
     "password": null,
     "is_legend": false,
     "title": "Aitsu",
-    "_wiki_ts": "2026-11-03T07:14:43Z",
+    "_wiki_ts": "2026-11-29T03:03:27Z",
     "card_schema_version": 2,
     "raw_name_en": "Aitsu (Rush Duel)"
   },
@@ -10207,6 +10207,11 @@
         "code": "RD/KP17-KR065",
         "name": "Burst Rex of Awakening",
         "rarity": "Rare, Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR018",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "20362",
@@ -10214,7 +10219,7 @@
     "password": null,
     "is_legend": false,
     "title": "Auspicious Arrival of Divine Doubt",
-    "_wiki_ts": "2024-12-05T17:41:35Z",
+    "_wiki_ts": "2026-11-25T15:14:15Z",
     "card_schema_version": 2,
     "raw_name_en": "Auspicious Arrival of Divine Doubt"
   },
@@ -27159,13 +27164,19 @@
         "rarity": "Normal Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/EV10-KR014",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23422",
     "archseries": [],
     "password": null,
     "is_legend": true,
     "title": "Command Knight",
-    "_wiki_ts": "2026-07-09T20:20:51Z",
+    "_wiki_ts": "2026-11-25T15:03:57Z",
     "card_schema_version": 2,
     "raw_name_en": "Command Knight (Rush Duel)"
   },
@@ -31519,13 +31530,19 @@
         "rarity": "Normal Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/EV10-KR015",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23807",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Crystal Seer",
-    "_wiki_ts": "2026-10-18T14:11:53Z",
+    "_wiki_ts": "2026-11-25T15:06:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Crystal Seer (Rush Duel)"
   },
@@ -53026,6 +53043,11 @@
         "code": "RD/KP19-KR065",
         "name": "Salamandeus of Scorching",
         "rarity": "Super Rare, Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR013",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "21016",
@@ -53035,7 +53057,7 @@
     "password": null,
     "is_legend": true,
     "title": "Elemental HERO Prisma",
-    "_wiki_ts": "2026-11-22T12:51:50Z",
+    "_wiki_ts": "2026-11-25T15:01:13Z",
     "card_schema_version": 2,
     "raw_name_en": "Elemental HERO Prisma (Rush Duel)"
   },
@@ -56452,6 +56474,48 @@
     "_wiki_ts": "2025-05-16T07:17:12Z",
     "card_schema_version": 2,
     "raw_name_en": "Evasive Chaos Ninsect Sasumata Kabuto"
+  },
+  {
+    "name_ja": "心の灯り",
+    "name_ja_romaji": "Ebā Pātonā",
+    "attribute": null,
+    "types": null,
+    "card_type": "Spell",
+    "property": "Ritual",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "You have a card in your Field Zone or a Field Spell Card in your Graveyard.",
+    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters from your opponent's Graveyard into the Deck as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "EverPartner-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Moonforce"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ever Partner",
+    "_wiki_ts": "2026-11-20T14:02:13Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ever Partner"
   },
   {
     "name_ja": "なほいとをかしひなひめ",
@@ -60919,6 +60983,11 @@
         "code": "RD/AP03-KR038",
         "name": "Advance Pack: Union Base",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/EV10-KR008",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "17013",
@@ -60928,7 +60997,7 @@
     "password": null,
     "is_legend": false,
     "title": "Feverous Spirit Stadium",
-    "_wiki_ts": "2026-11-03T07:14:29Z",
+    "_wiki_ts": "2026-11-25T14:39:31Z",
     "card_schema_version": 2,
     "raw_name_en": "Feverous Spirit Stadium"
   },
@@ -61849,13 +61918,19 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/EV10-KR011",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "19267",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Fireyarou",
-    "_wiki_ts": "2025-05-11T08:33:35Z",
+    "_wiki_ts": "2026-11-25T14:51:52Z",
     "card_schema_version": 2,
     "raw_name_en": "Fireyarou (Rush Duel)"
   },
@@ -69311,6 +69386,11 @@
         "code": "RD/LGP2-KR075",
         "name": "Neo Legend Awakening Pack",
         "rarity": "Super Rare, Ultra Parallel Rare"
+      },
+      {
+        "code": "RD/EV10-KR009",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "20879",
@@ -69318,7 +69398,7 @@
     "password": null,
     "is_legend": true,
     "title": "Giant Trunade",
-    "_wiki_ts": "2025-01-17T11:29:21Z",
+    "_wiki_ts": "2026-11-25T14:45:06Z",
     "card_schema_version": 2,
     "raw_name_en": "Giant Trunade (Rush Duel)"
   },
@@ -69952,7 +70032,7 @@
   },
   {
     "name_ja": "ゴブリン突撃部隊",
-    "name_ja_romaji": "Goburin Totsugeki Butai",
+    "name_ja_romaji": "Goburin Totsugekibutai",
     "attribute": "EARTH",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -72689,7 +72769,7 @@
     "def": 2500,
     "maximum_atk": null,
     "materials": null,
-    "condition": "You can Special Summon this card from your hand face-up to your field by sending 1 \"Petit Moth\" from your field to the Graveyard.",
+    "condition": "You can Special Summon this card from your hand face-up to your field by sending 1 face-up \"Petit Moth\" from your field to the Graveyard.",
     "effect_types": null,
     "requirement": "None",
     "effect": "None",
@@ -72721,7 +72801,7 @@
     "password": null,
     "is_legend": false,
     "title": "Great Moth",
-    "_wiki_ts": "2026-04-22T10:12:46Z",
+    "_wiki_ts": "2026-11-22T13:08:53Z",
     "card_schema_version": 2,
     "raw_name_en": "Great Moth (Rush Duel)"
   },
@@ -92571,13 +92651,19 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/EV10-KR006",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
+      }
+    ],
     "database_id": "23429",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Leng Ling",
-    "_wiki_ts": "2026-10-20T16:37:43Z",
+    "_wiki_ts": "2026-11-25T14:33:33Z",
     "card_schema_version": 2,
     "raw_name_en": "Leng Ling (Rush Duel)"
   },
@@ -93305,6 +93391,11 @@
         "code": "RD/KP25-KR015",
         "name": "Rising of the Aurora",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/EV10-KR004",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "23212",
@@ -93314,7 +93405,7 @@
     "password": null,
     "is_legend": false,
     "title": "Lightclad Dragon - Llates",
-    "_wiki_ts": "2026-09-29T06:54:29Z",
+    "_wiki_ts": "2026-11-25T14:26:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Lightclad Dragon - Llates"
   },
@@ -105798,6 +105889,11 @@
         "code": "RD/SBD0-KR001",
         "name": "Strongest Battle Deck +1 Bonus Card",
         "rarity": "Super Parallel Rare, Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR012",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "16764",
@@ -105805,7 +105901,7 @@
     "password": null,
     "is_legend": true,
     "title": "Millennium Shield",
-    "_wiki_ts": "2025-01-30T18:51:11Z",
+    "_wiki_ts": "2026-11-25T14:57:17Z",
     "card_schema_version": 2,
     "raw_name_en": "Millennium Shield (Rush Duel)"
   },
@@ -106727,13 +106823,57 @@
       }
     ],
     "database_id": "16116",
-    "archseries": [],
+    "archseries": [
+      "Mokey Mokey"
+    ],
     "password": null,
     "is_legend": false,
     "title": "Mokey Mokey",
-    "_wiki_ts": "2026-10-13T20:49:45Z",
+    "_wiki_ts": "2026-11-27T16:04:02Z",
     "card_schema_version": 2,
     "raw_name_en": "Mokey Mokey (Rush Duel)"
+  },
+  {
+    "name_ja": "キング・もけもけ",
+    "name_ja_romaji": "Kingu Mokemoke",
+    "attribute": "LIGHT",
+    "types": "Fairy / Fusion / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 6,
+    "atk": 300,
+    "def": 100,
+    "maximum_atk": null,
+    "materials": "\"Mokey Mokey\" + \"Mokey Mokey\" + \"Mokey Mokey\"",
+    "condition": null,
+    "effect_types": null,
+    "requirement": "Send this face-up card from your field to the Graveyard.",
+    "effect": "Special Summon up to 3 \"Mokey Mokey\" from your Graveyard face-up to your field. This turn, you cannot activate the effect of \"Mokey Mokey King\".",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "MokeyMokeyKing-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Mokey Mokey"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Mokey Mokey King",
+    "_wiki_ts": "2026-11-27T16:03:37Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Mokey Mokey King (Rush Duel)"
   },
   {
     "name_ja": "軟体竜オウムガイラス",
@@ -113692,6 +113832,11 @@
         "code": "RD/MRP2-KR061",
         "name": "Megaroad Pack 2",
         "rarity": "Super Rare"
+      },
+      {
+        "code": "RD/EV10-KR005",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "19580",
@@ -113701,7 +113846,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ordoll the Adorable Star",
-    "_wiki_ts": "2025-11-07T20:49:45Z",
+    "_wiki_ts": "2026-11-25T14:30:00Z",
     "card_schema_version": 2,
     "raw_name_en": "Ordoll the Adorable Star"
   },
@@ -115373,13 +115518,19 @@
         "rarity": "Normal Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/EV10-KR016",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23183",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Pair Cycroid",
-    "_wiki_ts": "2026-05-14T20:11:14Z",
+    "_wiki_ts": "2026-11-25T15:09:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Pair Cycroid (Rush Duel)"
   },
@@ -117381,6 +117532,11 @@
         "code": "RD/KP18-KR054",
         "name": "Dark Matter of Phantoms",
         "rarity": "Super Rare, Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR017",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "20663",
@@ -117388,7 +117544,7 @@
     "password": null,
     "is_legend": false,
     "title": "Phantasmal Triangular Scale",
-    "_wiki_ts": "2026-10-20T16:41:05Z",
+    "_wiki_ts": "2026-11-25T15:12:01Z",
     "card_schema_version": 2,
     "raw_name_en": "Phantasmal Triangular Scale"
   },
@@ -131525,6 +131681,11 @@
         "code": "RD/AP01-KR072",
         "name": "Advance Pack: Devil's Ceremony",
         "rarity": "Over Rush Rare"
+      },
+      {
+        "code": "RD/EV10-KR001",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Secret Rare (Special Blue Version)"
       }
     ],
     "database_id": "21879",
@@ -131532,7 +131693,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ritche of Hope",
-    "_wiki_ts": "2026-07-22T15:49:11Z",
+    "_wiki_ts": "2026-11-25T14:18:19Z",
     "card_schema_version": 2,
     "raw_name_en": "Ritche of Hope"
   },
@@ -132594,7 +132755,7 @@
   },
   {
     "name_ja": "機械軍曹",
-    "name_ja_romaji": "Kikai Gunsō",
+    "name_ja_romaji": "Kikaigunsō",
     "attribute": "FIRE",
     "types": "Machine / Normal",
     "card_type": null,
@@ -134581,6 +134742,11 @@
         "code": "RD/HC01-KR002",
         "name": "High-Grade Collection",
         "rarity": "Over Rush Rare"
+      },
+      {
+        "code": "RD/EV10-KR003",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "15441",
@@ -134590,7 +134756,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Heavy Metal",
-    "_wiki_ts": "2026-06-29T22:31:11Z",
+    "_wiki_ts": "2026-11-25T14:22:58Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Heavy Metal"
   },
@@ -135648,6 +135814,11 @@
         "code": "RD/KP22-KR064",
         "name": "OuTerverSe of Terror",
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      },
+      {
+        "code": "RD/EV10-KR019",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "22040",
@@ -135655,7 +135826,7 @@
     "password": null,
     "is_legend": false,
     "title": "Sacred Tower in Collapse",
-    "_wiki_ts": "2026-08-20T20:10:20Z",
+    "_wiki_ts": "2026-11-25T15:17:05Z",
     "card_schema_version": 2,
     "raw_name_en": "Sacred Tower in Collapse"
   },
@@ -142438,6 +142609,11 @@
         "code": "RD/5TH1-KR141",
         "name": "5th Anniversary Pack",
         "rarity": "Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR010",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "20151",
@@ -142445,7 +142621,7 @@
     "password": null,
     "is_legend": false,
     "title": "Shiny Shady",
-    "_wiki_ts": "2026-06-29T22:37:11Z",
+    "_wiki_ts": "2026-11-25T14:48:05Z",
     "card_schema_version": 2,
     "raw_name_en": "Shiny Shady"
   },
@@ -145783,7 +145959,7 @@
     "password": null,
     "is_legend": false,
     "title": "Soitsu",
-    "_wiki_ts": "2026-11-03T07:14:47Z",
+    "_wiki_ts": "2026-11-29T03:03:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Soitsu (Rush Duel)"
   },
@@ -159692,6 +159868,55 @@
     "raw_name_en": "Thunderbeetle Storm"
   },
   {
+    "name_ja": "雷鳴のサンダーボールド",
+    "name_ja_romaji": "Raimei no Sandābōrudo",
+    "name_ko": "뇌명의 썬더볼드",
+    "attribute": "FIRE",
+    "types": "Thunder / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 7,
+    "atk": 2300,
+    "def": 1900,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "During the turn you Normal Summoned this card.",
+    "effect": "Special Summon 1 Level 7 LIGHT Attribute Winged Beast Type monster from your Graveyard face-up to your field. Then, you can make up to 3 face-up monsters on your opponent's field become LIGHT Attribute until the end of this turn.",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "ThunderboldofResonantThunder-RDMRP2-JP-R.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/MRP2-JP002",
+        "name": "Megaroad Pack 2",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
+    "sets_kr": [
+      {
+        "code": "RD/MRP2-KR002",
+        "name": "Megaroad Pack 2",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
+    "database_id": "19544",
+    "archseries": [
+      "Lightning Voltcondor"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Thunderbold of Resonant Thunder",
+    "_wiki_ts": "2026-11-24T09:09:44Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Thunderbold of Resonant Thunder"
+  },
+  {
     "name_ja": "火雷神サンダーボールド",
     "name_ja_romaji": "Hiraishin Sandābōrudo",
     "name_ko": "화뢰신 썬더볼드",
@@ -159753,55 +159978,6 @@
     "_wiki_ts": "2025-07-24T15:01:13Z",
     "card_schema_version": 2,
     "raw_name_en": "Thunderbold, the Blazing Thunder"
-  },
-  {
-    "name_ja": "雷鳴のサンダーボールド",
-    "name_ja_romaji": "Raimei no Sandābōrudo",
-    "name_ko": "뇌명의 썬더볼드",
-    "attribute": "FIRE",
-    "types": "Thunder / Effect",
-    "card_type": null,
-    "property": null,
-    "level": 7,
-    "atk": 2300,
-    "def": 1900,
-    "maximum_atk": null,
-    "materials": null,
-    "condition": null,
-    "effect_types": null,
-    "requirement": "During the turn you Normal Summoned this card.",
-    "effect": "Special Summon 1 Level 7 LIGHT Attribute Winged Beast Type monster from your Graveyard face-up to your field. Then, you can make up to 3 face-up monsters on your opponent's field become LIGHT Attribute until the end of this turn.",
-    "flavor_text": null,
-    "images": [
-      {
-        "artwork": 1,
-        "file": "ThunderboldtheEchoingThunder-RDMRP2-JP-R.png"
-      }
-    ],
-    "sets_jp": [
-      {
-        "code": "RD/MRP2-JP002",
-        "name": "Megaroad Pack 2",
-        "rarity": "Rare, Secret Rare"
-      }
-    ],
-    "sets_kr": [
-      {
-        "code": "RD/MRP2-KR002",
-        "name": "Megaroad Pack 2",
-        "rarity": "Rare, Secret Rare"
-      }
-    ],
-    "database_id": "19544",
-    "archseries": [
-      "Lightning Voltcondor"
-    ],
-    "password": null,
-    "is_legend": false,
-    "title": "Thunderbold, the Echoing Thunder",
-    "_wiki_ts": "2025-04-16T03:50:26Z",
-    "card_schema_version": 2,
-    "raw_name_en": "Thunderbold, the Echoing Thunder"
   },
   {
     "name_ja": "タイドライド・ブルーフィン",
@@ -160561,6 +160737,11 @@
         "code": "RD/5TH1-KR024",
         "name": "5th Anniversary Pack",
         "rarity": "Ultra Parallel Rare, Over Rush Rare"
+      },
+      {
+        "code": "RD/EV10-KR002",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Secret Rare (Special Blue Version)"
       }
     ],
     "database_id": "18645",
@@ -160568,7 +160749,7 @@
     "password": null,
     "is_legend": false,
     "title": "Traditional Tax",
-    "_wiki_ts": "2026-10-10T15:12:03Z",
+    "_wiki_ts": "2026-11-25T14:20:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Traditional Tax"
   },
@@ -162168,6 +162349,11 @@
         "code": "RD/KP19-KR063",
         "name": "Salamandeus of Scorching",
         "rarity": "Super Rare, Secret Rare"
+      },
+      {
+        "code": "RD/EV10-KR020",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common"
       }
     ],
     "database_id": "21014",
@@ -162175,7 +162361,7 @@
     "password": null,
     "is_legend": true,
     "title": "Treacherous Trap Hole",
-    "_wiki_ts": "2026-10-20T22:22:07Z",
+    "_wiki_ts": "2026-11-25T15:19:09Z",
     "card_schema_version": 2,
     "raw_name_en": "Treacherous Trap Hole (Rush Duel)"
   },
@@ -163525,6 +163711,11 @@
         "code": "RD/MRP2-KR074",
         "name": "Megaroad Pack 2",
         "rarity": "Rare"
+      },
+      {
+        "code": "RD/EV10-KR007",
+        "name": "Event Pack 2026 Vol.2",
+        "rarity": "Common, Secret Rare"
       }
     ],
     "database_id": "19592",
@@ -163534,7 +163725,7 @@
     "password": null,
     "is_legend": false,
     "title": "True Beast Gear King Liogon",
-    "_wiki_ts": "2024-12-06T10:44:34Z",
+    "_wiki_ts": "2026-11-25T14:36:19Z",
     "card_schema_version": 2,
     "raw_name_en": "True Beast Gear King Liogon"
   },
@@ -167324,6 +167515,132 @@
     "_wiki_ts": "2026-07-05T18:48:02Z",
     "card_schema_version": 2,
     "raw_name_en": "Valstorm the Skullcrag King"
+  },
+  {
+    "name_ja": "ヴァンパイアジェネシス",
+    "name_ja_romaji": "Vanpaia Jeneshisu",
+    "attribute": "DARK",
+    "types": "Zombie / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 8,
+    "atk": 3000,
+    "def": 2100,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": "You can Special Summon this card from your hand face-up to your field by sending 1 face-up \"Vampire Lord\" from your field to the Graveyard.",
+    "effect_types": null,
+    "requirement": "You have a card in your hand.",
+    "effect": "Special Summon 1 Zombie Type monster from your Graveyard face-up to your field. Then, send 1 card from your hand to the Graveyard. This turn, you cannot activate the effect of \"Vampire Genesis\".",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "VampireGenesis-RDKP28-JP-OP.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP021",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": "Common"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Vampire"
+    ],
+    "password": null,
+    "is_legend": true,
+    "title": "Vampire Genesis",
+    "_wiki_ts": "2026-11-22T19:00:04Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Vampire Genesis (Rush Duel)"
+  },
+  {
+    "name_ja": "ヴァンパイア・レディ",
+    "name_ja_romaji": "Vanpaia Redi",
+    "attribute": "DARK",
+    "types": "Zombie / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 4,
+    "atk": 1600,
+    "def": 1600,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "None",
+    "effect": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck.",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "VampireLady-RDKP28-JP-OP.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP067",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": "Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Vampire"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Vampire Lady",
+    "_wiki_ts": "2026-11-22T19:11:48Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Vampire Lady (Rush Duel)"
+  },
+  {
+    "name_ja": "ヴァンパイア・ロード",
+    "name_ja_romaji": "Vanpaia Rōdo",
+    "attribute": "DARK",
+    "types": "Zombie / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 5,
+    "atk": 2000,
+    "def": 1500,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "None",
+    "effect": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of the Draw Phase of your next turn, you can Special Summon 1 \"Vampire Lord\" from your Graveyard face-up to your field.",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "VampireLord-RDKP28-JP-OP.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP019",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": "Ultra Rare, Over Rush Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Vampire"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Vampire Lord",
+    "_wiki_ts": "2026-11-22T18:20:27Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Vampire Lord (Rush Duel)"
   },
   {
     "name_ja": "電獅子バンデ",
@@ -178537,173 +178854,5 @@
     "_wiki_ts": "2026-05-02T16:42:43Z",
     "card_schema_version": 2,
     "raw_name_en": "Zuse the Wisdom Vassal"
-  },
-  {
-    "name_ja": "心の灯り",
-    "name_ja_romaji": "Ebā Pātonā",
-    "attribute": null,
-    "types": null,
-    "card_type": "Spell",
-    "property": "Ritual",
-    "level": null,
-    "atk": null,
-    "def": null,
-    "maximum_atk": null,
-    "materials": null,
-    "condition": null,
-    "effect_types": null,
-    "requirement": "You have a card in your Field Zone or a Field Spell Card in your Graveyard.",
-    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters from your opponent's Graveyard into the Deck as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
-    "flavor_text": null,
-    "images": [
-      {
-        "artwork": 1,
-        "file": "EverPartner-OW.png"
-      }
-    ],
-    "sets_jp": [
-      {
-        "code": "RD/KP28-JP0??",
-        "name": "Shaman Bandit of the Ensemble",
-        "rarity": ""
-      }
-    ],
-    "sets_kr": [],
-    "database_id": null,
-    "archseries": [
-      "Moonforce"
-    ],
-    "password": null,
-    "is_legend": false,
-    "title": "Ever Partner",
-    "_wiki_ts": "2026-11-20T14:02:13Z",
-    "card_schema_version": 2,
-    "raw_name_en": "Ever Partner"
-  },
-  {
-    "name_ja": "ヴァンパイアジェネシス",
-    "name_ja_romaji": "Vanpaia Jeneshisu",
-    "attribute": "DARK",
-    "types": "Zombie / Effect",
-    "card_type": null,
-    "property": null,
-    "level": 8,
-    "atk": 3000,
-    "def": 2100,
-    "maximum_atk": null,
-    "materials": null,
-    "condition": "You can Special Summon this card from your hand face-up to your field by sending 1 face-up \"Vampire Lord\" from your field to the Graveyard.",
-    "effect_types": null,
-    "requirement": "You have a card in your hand.",
-    "effect": "Special Summon 1 Zombie Type monster from your Graveyard face-up to your field. Then, send 1 card from your hand to the Graveyard. This turn, you cannot activate the effect of \"Vampire Genesis\".",
-    "flavor_text": null,
-    "images": [
-      {
-        "artwork": 1,
-        "file": "VampireGenesis-RDKP28-JP-OP.png"
-      }
-    ],
-    "sets_jp": [
-      {
-        "code": "RD/KP28-JP021",
-        "name": "Shaman Bandit of the Ensemble",
-        "rarity": "Common"
-      }
-    ],
-    "sets_kr": [],
-    "database_id": null,
-    "archseries": [
-      "Vampire"
-    ],
-    "password": null,
-    "is_legend": true,
-    "title": "Vampire Genesis",
-    "_wiki_ts": "2026-11-22T12:41:17Z",
-    "card_schema_version": 2,
-    "raw_name_en": "Vampire Genesis (Rush Duel)"
-  },
-  {
-    "name_ja": "ヴァンパイア・レディ",
-    "name_ja_romaji": "Vanpaia Redi",
-    "attribute": "DARK",
-    "types": "Zombie / Effect",
-    "card_type": null,
-    "property": null,
-    "level": 4,
-    "atk": 1600,
-    "def": 1600,
-    "maximum_atk": null,
-    "materials": null,
-    "condition": null,
-    "effect_types": null,
-    "requirement": "None",
-    "effect": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck.",
-    "flavor_text": null,
-    "images": [
-      {
-        "artwork": 1,
-        "file": "VampireLady-RDKP28-JP-OP.png"
-      }
-    ],
-    "sets_jp": [
-      {
-        "code": "RD/KP28-JP067",
-        "name": "Shaman Bandit of the Ensemble",
-        "rarity": "Rare"
-      }
-    ],
-    "sets_kr": [],
-    "database_id": null,
-    "archseries": [
-      "Vampire"
-    ],
-    "password": null,
-    "is_legend": false,
-    "title": "Vampire Lady",
-    "_wiki_ts": "2026-11-22T12:33:35Z",
-    "card_schema_version": 2,
-    "raw_name_en": "Vampire Lady (Rush Duel)"
-  },
-  {
-    "name_ja": "ヴァンパイア・ロード",
-    "name_ja_romaji": "Vanpaia Rōdo",
-    "attribute": "DARK",
-    "types": "Zombie / Effect",
-    "card_type": null,
-    "property": null,
-    "level": 5,
-    "atk": 2000,
-    "def": 1500,
-    "maximum_atk": null,
-    "materials": null,
-    "condition": null,
-    "effect_types": null,
-    "requirement": "None",
-    "effect": "Send the top card of either player's Deck to the Graveyard. Then, you can place that card on top of the owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of the Draw Phase of your next turn, you can Special Summon 1 \"Vampire Lord\" from your Graveyard face-up to your field.",
-    "flavor_text": null,
-    "images": [
-      {
-        "artwork": 1,
-        "file": "VampireLord-RDKP28-JP-OP.png"
-      }
-    ],
-    "sets_jp": [
-      {
-        "code": "RD/KP28-JP019",
-        "name": "Shaman Bandit of the Ensemble",
-        "rarity": "Ultra Rare, Over Rush Rare"
-      }
-    ],
-    "sets_kr": [],
-    "database_id": null,
-    "archseries": [
-      "Vampire"
-    ],
-    "password": null,
-    "is_legend": false,
-    "title": "Vampire Lord",
-    "_wiki_ts": "2026-11-22T12:34:34Z",
-    "card_schema_version": 2,
-    "raw_name_en": "Vampire Lord (Rush Duel)"
   }
 ]

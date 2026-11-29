@@ -6024,5 +6024,8 @@
     "coverImage": "RDP013-PromoJP.png",
     "cardsPerPack": null,
     "declaredSize": null
+  },
+  "Event Pack 2026 Vol.2": {
+    "krOnly": true
   }
 }
