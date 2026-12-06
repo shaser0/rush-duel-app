@@ -6027,5 +6027,12 @@
   },
   "Event Pack 2026 Vol.2": {
     "krOnly": true
+  },
+  "Saikyō Jump February 2027 promotional card": {
+    "releaseDateJP": "January 4, 2027",
+    "packsPerBox": null,
+    "coverImage": "SJMP-2027-2-Cover.png",
+    "cardsPerPack": null,
+    "declaredSize": null
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "files": [
     "cards.json",
     "sets-data.json",
@@ -8,10 +8,10 @@
     "banlist.json"
   ],
   "hashes": {
-    "cards.json": "882479a3110383130bbfaed9641792e85a6b81cd01a7d06ac97031fa2983cd47",
-    "sets-data.json": "69ad70ab49c763cc2713be2608783629388d9c745c9bbc95488ad8e5e0e1209f",
-    "gallery-images.json": "378dcf9f6f5b8c940ae30ae6e5b3c6ea5e5b05686ef88e7b0ccaaa77b8dfcc52",
-    "image-urls.json": "8f25ee84fd22ecac9eaf3a15b239f86e6ca0980a5c12843172e3f9352addeab2",
-    "banlist.json": "a20f634ef116da5c1f7f6ca98cb75773074fb9c869ce06778d810406722c43ad"
+    "cards.json": "fe8c5f36bc23724eeeb4ab23f916bb33d1f679fa44286decb18bbddca219b43f",
+    "sets-data.json": "2ccf38db15b265682eedb88b9007f4d83755ad35df5afce4ac5cbfedf0d78bc3",
+    "gallery-images.json": "46e76a3e9afb2b37b600614df781c9d2a9cd21bde0e9a8286f43f2116a19ba4d",
+    "image-urls.json": "1fe7b6a69ce0f40c0dc2e7c0af40b8f0e01de7bfa5184e6acedf2c6031d2dc5d",
+    "banlist.json": "92fa236cda1258ceeb5d0227ed08a746e13968910204f786e97a5a0d956cf019"
   }
 }

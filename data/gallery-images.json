@@ -922,10 +922,6 @@
     "PlasmaticModelAnotherDocking-RDKP22-JP-R.png",
     "PlasmaticModelAnotherDocking-RDKP22-JP-ScR.png"
   ],
-  "Plasmatic Model Another Rising Lystella": [
-    "PlasmaticModelAnotherRisingLystella-RDKP22-JP-SR.png",
-    "PlasmaticModelAnotherRisingLystella-RDKP22-JP-ScR.png"
-  ],
   "Rabbewel Ivory": [
     "RabbewelIvory-RDKP22-JP-UR.png",
     "RabbewelIvory-RDKP22-JP-ORR-AA.png",
@@ -3093,10 +3089,6 @@
     "MeikaEtraynzetheShadowFlowerFieryFlowerBeauty-RDKP21-JP-ScR-AA.png",
     "MeikaEtraynzetheShadowFlowerFieryFlowerBeauty-RDKP21-JP-ScR.png"
   ],
-  "Plasmatic Model Blau": [
-    "PlasmaticModelBlau-RDKP21-JP-SR.png",
-    "PlasmaticModelBlau-RDKP21-JP-ScR.png"
-  ],
   "Plasmatic Model Docking": [
     "PlasmaticModelDocking-RDKP21-JP-R.png",
     "PlasmaticModelDocking-RDKP21-JP-ScR.png"
@@ -3107,11 +3099,6 @@
     "PlasmaticModelLenoir-RDKP21-JP-ORR.png",
     "PlasmaticModelLenoir-RDKP21-JP-ScR.png"
   ],
-  "Plasmatic Model Lystella": [
-    "PlasmaticModelLystella-RDKP21-JP-SR.png",
-    "PlasmaticModelLystella-RDKP21-JP-ScR-AA.png",
-    "PlasmaticModelLystella-RDKP21-JP-ScR.png"
-  ],
   "Plasmatic Model Open": [
     "PlasmaticModelOpen-RDKP21-JP-SR.png",
     "PlasmaticModelOpen-RDKP21-JP-ScR.png"
@@ -3120,18 +3107,10 @@
     "PlasmaticModelPlay-RDKP21-JP-R.png",
     "PlasmaticModelPlay-RDKP21-JP-ScR.png"
   ],
-  "Plasmatic Model Rising Blau": [
-    "PlasmaticModelRisingBlau-RDKP21-JP-R.png",
-    "PlasmaticModelRisingBlau-RDKP21-JP-ScR.png"
-  ],
   "Plasmatic Model Rising Lenoir": [
     "PlasmaticModelRisingLenoir-RDKP21-JP-UR.png",
     "PlasmaticModelRisingLenoir-RDKP21-JP-ORR.png",
     "PlasmaticModelRisingLenoir-RDKP21-JP-ScR.png"
-  ],
-  "Plasmatic Model Rising Lystella": [
-    "PlasmaticModelRisingLystella-RDKP21-JP-R.png",
-    "PlasmaticModelRisingLystella-RDKP21-JP-ScR.png"
   ],
   "Rurigra the Eternal": [
     "RurigratheEternal-RDKP21-JP-SR.png",
@@ -3245,22 +3224,9 @@
     "DarkGuidingKuriboh-RDSD0E-JP-C.png",
     "DarkGuidingKuriboh-RDSD0E-JP-SR.png"
   ],
-  "Light-Calling Griffore": [
-    "LightCallingGriffore-RDSD0E-JP-C.png",
-    "LightCallingGriffore-RDSD0E-JP-SR.png",
-    "LightCallingGriffore-RDS254-JP-OP.png"
-  ],
   "Magician of Black Chaos": [
     "MagicianofBlackChaos-RDSD0E-JP-UR.png",
     "MagicianofBlackChaos-RDSD0E-JP-ORR.png"
-  ],
-  "Marching Beaver Warrior": [
-    "MarchingBeaverWarrior-RDSD0E-JP-C.png",
-    "MarchingBeaverWarrior-RDSD0E-JP-SR.png"
-  ],
-  "Winged Dragon of Chaos": [
-    "WingedDragonofChaos-RDSD0E-JP-C.png",
-    "WingedDragonofChaos-RDSD0E-JP-SR.png"
   ],
   "Ace Sword Slash": [
     "AceSwordSlash-RDKP23-JP-UR.png",
@@ -3276,10 +3242,6 @@
     "EmetairetheFlameSpirit-RDKP23-JP-ORR-AA.png",
     "EmetairetheFlameSpirit-RDKP23-JP-ORR.png",
     "EmetairetheFlameSpirit-RDKP23-JP-ScR.png"
-  ],
-  "Fadronir the Wicked": [
-    "FadronirtheWicked-RDKP23-JP-SR.png",
-    "FadronirtheWicked-RDKP23-JP-ScR.png"
   ],
   "Gradius' Option": [
     "GradiusOption-RDKP23-JP-R.png",
@@ -4283,12 +4245,6 @@
     "NewStart-RDKP20-JP-ORR.png",
     "NewStart-RDKP20-JP-ScR.png"
   ],
-  "Pliage the Stylish Sacred Shooting Star": [
-    "PliagetheStylishSacredShootingStar-RDKP20-JP-SR.png",
-    "PliagetheStylishSacredShootingStar-RDKP20-JP-ScR.png",
-    "PliagetheStylishSacredShootingStar-RDAP03-JP-C.png",
-    "PliagetheStylishSacredShootingStar-RDAP03-JP-ORR.png"
-  ],
   "Quixotic Love": [
     "QuixoticLove-RDKP20-JP-UR.png",
     "QuixoticLove-RDKP20-JP-ORR.png",
@@ -5262,10 +5218,6 @@
   "Peace Core the Mad Fiend of Despair": [
     "PeaceCoretheMadFiendofDespair-RDORP4-JP-SR.png",
     "PeaceCoretheMadFiendofDespair-RDORP4-JP-ScR.png"
-  ],
-  "Plasmatic Model Another Rising Blau": [
-    "PlasmaticModelAnotherRisingBlau-RDORP4-JP-UR.png",
-    "PlasmaticModelAnotherRisingBlau-RDORP4-JP-ORR.png"
   ],
   "Plasmatic Model Tool Ceto": [
     "PlasmaticModelToolCeto-RDORP4-JP-SR.png",
@@ -6388,12 +6340,6 @@
   "Oneirophrenia Delirium Silbyx": [
     "OneirophreniaDeliriumSilbyx-RDTB02-JP-SR.png",
     "OneirophreniaDeliriumSilbyx-RDTB02-JP-ORR.png"
-  ],
-  "Pliage the Sacred Shooting Star": [
-    "PliagetheSacredShootingStar-RDTB02-JP-SR.png",
-    "PliagetheSacredShootingStar-RDTB02-JP-ORR-AA.png",
-    "PliagetheSacredShootingStar-RDTB02-JP-ORR.png",
-    "PliagetheSacredShootingStar-RDAP03-JP-C.png"
   ],
   "Red-Eyes Jupiter Dragon": [
     "RedEyesJupiterDragon-RDTB02-JP-SR.png",
@@ -7715,9 +7661,6 @@
   "Crossroads of Zera": [
     "CrossroadsofZera-RDKP22-JP-C.png"
   ],
-  "Draco the Hand-Sewn": [
-    "DracotheHandSewn-RDMRP2-JP-R.png"
-  ],
   "Hacking Dragon": [
     "HackingDragon-RDSJMP-JP-NPR.png"
   ],
@@ -8104,10 +8047,6 @@
   "Instant Fusion": [
     "InstantFusion-RDAP03-JP-UR.png"
   ],
-  "Journeying Pliage": [
-    "JourneyingPliage-RDAP03-JP-ORR.png",
-    "JourneyingPliage-RDAP03-JP-UR.png"
-  ],
   "Koitsu": [
     "Koitsu-RDAP03-JP-C.png"
   ],
@@ -8123,14 +8062,6 @@
   "Player C39: Home Run Smasher V": [
     "PlayerC39HomeRunSmasherV-RDAP03-JP-ORR.png",
     "PlayerC39HomeRunSmasherV-RDAP03-JP-UR.png"
-  ],
-  "Pliage's Clustering Stars": [
-    "PliagesClusteringStars-RDAP03-JP-SR.png",
-    "PliagesClusteringStars-RDAP03-JP-ScR.png"
-  ],
-  "Pliage the Star Sanctuary": [
-    "PliagetheStarSanctuary-RDAP03-JP-ORR.png",
-    "PliagetheStarSanctuary-RDAP03-JP-UR.png"
   ],
   "Product Union": [
     "ProductUnion-RDAP03-JP-ScR.png",
@@ -8752,10 +8683,6 @@
     "PhoenixDragoon-RD26S1-JP-SPR.png",
     "PhoenixDragoon-RDSD0A-JP-C.png"
   ],
-  "Legendary Sparkseed": [
-    "LegendarySparkseed-RD26S1-JP-SPR.png",
-    "LegendarySparkseed-RDLGP2-JP-C.png"
-  ],
   "Alchemicalize Orb": [
     "AlchemicalizeOrb-RD26S1-JP-SPR.png",
     "AlchemicalizeOrb-RDKP19-JP-C.png"
@@ -9049,5 +8976,78 @@
   "Thunderbold of Resonant Thunder": [
     "ThunderboldofResonantThunder-RDMRP2-JP-R.png",
     "ThunderboldofResonantThunder-RDMRP2-JP-ScR.png"
+  ],
+  "Draco the Fluffy": [
+    "DracotheHandSewn-RDMRP2-JP-R.png"
+  ],
+  "Wicked Fadrawl": [
+    "FadronirtheWicked-RDKP23-JP-SR.png",
+    "WickedFadrawl-RDKP23-JP-ScR.png"
+  ],
+  "Journeying Priage": [
+    "JourneyingPliage-RDAP03-JP-UR.png",
+    "JourneyingPriage-RDAP03-JP-ORR.png"
+  ],
+  "Legendary Kindling": [
+    "LegendarySparkseed-RD26S1-JP-SPR.png",
+    "LegendaryKindling-RDLGP2-JP-C.png"
+  ],
+  "Griffore the Beckoner of Light": [
+    "LightCallingGriffore-RDSD0E-JP-C.png",
+    "GrifforetheBeckonerofLight-RDSD0E-JP-SR.png",
+    "LightCallingGriffore-RDS254-JP-OP.png"
+  ],
+  "Beaver Warrior on the March": [
+    "MarchingBeaverWarrior-RDSD0E-JP-C.png",
+    "BeaverWarriorontheMarch-RDSD0E-JP-SR.png"
+  ],
+  "Plasmatic Model Another Rising Braun": [
+    "PlasmaticModelAnotherRisingBlau-RDORP4-JP-UR.png",
+    "PlasmaticModelAnotherRisingBraun-RDORP4-JP-ORR.png"
+  ],
+  "Plasmatic Model Another Rising Risteler": [
+    "PlasmaticModelAnotherRisingLystella-RDKP22-JP-SR.png",
+    "PlasmaticModelAnotherRisingRisteler-RDKP22-JP-ScR.png"
+  ],
+  "Plasmatic Model Braun": [
+    "PlasmaticModelBlau-RDKP21-JP-SR.png",
+    "PlasmaticModelBraun-RDKP21-JP-ScR.png"
+  ],
+  "Plasmatic Model Risteler": [
+    "PlasmaticModelLystella-RDKP21-JP-SR.png",
+    "PlasmaticModelLystella-RDKP21-JP-ScR-AA.png",
+    "PlasmaticModelRisteler-RDKP21-JP-ScR.png"
+  ],
+  "Plasmatic Model Rising Braun": [
+    "PlasmaticModelRisingBlau-RDKP21-JP-R.png",
+    "PlasmaticModelRisingBraun-RDKP21-JP-ScR.png"
+  ],
+  "Plasmatic Model Rising Risteler": [
+    "PlasmaticModelRisingLystella-RDKP21-JP-R.png",
+    "PlasmaticModelRisingRisteler-RDKP21-JP-ScR.png"
+  ],
+  "Priage of the Shooting Star": [
+    "PliagetheSacredShootingStar-RDTB02-JP-ORR-AA.png",
+    "PriageoftheShootingStar-RDTB02-JP-ORR.png",
+    "PriageoftheShootingStar-RDTB02-JP-SR.png",
+    "PliagetheSacredShootingStar-RDAP03-JP-C.png"
+  ],
+  "Priage the Star Sanctuary": [
+    "PliagetheStarSanctuary-RDAP03-JP-UR.png",
+    "PriagetheStarSanctuary-RDAP03-JP-ORR.png"
+  ],
+  "Priage of the Shimmering Shooting Star": [
+    "PriageoftheShimmeringShootingStar-RDKP20-JP-SR.png",
+    "PriageoftheShimmeringShootingStar-RDKP20-JP-ScR.png",
+    "PliagetheStylishSacredShootingStar-RDAP03-JP-C.png",
+    "PliagetheStylishSacredShootingStar-RDAP03-JP-ORR.png"
+  ],
+  "Priage's Clustering Stars": [
+    "PliagesClusteringStars-RDAP03-JP-SR.png",
+    "PriagesClusteringStars-RDAP03-JP-ScR.png"
+  ],
+  "Chaos Winged Dragon": [
+    "WingedDragonofChaos-RDSD0E-JP-C.png",
+    "ChaosWingedDragon-RDSD0E-JP-SR.png"
   ]
 }

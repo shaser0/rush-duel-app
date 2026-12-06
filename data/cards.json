@@ -2105,8 +2105,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Reveal 1 DARK Attribute Spellcaster Type Fusion Monster with 2100 DEF in your Extra Deck, and declare 1 card name listed as material on that monster.",
-    "effect": "This turn, this card's name becomes the name declared to meet the requirement. This turn, you can only attack with Spellcaster Type monsters.",
+    "requirement": "Reveal 1 DARK Attribute Spellcaster Type Fusion Monster with 2100 DEF in your Extra Deck, and declare 1 monster that is mentioned on that monster as material.",
+    "effect": "This turn, this card's name becomes the monster's card name that was declared to meet the requirement. This turn, you can only attack with Spellcaster Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -2135,7 +2135,7 @@
     "password": null,
     "is_legend": false,
     "title": "Accel Wonder Dark",
-    "_wiki_ts": "2026-06-14T19:02:00Z",
+    "_wiki_ts": "2026-12-01T18:12:17Z",
     "card_schema_version": 2,
     "raw_name_en": "Accel Wonder Dark"
   },
@@ -4529,7 +4529,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Twin Blaze Fiend Angel Archel\" or \"Twin Blaze Fiend Angel Lunael\" by sending Fiend Type monsters from your hand or field to the Graveyard whose total Levels equal 10 as material. Then, if you sent a monster in Maximum Mode to the Graveyard by this effect, while the monster Special Summoned by this effect is face-up, it gains 2000 ATK/DEF, and cannot be destroyed by card effects.",
+    "effect": "Ritual Summon \"Twin Blaze Fiend Angel Archel\" or \"Twin Blaze Fiend Angel Lunael\" by sending Fiend Type monsters whose total Levels equal 10 from your hand or field to the Graveyard as material. Then, if you sent a monster in Maximum Mode to the Graveyard by this effect, while the monster Special Summoned by this effect is face-up, it gains 2000 ATK/DEF, and cannot be destroyed by card effects.",
     "flavor_text": null,
     "images": [
       {
@@ -4558,7 +4558,7 @@
     "password": null,
     "is_legend": false,
     "title": "Altar of the Twin Blaze Fiends",
-    "_wiki_ts": "2026-07-02T01:46:34Z",
+    "_wiki_ts": "2026-12-01T16:25:28Z",
     "card_schema_version": 2,
     "raw_name_en": "Altar of the Twin Blaze Fiends"
   },
@@ -9031,6 +9031,7 @@
   {
     "name_ja": "聖寂の護り手アルテネ",
     "name_ja_romaji": "Seijaku no Mamorite Arutene",
+    "name_ko": "성적의 지키는 손 아르테네",
     "attribute": "LIGHT",
     "types": "Fairy / Union / Effect",
     "card_type": null,
@@ -9062,7 +9063,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR033",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23745",
     "archseries": [
       "Arthenée"
@@ -9070,7 +9077,7 @@
     "password": null,
     "is_legend": false,
     "title": "Arthenée the Defender of Sacred Silence",
-    "_wiki_ts": "2026-08-22T09:26:41Z",
+    "_wiki_ts": "2026-12-02T15:22:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Arthenée the Defender of Sacred Silence"
   },
@@ -12147,8 +12154,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Equip to 1 face-up monster on your field.",
-    "effect": "The equipped monster gains 200 ATK. While the equipped monster is face-up on your field, your opponent cannot activate Equip Spell Cards. If the equipped monster battles an opponent's Defense Position monster, but the opponent's monster was not destroyed, change that opponent's monster to face-up Attack Position.",
+    "requirement": "Equip this card to 1 face-up monster on your field.",
+    "effect": "The equipped monster gains 200 ATK. As long as the equipped monster is face-up on your field, your opponent cannot activate Equip Spell Cards. If the equipped monster battles your opponent's Defense Position monster, and your opponent's monster is not destroyed, change that opponent's monster to face-up Attack Position.",
     "flavor_text": null,
     "images": [
       {
@@ -12177,7 +12184,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Battlebump",
-    "_wiki_ts": "2026-01-20T11:52:57Z",
+    "_wiki_ts": "2026-12-01T08:26:21Z",
     "card_schema_version": 2,
     "raw_name_en": "The Battlebump"
   },
@@ -13516,7 +13523,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Fiend's Mirror\" or \"Absorbing Fiend's Mirror\" by sending face-up Fiend Type monsters from your field to the Graveyard whose total Levels equal 6 or more as material (you cannot use more monsters than necessary as material). Then, if you have \"Beastly Mirror Ritual\" in your Graveyard, you can destroy 1 card on your opponent's field.",
+    "effect": "Ritual Summon \"Fiend's Mirror\" or \"Absorbing Fiend's Mirror\" by sending face-up Fiend Type monsters whose total Levels equal 6 or more from your field to the Graveyard as material (cannot use additional monsters as material). Then, if you have \"Beastly Mirror Ritual\" in your Graveyard, you can destroy 1 card on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
@@ -13550,7 +13557,7 @@
     "password": null,
     "is_legend": false,
     "title": "Beastly Mirror Calling",
-    "_wiki_ts": "2026-09-29T06:57:37Z",
+    "_wiki_ts": "2026-12-01T16:47:23Z",
     "card_schema_version": 2,
     "raw_name_en": "Beastly Mirror Calling"
   },
@@ -13570,7 +13577,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Fiend's Mirror\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 6 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Fiend's Mirror\" by sending monsters whose total Levels equal 6 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -13599,7 +13606,7 @@
     "password": null,
     "is_legend": false,
     "title": "Beastly Mirror Ritual",
-    "_wiki_ts": "2026-09-29T06:57:32Z",
+    "_wiki_ts": "2026-12-01T16:48:25Z",
     "card_schema_version": 2,
     "raw_name_en": "Beastly Mirror Ritual (Rush Duel)"
   },
@@ -13654,7 +13661,7 @@
     "name_ja": "火麺速忍ビギニング・ヒヤシ",
     "name_ja_romaji": "Kamen Sokunin Biginingu Hiyashi",
     "name_ko": "화면속인 비기닝 히야시",
-    "name_translated": "Beginning Hiyashi the Masked Fiery Noodle Sonic Shinobi",
+    "name_translated": "Beginning Hiyashi the Masked Fiery Noodle Swift Shinobi",
     "attribute": "FIRE",
     "types": "Pyro / Fusion / Effect",
     "card_type": null,
@@ -13667,12 +13674,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Shuffle 3 Pyro Type monsters from your Graveyard into the Deck.",
-    "effect": "This turn, this card can attack directly. Then, you can change 1 Attack Position monster on your opponent's field to face-down Defense Position.",
+    "effect": "This turn, this card can attack directly. Also, you can change 1 Attack Position monster on your opponent's field to face-down Defense Position.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "BeginningHiyashitheSonicNoodleNinja-RDKP24-JP-C.png"
+        "file": "BeginningColdtheSwiftNoodleNinja-RDKP24-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -13695,10 +13702,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Beginning Hiyashi the Sonic Noodle Ninja",
-    "_wiki_ts": "2026-06-11T11:18:30Z",
+    "title": "Beginning Cold the Swift Noodle Ninja",
+    "_wiki_ts": "2026-12-01T12:29:49Z",
     "card_schema_version": 2,
-    "raw_name_en": "Beginning Hiyashi the Sonic Noodle Ninja"
+    "former_titles": [
+      "Beginning Hiyashi the Sonic Noodle Ninja"
+    ],
+    "raw_name_en": "Beginning Cold the Swift Noodle Ninja"
   },
   {
     "name_ja": "ビギニング・スカルライズ",
@@ -13972,7 +13982,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Send 1 other card from your field to the Graveyard.",
-    "effect": "Return this card from your field to the owner's hand. Then, you can Special Summon 1 Level 7 Dragon Type monster from your Graveyard face-up to your field. This turn, you cannot activate the effect of \"Benevolent Dragon\".",
+    "effect": "Return this card on your field to the owner's hand. Then, Special Summon 1 Level 7 Dragon Type monster from your Graveyard face-up to your field. You cannot activate the effect of \"Benevolent Dragon\" this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -13999,7 +14009,7 @@
     "password": null,
     "is_legend": false,
     "title": "Benevolent Dragon",
-    "_wiki_ts": "2026-02-26T21:13:36Z",
+    "_wiki_ts": "2026-12-01T15:08:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Benevolent Dragon"
   },
@@ -15011,7 +15021,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Black Luster Soldier\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Black Luster Soldier\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -15040,7 +15050,7 @@
     "password": null,
     "is_legend": false,
     "title": "Black Luster Ritual",
-    "_wiki_ts": "2026-09-28T02:21:49Z",
+    "_wiki_ts": "2026-12-01T16:49:38Z",
     "card_schema_version": 2,
     "raw_name_en": "Black Luster Ritual (Rush Duel)"
   },
@@ -15209,7 +15219,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -15252,7 +15262,7 @@
     "password": null,
     "is_legend": false,
     "title": "Black Magic Ritual",
-    "_wiki_ts": "2026-09-28T02:47:03Z",
+    "_wiki_ts": "2026-12-01T16:06:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Black Magic Ritual (Rush Duel)"
   },
@@ -16280,8 +16290,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "When your opponent Normal or Special Summons a monster in face-up Attack Position and they have 2 or more monsters on their field.",
-    "effect": "Change up to 2 Attack Position Level 8 or lower monsters on your opponent's field to face-up Defense Position.",
+    "requirement": "When your opponent Normal or Special Summons a monster in face-up Attack Position while they have 2 or more monsters on their field.",
+    "effect": "Change up to 2 Level 8 or lower Attack Position monsters on your opponent's field to face-up Defense Position.",
     "flavor_text": null,
     "images": [
       {
@@ -16310,7 +16320,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Block",
-    "_wiki_ts": "2024-12-06T09:55:12Z",
+    "_wiki_ts": "2026-12-01T08:10:46Z",
     "card_schema_version": 2,
     "raw_name_en": "The Block"
   },
@@ -17364,7 +17374,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During a turn you have not Special Summoned a monster.",
-    "effect": "Ritual Summon \"Tide-Ride Bluefin\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 4 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Tide-Ride Bluefin\" by sending face-up monsters whose total Levels equal 4 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -17391,7 +17401,7 @@
     "password": null,
     "is_legend": false,
     "title": "Bluefin Oath",
-    "_wiki_ts": "2026-11-01T13:41:45Z",
+    "_wiki_ts": "2026-12-01T16:51:04Z",
     "card_schema_version": 2,
     "raw_name_en": "Bluefin Oath"
   },
@@ -17639,7 +17649,7 @@
     "password": null,
     "is_legend": false,
     "title": "Bolt Gryphon",
-    "_wiki_ts": "2025-02-14T12:38:13Z",
+    "_wiki_ts": "2026-12-01T08:12:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Bolt Gryphon"
   },
@@ -21841,6 +21851,7 @@
   {
     "name_ja": "アルテネの大聖堂",
     "name_ja_romaji": "Arutene no Daiseidō",
+    "name_ko": "아르테네의 대성당",
     "attribute": null,
     "types": null,
     "card_type": "Trap",
@@ -21868,7 +21879,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR065",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23777",
     "archseries": [
       "Arthenée"
@@ -21876,7 +21893,7 @@
     "password": null,
     "is_legend": false,
     "title": "Cathedral of Arthenée",
-    "_wiki_ts": "2026-08-21T16:30:58Z",
+    "_wiki_ts": "2026-12-02T15:08:36Z",
     "card_schema_version": 2,
     "raw_name_en": "Cathedral of Arthenée"
   },
@@ -23266,7 +23283,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Ceremonial Sorcerer\" or \"Ceremonial Knight\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Ceremonial Sorcerer\" or \"Ceremonial Knight\" by sending 1 or more face-up monster(s) whose total Levels equal 7 or more from your field to the Graveyard (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -23304,7 +23321,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ceremonial Gate",
-    "_wiki_ts": "2026-09-28T02:21:23Z",
+    "_wiki_ts": "2026-12-01T08:18:18Z",
     "card_schema_version": 2,
     "raw_name_en": "Ceremonial Gate"
   },
@@ -23324,7 +23341,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Send the top card of your Deck to the Graveyard.",
-    "effect": "This card gains 1000 ATK until the end of this turn. Then, if you have a face-up Level 8 Spellcaster Type Ritual Monster on your field, all face-up monsters on your field gain 500 ATK until the end of this turn.",
+    "effect": "This card gains 1000 ATK until the end of this turn. If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field, all face-up monsters on your field gain 500 ATK until the end of this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -23372,7 +23389,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ceremonial Knight",
-    "_wiki_ts": "2026-11-17T08:58:09Z",
+    "_wiki_ts": "2026-12-01T08:15:05Z",
     "card_schema_version": 2,
     "raw_name_en": "Ceremonial Knight"
   },
@@ -23391,7 +23408,7 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have a face-up Level 8 Spellcaster Type Ritual Monster on your field.",
+    "requirement": "If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field.",
     "effect": "Destroy 1 card on your opponent's field.",
     "flavor_text": null,
     "images": [
@@ -23440,7 +23457,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ceremonial Sorcerer",
-    "_wiki_ts": "2026-09-28T02:22:16Z",
+    "_wiki_ts": "2026-12-01T08:14:09Z",
     "card_schema_version": 2,
     "raw_name_en": "Ceremonial Sorcerer"
   },
@@ -23999,6 +24016,7 @@
   {
     "name_ja": "創争獣レヴィアトリトン",
     "name_ja_romaji": "Sōsōjū Reviatoriton",
+    "name_ko": "창쟁수 레비아트리톤",
     "attribute": "DARK",
     "types": "Fiend / Effect",
     "card_type": null,
@@ -24026,13 +24044,19 @@
         "rarity": "Normal Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KRS01",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare"
+      }
+    ],
     "database_id": "23530",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Chaoskampf Beast Leviatriton",
-    "_wiki_ts": "2026-08-06T15:17:28Z",
+    "_wiki_ts": "2026-12-02T15:12:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Chaoskampf Beast Leviatriton"
   },
@@ -26358,12 +26382,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "If the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters, send 1 card from your hand to the Graveyard.",
-    "effect": "Draw 1 card. Then, if you have \"The Copy\" or \"Fusion Flashback\" in your Graveyard, this card's name becomes \"The Dragias\" this turn.",
+    "effect": "Draw 1 card. If you have \"The Copy\" or \"Fusion Flashback\" in your Graveyard, this turn, the name of this card also becomes \"The Dragias\".",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "TheClone-RDKP12-JP-C.png"
+        "file": "TheReplica-RDKP12-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -26386,10 +26410,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "The Clone",
-    "_wiki_ts": "2025-12-08T00:01:04Z",
+    "title": "The Replica",
+    "_wiki_ts": "2026-12-01T08:45:01Z",
     "card_schema_version": 2,
-    "raw_name_en": "The Clone"
+    "former_titles": [
+      "The Clone"
+    ],
+    "raw_name_en": "The Replica"
   },
   {
     "name_ja": "ハート道化",
@@ -27137,6 +27164,7 @@
   {
     "name_ja": "コマンド・ナイト",
     "name_ja_romaji": "Komando Naito",
+    "name_ko": "커맨드 나이트",
     "attribute": "FIRE",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -27176,7 +27204,7 @@
     "password": null,
     "is_legend": true,
     "title": "Command Knight",
-    "_wiki_ts": "2026-11-25T15:03:57Z",
+    "_wiki_ts": "2026-12-01T18:13:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Command Knight (Rush Duel)"
   },
@@ -28977,6 +29005,7 @@
   {
     "name_ja": "深竜の契約者",
     "name_ja_romaji": "Shinryū no Keiyakusha",
+    "name_ko": "심룡의 계약자",
     "attribute": "WATER",
     "types": "Wyrm / Fusion / Effect",
     "card_type": null,
@@ -29004,7 +29033,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR036",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23748",
     "archseries": [
       "Star Protector"
@@ -29012,7 +29047,7 @@
     "password": null,
     "is_legend": false,
     "title": "Contractor of the Abyssal Dragon",
-    "_wiki_ts": "2026-08-21T16:25:09Z",
+    "_wiki_ts": "2026-12-02T15:06:08Z",
     "card_schema_version": 2,
     "raw_name_en": "Contractor of the Abyssal Dragon"
   },
@@ -29074,7 +29109,7 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Your opponent has a face-up Level 7 or higher monster on their field.",
+    "requirement": "If your opponent has a face-up Level 7 or higher monster on their field.",
     "effect": "Special Summon 1 Normal Monster with the same name as a face-up monster on your field from your Graveyard face-up to your field.",
     "flavor_text": null,
     "images": [
@@ -29104,7 +29139,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Copy",
-    "_wiki_ts": "2025-10-04T18:08:22Z",
+    "_wiki_ts": "2026-12-01T08:02:50Z",
     "card_schema_version": 2,
     "raw_name_en": "The Copy"
   },
@@ -29158,6 +29193,7 @@
   {
     "name_ja": "分霊樹コアドラシル",
     "name_ja_romaji": "Bunreiju Koadorashiru",
+    "name_ko": "분령재 코어드라실",
     "attribute": "WIND",
     "types": "Plant / Effect",
     "card_type": null,
@@ -29185,7 +29221,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR018",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23730",
     "archseries": [
       "Lauan Adventurers"
@@ -29193,7 +29235,7 @@
     "password": null,
     "is_legend": false,
     "title": "Coredrasil the Spirit Tree Bunrei",
-    "_wiki_ts": "2026-08-21T16:21:10Z",
+    "_wiki_ts": "2026-12-02T15:05:00Z",
     "card_schema_version": 2,
     "raw_name_en": "Coredrasil the Spirit Tree Bunrei"
   },
@@ -31255,7 +31297,7 @@
     "condition": "This card's name becomes \"Zera Ritual\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Zerato, Angel of the Sanctuary\" or \"Mazera, Devil of the Den\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Zerato, Angel of the Sanctuary\" or \"Mazera, Devil of the Den\" by sending face-up monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -31289,7 +31331,7 @@
     "password": null,
     "is_legend": false,
     "title": "Crossroads of Zera",
-    "_wiki_ts": "2025-11-11T09:40:14Z",
+    "_wiki_ts": "2026-12-01T16:54:10Z",
     "card_schema_version": 2,
     "raw_name_en": "Crossroads of Zera"
   },
@@ -31503,6 +31545,7 @@
   {
     "name_ja": "水晶の占い師",
     "name_ja_romaji": "Suishō no Uranaishi",
+    "name_ko": "수정의 점술사",
     "attribute": "WATER",
     "types": "Spellcaster / Effect",
     "card_type": null,
@@ -31542,7 +31585,7 @@
     "password": null,
     "is_legend": false,
     "title": "Crystal Seer",
-    "_wiki_ts": "2026-11-25T15:06:59Z",
+    "_wiki_ts": "2026-12-01T18:13:47Z",
     "card_schema_version": 2,
     "raw_name_en": "Crystal Seer (Rush Duel)"
   },
@@ -33068,7 +33111,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "You have a monster on your field.",
-    "effect": "Fusion Summon a monster that lists \"Cyber Dragon\" as material by shuffling up to 5 LIGHT Attribute Machine Type monsters from your field and/or Graveyard into the owner's Deck as material. Then, if you have a monster on your field other than the monster Special Summoned by this effect, destroy all those monsters.",
+    "effect": "Fusion Summon a monster that mentions \"Cyber Dragon\" as material by shuffling up to 5 LIGHT Attribute Machine Type monsters from your field and/or Graveyard into the owner's Deck as material. Then, if you have a monster on your field other than the monster Special Summoned by this effect, destroy all those monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -33107,7 +33150,7 @@
     "password": null,
     "is_legend": false,
     "title": "Cyber Rush Fusion",
-    "_wiki_ts": "2026-06-14T19:06:53Z",
+    "_wiki_ts": "2026-12-02T01:15:10Z",
     "card_schema_version": 2,
     "raw_name_en": "Cyber Rush Fusion"
   },
@@ -41492,7 +41535,7 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "When a monster(s) on your field is destroyed by an opponent's card effect.",
+    "requirement": "When a monster on your field is destroyed by an opponent's card effect.",
     "effect": "Special Summon 1 monster from your Graveyard face-up to your field. Then, if you have a High Dragon Type monster in your Graveyard, the monster Special Summoned by this effect gains 1000 ATK until the end of this turn.",
     "flavor_text": null,
     "images": [
@@ -41520,7 +41563,7 @@
     "password": null,
     "is_legend": false,
     "title": "Descending Dragon of Clear Water",
-    "_wiki_ts": "2024-12-05T20:53:45Z",
+    "_wiki_ts": "2026-12-01T08:11:27Z",
     "card_schema_version": 2,
     "raw_name_en": "Descending Dragon of Clear Water"
   },
@@ -44768,7 +44811,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Waso Gozen Linker\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). Then, you can send 1 card from your hand to the Graveyard. If you do, you can Special Summon 1 \"Dimension Riletta\" from your Graveyard to your field in face-up Defense Position.",
+    "effect": "Ritual Summon \"Waso Gozen Linker\" by sending face-up monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). Then, you can send 1 card from your hand to the Graveyard. If you do, you can Special Summon 1 \"Dimension Riletta\" from your Graveyard to your field in face-up Defense Position.",
     "flavor_text": null,
     "images": [
       {
@@ -44795,7 +44838,7 @@
     "password": null,
     "is_legend": false,
     "title": "Dimension Pair Link L",
-    "_wiki_ts": "2026-10-27T14:54:32Z",
+    "_wiki_ts": "2026-12-01T16:55:29Z",
     "card_schema_version": 2,
     "raw_name_en": "Dimension Pair Link L"
   },
@@ -44814,7 +44857,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Wako Gozen Riletta\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). Then, you can send 1 card from your hand to the Graveyard. If you do, you can Special Summon 1 \"Dimension Linker\" from your Graveyard to your field in face-up Attack Position.",
+    "effect": "Ritual Summon \"Wako Gozen Riletta\" by sending face-up monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). Then, you can send 1 card from your hand to the Graveyard. If you do, you can Special Summon 1 \"Dimension Linker\" from your Graveyard to your field in face-up Attack Position.",
     "flavor_text": null,
     "images": [
       {
@@ -44841,7 +44884,7 @@
     "password": null,
     "is_legend": false,
     "title": "Dimension Pair Link R",
-    "_wiki_ts": "2026-10-26T15:20:01Z",
+    "_wiki_ts": "2026-12-01T16:56:53Z",
     "card_schema_version": 2,
     "raw_name_en": "Dimension Pair Link R"
   },
@@ -45220,6 +45263,7 @@
   {
     "name_ja": "聖寂の祈り手",
     "name_ja_romaji": "Seijaku no Inorite",
+    "name_ko": "성적의 기도하는 손",
     "attribute": "LIGHT",
     "types": "Fairy / Effect",
     "card_type": null,
@@ -45247,7 +45291,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR066",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23778",
     "archseries": [
       "Arthenée"
@@ -45255,7 +45305,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Disciple of Sacred Silence",
-    "_wiki_ts": "2026-08-21T16:31:05Z",
+    "_wiki_ts": "2026-12-02T15:08:40Z",
     "card_schema_version": 2,
     "raw_name_en": "The Disciple of Sacred Silence"
   },
@@ -45531,6 +45581,7 @@
   {
     "name_ja": "ドイツ",
     "name_ja_romaji": "Doitsu",
+    "name_ko": "도이츠",
     "attribute": "EARTH",
     "types": "Fairy / Union / Effect",
     "card_type": null,
@@ -45558,13 +45609,19 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/AP03-KR044",
+        "name": "Advance Pack: Union Base",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23465",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Doitsu",
-    "_wiki_ts": "2026-07-31T19:12:22Z",
+    "_wiki_ts": "2026-12-01T22:11:33Z",
     "card_schema_version": 2,
     "raw_name_en": "Doitsu (Rush Duel)"
   },
@@ -46752,7 +46809,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.",
-    "effect": "This turn, this card's name becomes \"The Dragon\". Then, if the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters, you can Fusion Summon a High Dragon Type monster with 2000 DEF by shuffling monsters from your hand or field into the owner's Deck as material.",
+    "effect": "This turn, this card's name becomes \"The Dragon\". If you only have High Dragon and/or Dragon Type monsters in your Graveyard, you can also Fusion Summon a High Dragon Type monster with 2000 DEF by shuffling monsters from your hand and/or field as material into the owner's Deck.",
     "flavor_text": null,
     "images": [
       {
@@ -46782,7 +46839,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Draco",
-    "_wiki_ts": "2026-07-02T00:31:56Z",
+    "_wiki_ts": "2026-12-01T08:28:16Z",
     "card_schema_version": 2,
     "raw_name_en": "The Draco"
   },
@@ -46802,13 +46859,13 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Change 2 Attack Position High Dragon and/or Dragon Type monsters on your field to face-up Defense Position.",
-    "effect": "Gain 200 LP. Then, you can change the battle position of up to 2 monsters on your opponent's field.",
+    "requirement": "Change 2 High Dragon and/or Dragon Type Attack Position monsters on your field to face-up Defense Position.",
+    "effect": "Gain 200 LP. Then you can change the battle position of up to 2 monsters on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "DracotheDoctor-RDKP23-JP-C.png"
+        "file": "DracotheHealer-RDKP23-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -46831,10 +46888,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Draco the Doctor",
-    "_wiki_ts": "2026-02-26T21:12:52Z",
+    "title": "Draco the Healer",
+    "_wiki_ts": "2026-12-01T11:37:56Z",
     "card_schema_version": 2,
-    "raw_name_en": "Draco the Doctor"
+    "former_titles": [
+      "Draco the Doctor"
+    ],
+    "raw_name_en": "Draco the Healer"
   },
   {
     "name_ja": "両手乗りドラコ",
@@ -46853,12 +46913,12 @@
     "condition": "This card can be Contact Fusioned.",
     "effect_types": "Continuous",
     "requirement": "None",
-    "effect": "This card gains ATK equal to [the number of monsters in your Graveyard] x 200. Face-up Level 7-9 Dragon Type monsters on your field cannot be destroyed by your opponent's card effects.",
+    "effect": "This card gains ATK equal to [the number of monsters in your Graveyard] x 200. Face-up Level 7 to 9 Dragon Type monsters on your field cannot be destroyed by your opponent's card effects.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "DracotheDoublyTiny-RDKP23-JP-R.png"
+        "file": "DracotheTinyDuo-RDKP23-JP-R.png"
       }
     ],
     "sets_jp": [
@@ -46881,10 +46941,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Draco the Doubly Tiny",
-    "_wiki_ts": "2026-06-13T16:47:39Z",
+    "title": "Draco the Tiny Duo",
+    "_wiki_ts": "2026-12-01T11:39:44Z",
     "card_schema_version": 2,
-    "raw_name_en": "Draco the Doubly Tiny"
+    "former_titles": [
+      "Draco the Doubly Tiny"
+    ],
+    "raw_name_en": "Draco the Tiny Duo"
   },
   {
     "name_ja": "手摘みドラコ",
@@ -46939,6 +47002,7 @@
     "name_ja": "手縫いドラコ",
     "name_ja_romaji": "Tenui Dorako",
     "name_ko": "테누이 드라코",
+    "name_translated": "Hand-Sewn Draco",
     "attribute": "WIND",
     "types": "Dragon / Effect",
     "card_type": null,
@@ -46951,12 +47015,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "You have 10 or more cards in your Deck during the turn you Normal Summoned this card.",
-    "effect": "Special Summon 1 Level 1 monster with 1400 DEF from your Graveyard to your field in face-down Defense Position. If you Special Summoned a Normal Monster by this effect, draw 1 card.",
+    "effect": "Special Summon 1 Level 1 monster with 1400 DEF from your Graveyard to your field in face-down Defense Position. Then, if it was a Normal Monster, draw 1 card.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "DracotheHandSewn-RDMRP2-JP-R.png"
+        "file": "DracotheFluffy-RDMRP2-JP-R.png"
       }
     ],
     "sets_jp": [
@@ -46989,10 +47053,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Draco the Hand-Sewn",
-    "_wiki_ts": "2026-06-29T22:32:41Z",
+    "title": "Draco the Fluffy",
+    "_wiki_ts": "2026-12-01T12:54:16Z",
     "card_schema_version": 2,
-    "raw_name_en": "Draco the Hand-Sewn"
+    "former_titles": [
+      "Draco the Hand-Sewn"
+    ],
+    "raw_name_en": "Draco the Fluffy"
   },
   {
     "name_ja": "手揉みドラコ",
@@ -47011,12 +47078,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "If you have 2 or more cards in your hand, change this Attack Position card to face-up Defense Position.",
-    "effect": "Your opponent gains 100 LP. Then, reveal 1 random card in your hand. Then, if that card is a Dragon Type monster, you can Special Summon it face-up to your field.",
+    "effect": "Your opponent gains 100 LP. Then, show 1 random card in your hand. If it was a Dragon Type monster, you can also Special Summon that monster face-up to your field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "DracothePalmGreaser-RDORP4-JP-C.png"
+        "file": "DracotheFawning-RDORP4-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -47039,10 +47106,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Draco the Palm Greaser",
-    "_wiki_ts": "2026-09-02T07:32:35Z",
+    "title": "Draco the Fawning",
+    "_wiki_ts": "2026-12-01T11:58:22Z",
     "card_schema_version": 2,
-    "raw_name_en": "Draco the Palm Greaser"
+    "former_titles": [
+      "Draco the Palm Greaser"
+    ],
+    "raw_name_en": "Draco the Fawning"
   },
   {
     "name_ja": "手投げドラコ",
@@ -47109,7 +47179,7 @@
     "condition": null,
     "effect_types": "Continuous",
     "requirement": "None",
-    "effect": "This card gains ATK equal to [the number of Dragon Type monsters with 0 ATK/1400 DEF in your Graveyard] x 500. You take no battle damage from battles involving this card.",
+    "effect": "This card gains ATK equal to [the number of Dragon Type monsters with 0 ATK and 1400 DEF in your Graveyard] x 500. You take no battle damage from battles involving this card.",
     "flavor_text": null,
     "images": [
       {
@@ -47138,7 +47208,7 @@
     "password": null,
     "is_legend": false,
     "title": "Draco the Rider",
-    "_wiki_ts": "2026-02-26T21:13:31Z",
+    "_wiki_ts": "2026-12-01T08:32:33Z",
     "card_schema_version": 2,
     "raw_name_en": "Draco the Rider"
   },
@@ -47211,7 +47281,7 @@
     "password": null,
     "is_legend": false,
     "title": "Draco the Tiny",
-    "_wiki_ts": "2025-11-29T15:52:19Z",
+    "_wiki_ts": "2026-12-01T11:39:54Z",
     "card_schema_version": 2,
     "raw_name_en": "Draco the Tiny"
   },
@@ -47231,7 +47301,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During your Main Phase that you Normal or Special Summoned this card.",
-    "effect": "Add 1 \"Draco the Rider\" or 1 \"Vengeful Dragon's Counterattack\" from your Graveyard to your hand. During your opponent's next turn, if you activate \"Vengeful Dragon's Counterattack\", you do not send a card from your hand to the Graveyard to meet the requirement.",
+    "effect": "Add 1 \"Draco the Rider\" or 1 \"Vengeful Dragon's Counterattack\" from your Graveyard to your hand. If you activate \"Vengeful Dragon's Counterattack\" on your opponent's next turn, you do not have to send a card from your hand to the Graveyard to meet the requirement.",
     "flavor_text": null,
     "images": [
       {
@@ -47260,7 +47330,7 @@
     "password": null,
     "is_legend": false,
     "title": "Draco the Wounded",
-    "_wiki_ts": "2026-02-26T21:12:57Z",
+    "_wiki_ts": "2026-12-01T08:29:47Z",
     "card_schema_version": 2,
     "raw_name_en": "Draco the Wounded"
   },
@@ -47716,12 +47786,12 @@
     "condition": "This card's name becomes \"Dragon Knight of Darkness\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "If you have a Level 5 Dragon Type monster in your Graveyard, pay 500 LP.",
-    "effect": "Destroy 1 face-up Level 6 or lower monster on your opponent's field. Then, you can Special Summon 1 Level 5 \"Dragon Knight of Darkness\" from your Graveyard face-up to your field.",
+    "effect": "Destroy 1 Level 6 or lower face-up monster on your opponent's field. Then, you can Special Summon 1 Level 5 \"Dragon Knight of Darkness\" from your Graveyard face-up to your field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "DragonKnightofDark-RDKP23-JP-C.png"
+        "file": "BlackDragonKnight-RDKP23-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -47742,10 +47812,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Dragon Knight of Dark",
-    "_wiki_ts": "2026-02-26T21:13:25Z",
+    "title": "Black Dragon Knight",
+    "_wiki_ts": "2026-12-01T09:43:59Z",
     "card_schema_version": 2,
-    "raw_name_en": "Dragon Knight of Dark"
+    "former_titles": [
+      "Dragon Knight of Dark"
+    ],
+    "raw_name_en": "Black Dragon Knight"
   },
   {
     "name_ja": "暗黒の竜騎士",
@@ -48221,7 +48294,7 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have 10 or more cards in your Deck and the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters.",
+    "requirement": "If you have 10 or more cards in your Deck, and all of the monsters in your Graveyard are High Dragon or Dragon Type monsters.",
     "effect": "Shuffle 1 monster from your Graveyard into the Deck. Then, you can draw 1 card.",
     "flavor_text": null,
     "images": [
@@ -48249,7 +48322,7 @@
     "password": null,
     "is_legend": false,
     "title": "Dragon's Hail",
-    "_wiki_ts": "2026-02-26T21:20:34Z",
+    "_wiki_ts": "2026-12-01T08:36:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Dragon's Hail"
   },
@@ -51376,6 +51449,7 @@
   {
     "name_ja": "正義の忍者ヱビス",
     "name_ja_romaji": "Seigi no Ninja Webisu",
+    "name_ko": "정의의 첩자 에비스",
     "attribute": "WIND",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -51403,7 +51477,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR028",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23740",
     "archseries": [
       "Goe Goe"
@@ -51411,7 +51491,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ebisu the Ninja of Justice",
-    "_wiki_ts": "2026-08-21T16:23:40Z",
+    "_wiki_ts": "2026-12-02T15:05:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Ebisu the Ninja of Justice"
   },
@@ -51641,6 +51721,7 @@
   {
     "name_ja": "アインソフ・リッター",
     "name_ja_romaji": "Ainsofu Rittā",
+    "name_ko": "아인소프 리터",
     "attribute": "WATER",
     "types": "Machine / Effect",
     "card_type": null,
@@ -51672,13 +51753,19 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR035",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23747",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Ein Sof Ritter",
-    "_wiki_ts": "2026-08-21T16:24:59Z",
+    "_wiki_ts": "2026-12-02T15:06:03Z",
     "card_schema_version": 2,
     "raw_name_en": "Ein Sof Ritter"
   },
@@ -52550,6 +52637,7 @@
   {
     "name_ja": "Ｅ・ＨＥＲＯ アース・ネオス",
     "name_ja_romaji": "Erementaru Hīrō Āsu Neosu",
+    "name_ko": "엘리멘틀 히어로 어스 네오스",
     "attribute": "EARTH",
     "types": "Warrior / Fusion / Effect",
     "card_type": null,
@@ -52577,7 +52665,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR068",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23780",
     "archseries": [
       "Elemental HERO",
@@ -52586,7 +52680,7 @@
     "password": null,
     "is_legend": false,
     "title": "Elemental HERO Earth Neos",
-    "_wiki_ts": "2026-08-21T16:44:15Z",
+    "_wiki_ts": "2026-12-02T15:08:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Elemental HERO Earth Neos"
   },
@@ -52930,6 +53024,11 @@
         "code": "RD/SD0B-KRS03",
         "name": "Structure Deck: Birth of Hero",
         "rarity": "Ultra Rare"
+      },
+      {
+        "code": "RD/KP26-KR001",
+        "name": "Headliner of Reigning",
+        "rarity": "Full Over Rush Rare"
       }
     ],
     "database_id": "20456",
@@ -52940,7 +53039,7 @@
     "password": null,
     "is_legend": false,
     "title": "Elemental HERO Neos",
-    "_wiki_ts": "2026-08-21T16:18:29Z",
+    "_wiki_ts": "2026-12-02T15:03:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Elemental HERO Neos (Rush Duel)"
   },
@@ -53008,8 +53107,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Reveal 1 Fusion Monster in your Extra Deck, and declare 1 card name listed as material on that monster.",
-    "effect": "This turn, this card's name becomes the name declared to meet the requirement.",
+    "requirement": "Reveal 1 Fusion Monster in your Extra Deck, and declare 1 monster that is mentioned on that monster as material.",
+    "effect": "This turn, this card's name becomes the monster's card name that was declared to meet the requirement.",
     "flavor_text": null,
     "images": [
       {
@@ -53057,7 +53156,7 @@
     "password": null,
     "is_legend": true,
     "title": "Elemental HERO Prisma",
-    "_wiki_ts": "2026-11-25T15:01:13Z",
+    "_wiki_ts": "2026-12-01T18:15:18Z",
     "card_schema_version": 2,
     "raw_name_en": "Elemental HERO Prisma (Rush Duel)"
   },
@@ -54465,12 +54564,12 @@
     ],
     "database_id": "23453",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Encounter of the Stars",
-    "_wiki_ts": "2026-11-03T07:13:34Z",
+    "_wiki_ts": "2026-12-03T12:16:01Z",
     "card_schema_version": 2,
     "raw_name_en": "Encounter of the Stars"
   },
@@ -54526,6 +54625,7 @@
   {
     "name_ja": "神樹との出会い",
     "name_ja_romaji": "Shinjū to no Deai",
+    "name_ko": "신수와의 만남",
     "name_translated": "Encounter with the Divine Tree",
     "attribute": null,
     "types": null,
@@ -54554,7 +54654,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR049",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23761",
     "archseries": [
       "Lauan Adventurers"
@@ -54562,7 +54668,7 @@
     "password": null,
     "is_legend": false,
     "title": "Encounter with the Sacred Tree",
-    "_wiki_ts": "2026-08-21T16:27:38Z",
+    "_wiki_ts": "2026-12-02T15:07:15Z",
     "card_schema_version": 2,
     "raw_name_en": "Encounter with the Sacred Tree"
   },
@@ -54632,7 +54738,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster with a different name from the monsters used as material by shuffling face-up Galaxy Type monsters from your field into the owner's Deck as material whose total Levels equal the Level of the monster you Ritual Summon. Then, you can send cards from the top of your opponent's Deck to the Graveyard, up to [the number of monsters used as material by this effect].",
+    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster with a different name from the monsters used as material by shuffling face-up Galaxy Type monsters whose total Levels equal the Level of the monster you Ritual Summon from your field into the owner's Deck as material. Then, you can send cards from the top of your opponent's Deck to the Graveyard, up to [the number of monsters used as material by this effect].",
     "flavor_text": null,
     "images": [
       {
@@ -54661,7 +54767,7 @@
     "password": null,
     "is_legend": false,
     "title": "Endless Partner",
-    "_wiki_ts": "2026-06-11T11:20:56Z",
+    "_wiki_ts": "2026-12-01T16:57:58Z",
     "card_schema_version": 2,
     "raw_name_en": "Endless Partner"
   },
@@ -54804,12 +54910,12 @@
       }
     ],
     "sets_kr": [],
-    "database_id": null,
+    "database_id": "24317",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Enemy Controller",
-    "_wiki_ts": "2026-11-16T17:29:22Z",
+    "_wiki_ts": "2026-12-03T14:56:56Z",
     "card_schema_version": 2,
     "raw_name_en": "Enemy Controller (Rush Duel)"
   },
@@ -56490,7 +56596,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "You have a card in your Field Zone or a Field Spell Card in your Graveyard.",
-    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters from your opponent's Graveyard into the Deck as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
+    "effect": "Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your opponent's Graveyard into the Deck as material (cannot use additional monsters as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -56513,7 +56619,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ever Partner",
-    "_wiki_ts": "2026-11-20T14:02:13Z",
+    "_wiki_ts": "2026-12-01T16:59:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Ever Partner"
   },
@@ -57429,12 +57535,12 @@
     ],
     "database_id": "23454",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Evolution of the Star Dragon",
-    "_wiki_ts": "2026-11-03T07:13:40Z",
+    "_wiki_ts": "2026-12-03T12:16:09Z",
     "card_schema_version": 2,
     "raw_name_en": "Evolution of the Star Dragon"
   },
@@ -58967,12 +59073,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Shuffle 2 monsters from your Graveyard into the Deck.",
-    "effect": "Special Summon 1 Level 7 Ritual Monster with 2300 ATK/2500 DEF from your Graveyard face-up to your field.",
+    "effect": "Special Summon 1 Level 7 Ritual Monster with 2300 ATK and 2500 DEF from your Graveyard face-up to your field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "ExploreroftheTemple-RDSD0E-JP-C.png"
+        "file": "SeekeroftheShrine-RDSD0E-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -58995,10 +59101,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Explorer of the Temple",
-    "_wiki_ts": "2026-09-28T17:04:28Z",
+    "title": "Seeker of the Shrine",
+    "_wiki_ts": "2026-12-01T09:29:08Z",
     "card_schema_version": 2,
-    "raw_name_en": "Explorer of the Temple"
+    "former_titles": [
+      "Explorer of the Temple"
+    ],
+    "raw_name_en": "Seeker of the Shrine"
   },
   {
     "name_ja": "幻壊爆竜デンジャラス・バクハムート",
@@ -59394,7 +59503,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During a turn you have not activated \"The Eye of Timaeus\".",
-    "effect": "Declare either \"Dark Magician\" or \"Dark Magician Girl\", and Fusion Summon a monster that lists that name as material by sending only 1 face-up monster with that name from your field to the Graveyard as material.",
+    "effect": "Declare either \"Dark Magician\" or \"Dark Magician Girl\", and Fusion Summon a monster that mentions that name as material by sending only 1 face-up monster with that name from your field to the Graveyard as material.",
     "flavor_text": null,
     "images": [
       {
@@ -59432,7 +59541,7 @@
     "password": null,
     "is_legend": true,
     "title": "The Eye of Timaeus",
-    "_wiki_ts": "2026-10-10T15:12:37Z",
+    "_wiki_ts": "2026-12-02T01:15:35Z",
     "card_schema_version": 2,
     "raw_name_en": "The Eye of Timaeus (Rush Duel)"
   },
@@ -59517,13 +59626,13 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "If your opponent has drawn a card this turn, send 1 monster from your field to the Graveyard.",
+    "requirement": "If your opponent has already drawn a card this turn, send 1 monster from your field to the Graveyard.",
     "effect": "Take control of 1 face-up Level 8 or lower monster on your opponent's field, except a Maximum Monster.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "FadronirtheWicked-RDKP23-JP-SR.png"
+        "file": "WickedFadrawl-RDKP23-JP-SR.png"
       }
     ],
     "sets_jp": [
@@ -59544,10 +59653,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Fadronir the Wicked",
-    "_wiki_ts": "2026-02-26T21:19:21Z",
+    "title": "Wicked Fadrawl",
+    "_wiki_ts": "2026-12-01T08:59:09Z",
     "card_schema_version": 2,
-    "raw_name_en": "Fadronir the Wicked"
+    "former_titles": [
+      "Fadronir the Wicked"
+    ],
+    "raw_name_en": "Wicked Fadrawl"
   },
   {
     "name_ja": "フェア・フライヤー",
@@ -59690,12 +59802,12 @@
     ],
     "database_id": "23447",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Fairy of the Stars",
-    "_wiki_ts": "2026-11-03T07:12:36Z",
+    "_wiki_ts": "2026-12-03T12:16:06Z",
     "card_schema_version": 2,
     "raw_name_en": "Fairy of the Stars"
   },
@@ -60218,6 +60330,7 @@
   {
     "name_ja": "憑依装着－エリア",
     "name_ja_romaji": "Hyōisōchaku - Eria",
+    "name_ko": "빙의장착－에리아",
     "attribute": "WATER",
     "types": "Spellcaster / Fusion / Effect",
     "card_type": null,
@@ -60245,7 +60358,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR039",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23751",
     "archseries": [
       "Charmer"
@@ -60253,7 +60372,7 @@
     "password": null,
     "is_legend": false,
     "title": "Familiar-Possessed - Eria",
-    "_wiki_ts": "2026-08-21T16:25:45Z",
+    "_wiki_ts": "2026-12-02T15:06:24Z",
     "card_schema_version": 2,
     "raw_name_en": "Familiar-Possessed - Eria (Rush Duel)"
   },
@@ -61463,6 +61582,7 @@
   {
     "name_ja": "大邪神の儀式",
     "name_ja_romaji": "Daijashin no Gishiki",
+    "name_ko": "대사신의 의식",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -61475,7 +61595,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During a turn you have not activated \"Final Ritual of the Ancients\".",
-    "effect": "Ritual Summon \"Reshef the Dark Being\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Reshef the Dark Being\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -61490,13 +61610,19 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR060",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23772",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Final Ritual of the Ancients",
-    "_wiki_ts": "2026-08-21T16:30:07Z",
+    "_wiki_ts": "2026-12-02T15:08:11Z",
     "card_schema_version": 2,
     "raw_name_en": "Final Ritual of the Ancients (Rush Duel)"
   },
@@ -61891,6 +62017,7 @@
   {
     "name_ja": "炎の魔神",
     "name_ja_romaji": "Honō no Majin",
+    "name_ko": "화염의 마신",
     "attribute": "FIRE",
     "types": "Pyro / Normal",
     "card_type": null,
@@ -61930,7 +62057,7 @@
     "password": null,
     "is_legend": false,
     "title": "Fireyarou",
-    "_wiki_ts": "2026-11-25T14:51:52Z",
+    "_wiki_ts": "2026-12-01T18:13:17Z",
     "card_schema_version": 2,
     "raw_name_en": "Fireyarou (Rush Duel)"
   },
@@ -62081,6 +62208,7 @@
   {
     "name_ja": "獄竜の契約者 フィスト",
     "name_ja_romaji": "Gokuryū no Keiyakusha Fisuto",
+    "name_ko": "옥룡의 계약자 피스트",
     "attribute": "WATER",
     "types": "Wyrm / Fusion / Effect",
     "card_type": null,
@@ -62108,7 +62236,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR037",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23749",
     "archseries": [
       "Star Protector"
@@ -62116,13 +62250,14 @@
     "password": null,
     "is_legend": false,
     "title": "Fist the Contractor of the Imprisoned Dragon",
-    "_wiki_ts": "2026-08-21T16:25:17Z",
+    "_wiki_ts": "2026-12-02T15:06:13Z",
     "card_schema_version": 2,
     "raw_name_en": "Fist the Contractor of the Imprisoned Dragon"
   },
   {
     "name_ja": "救惺の轟拳 フィスト",
     "name_ja_romaji": "Kyūsei no Gōken Fisuto",
+    "name_ko": "구성의 굉권 피스트",
     "name_translated": "Fist the Wise Salvation Roaring Fist",
     "attribute": "WATER",
     "types": "Warrior / Effect",
@@ -62155,7 +62290,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR011",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23723",
     "archseries": [
       "Star Protector"
@@ -62163,7 +62304,7 @@
     "password": null,
     "is_legend": false,
     "title": "Fist the Star Protector's Roaring Gauntlet",
-    "_wiki_ts": "2026-09-20T22:43:46Z",
+    "_wiki_ts": "2026-12-02T15:04:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Fist the Star Protector's Roaring Gauntlet"
   },
@@ -62843,7 +62984,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "When a monster(s) on your field is destroyed by an opponent's attack or their card effect.",
-    "effect": "Fusion Summon a monster that lists \"Blue-Fang Burst Dragon\" or \"Red-Boot Boost Dragon\" as material by shuffling monsters from your Graveyard into the Deck as material. Then, if you activated this card during your turn, your opponent can Special Summon 1 monster from their Graveyard to their field in face-up Attack Position.",
+    "effect": "Fusion Summon a monster that mentions \"Blue-Fang Burst Dragon\" or \"Red-Boot Boost Dragon\" as material by shuffling monsters from your Graveyard into the Deck as material. Then, if you activated this card during your turn, your opponent can Special Summon 1 monster from their Graveyard to their field in face-up Attack Position.",
     "flavor_text": null,
     "images": [
       {
@@ -62872,7 +63013,7 @@
     "password": null,
     "is_legend": false,
     "title": "Flash Memory Fusion",
-    "_wiki_ts": "2026-06-14T19:10:12Z",
+    "_wiki_ts": "2026-12-02T01:15:57Z",
     "card_schema_version": 2,
     "raw_name_en": "Flash Memory Fusion"
   },
@@ -62922,7 +63063,7 @@
     "password": null,
     "is_legend": false,
     "title": "Flash Voltchick",
-    "_wiki_ts": "2025-04-16T03:51:44Z",
+    "_wiki_ts": "2026-12-01T08:06:56Z",
     "card_schema_version": 2,
     "raw_name_en": "Flash Voltchick"
   },
@@ -62989,7 +63130,7 @@
     "password": null,
     "is_legend": false,
     "title": "Flavor Inspector",
-    "_wiki_ts": "2026-07-01T21:34:27Z",
+    "_wiki_ts": "2026-12-01T08:52:27Z",
     "card_schema_version": 2,
     "raw_name_en": "Flavor Inspector"
   },
@@ -63901,7 +64042,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Fortress Whale\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Fortress Whale\" by sending monsters whose total Levels equal 7 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -63933,7 +64074,7 @@
     "password": null,
     "is_legend": false,
     "title": "Fortress Whale's Oath",
-    "_wiki_ts": "2026-10-20T22:21:51Z",
+    "_wiki_ts": "2026-12-01T17:07:16Z",
     "card_schema_version": 2,
     "raw_name_en": "Fortress Whale's Oath (Rush Duel)"
   },
@@ -65451,7 +65592,7 @@
     "password": null,
     "is_legend": false,
     "title": "Fusion",
-    "_wiki_ts": "2026-11-12T14:16:38Z",
+    "_wiki_ts": "2026-12-03T12:06:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Fusion (Rush Duel)"
   },
@@ -65532,8 +65673,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have 2 or more face-up monsters with the same name on your field.",
-    "effect": "Add 1 \"Fusion\" from your Graveyard to your hand. Then, if you have 2 or more Normal Monsters with the same name in your Graveyard, you can add 1 of them to your hand.",
+    "requirement": "If you have 2 or more face-up monsters with the same name on your field.",
+    "effect": "Add 1 \"Fusion\" from your Graveyard to your hand. If you have 2 or more Normal Monsters with the same name in your Graveyard, you can also add 1 of them to your hand.",
     "flavor_text": null,
     "images": [
       {
@@ -65562,7 +65703,7 @@
     "password": null,
     "is_legend": false,
     "title": "Fusion Flashback",
-    "_wiki_ts": "2025-12-07T23:17:34Z",
+    "_wiki_ts": "2026-12-01T08:03:58Z",
     "card_schema_version": 2,
     "raw_name_en": "Fusion Flashback"
   },
@@ -70228,6 +70369,7 @@
   {
     "name_ja": "噂の傾奇獅子ゴエゴエ",
     "name_ja_romaji": "Uwasa no Kabukishishi Goegoe",
+    "name_ko": "소문의 카부키사자 고에고에",
     "attribute": "WIND",
     "types": "Warrior / Ritual / Effect",
     "card_type": null,
@@ -70255,7 +70397,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR044",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23756",
     "archseries": [
       "Goe Goe"
@@ -70263,13 +70411,14 @@
     "password": null,
     "is_legend": false,
     "title": "Goe Goe the Rumored Kabuki Lion",
-    "_wiki_ts": "2026-08-21T16:26:52Z",
+    "_wiki_ts": "2026-12-02T15:06:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Goe Goe the Rumored Kabuki Lion"
   },
   {
     "name_ja": "噂の忍者ゴエゴエ",
     "name_ja_romaji": "Uwasa no Ninja Goegoe",
+    "name_ko": "소문의 첩자 고에고에",
     "attribute": "WIND",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -70297,7 +70446,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR029",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23741",
     "archseries": [
       "Goe Goe"
@@ -70305,7 +70460,7 @@
     "password": null,
     "is_legend": false,
     "title": "Goe Goe the Rumored Ninja",
-    "_wiki_ts": "2026-08-21T16:23:49Z",
+    "_wiki_ts": "2026-12-02T15:05:54Z",
     "card_schema_version": 2,
     "raw_name_en": "Goe Goe the Rumored Ninja"
   },
@@ -70826,7 +70981,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Ever-Grace Princess Mai\" or \"Ever-Grace Princess Mari\" by sending LIGHT Attribute Aqua Type monsters from your hand or field to the Graveyard whose total Levels equal 9 or more as material (you cannot use more monsters than necessary as material). You cannot use Effect Monsters in the hand as material by this effect.",
+    "effect": "Ritual Summon \"Ever-Grace Princess Mai\" or \"Ever-Grace Princess Mari\" by sending LIGHT Attribute Aqua Type monsters whose total Levels equal 9 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material). You cannot use Effect Monsters in the hand as material by this effect.",
     "flavor_text": null,
     "images": [
       {
@@ -70855,7 +71010,7 @@
     "password": null,
     "is_legend": false,
     "title": "Grace Hakama Fitting Ceremony",
-    "_wiki_ts": "2026-07-02T01:49:48Z",
+    "_wiki_ts": "2026-12-01T17:07:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Grace Hakama Fitting Ceremony"
   },
@@ -70930,7 +71085,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Ever-Grace Princess Kana\" or \"Ever-Grace Princess Hina\" by sending LIGHT Attribute Aqua Type monsters from your hand or field to the Graveyard whose total Levels equal 2 or more as material (you cannot use more monsters than necessary as material). You cannot use Effect Monsters in the hand as material by this effect.",
+    "effect": "Ritual Summon \"Ever-Grace Princess Kana\" or \"Ever-Grace Princess Hina\" by sending LIGHT Attribute Aqua Type monsters whose total Levels equal 2 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material). You cannot use Effect Monsters in the hand as material by this effect.",
     "flavor_text": null,
     "images": [
       {
@@ -70959,7 +71114,7 @@
     "password": null,
     "is_legend": false,
     "title": "Grace Kamioki",
-    "_wiki_ts": "2026-07-02T01:50:15Z",
+    "_wiki_ts": "2026-12-01T17:08:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Grace Kamioki"
   },
@@ -74004,7 +74159,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Hungry Burger\" or \"Hungreed Burger\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 6 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Hungry Burger\" or \"Hungreed Burger\" by sending face-up monsters whose total Levels equal 6 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -74033,7 +74188,7 @@
     "password": null,
     "is_legend": false,
     "title": "Hamburger Fast Recipe",
-    "_wiki_ts": "2025-11-11T09:39:56Z",
+    "_wiki_ts": "2026-12-01T17:10:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Hamburger Fast Recipe"
   },
@@ -74053,7 +74208,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Hungry Burger\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 6 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Hungry Burger\" by sending monsters whose total Levels equal 6 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -74087,7 +74242,7 @@
     "password": null,
     "is_legend": false,
     "title": "Hamburger Recipe",
-    "_wiki_ts": "2026-10-20T22:20:46Z",
+    "_wiki_ts": "2026-12-01T17:11:48Z",
     "card_schema_version": 2,
     "raw_name_en": "Hamburger Recipe (Rush Duel)"
   },
@@ -76676,6 +76831,7 @@
   {
     "name_ja": "尖頭狩猟レムルカニング",
     "name_ja_romaji": "Heddohantāzu Remurukaningu",
+    "name_ko": "헤드헌터즈 레무르카닝",
     "attribute": "EARTH",
     "types": "Beast-Warrior / Effect",
     "card_type": null,
@@ -76703,7 +76859,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KRS02",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare"
+      }
+    ],
     "database_id": "23430",
     "archseries": [
       "Headhunters'"
@@ -76711,13 +76873,14 @@
     "password": null,
     "is_legend": false,
     "title": "Headhunters' Lemurcunning",
-    "_wiki_ts": "2026-10-20T15:23:07Z",
+    "_wiki_ts": "2026-12-02T15:13:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Headhunters' Lemurcunning"
   },
   {
     "name_ja": "ヘルシィ・カフェリン",
     "name_ja_romaji": "Herushyi Kaferin",
+    "name_ko": "헬시 카페린",
     "attribute": "WATER",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -76749,7 +76912,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR019",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23731",
     "archseries": [
       "Healthie"
@@ -76757,13 +76926,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Cafferin",
-    "_wiki_ts": "2026-09-20T22:42:53Z",
+    "_wiki_ts": "2026-12-02T15:05:05Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Cafferin"
   },
   {
     "name_ja": "ヘルシィ・エリザラミラ",
     "name_ja_romaji": "Herushyi Erizaramira",
+    "name_ko": "헬시 엘리자라밀라",
     "attribute": "DARK",
     "types": "Pyro / Ritual / Effect",
     "card_type": null,
@@ -76791,7 +76961,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR041",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23753",
     "archseries": [
       "Healthie"
@@ -76799,13 +76975,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Elizalamilla",
-    "_wiki_ts": "2026-08-21T16:26:20Z",
+    "_wiki_ts": "2026-12-02T15:06:35Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Elizalamilla"
   },
   {
     "name_ja": "ヘルシィ・ラミラ",
     "name_ja_romaji": "Herushyi Ramira",
+    "name_ko": "헬시 라밀라",
     "attribute": "DARK",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -76833,7 +77010,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR021",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23733",
     "archseries": [
       "Healthie"
@@ -76841,13 +77024,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Lamilla",
-    "_wiki_ts": "2026-08-21T16:22:27Z",
+    "_wiki_ts": "2026-12-02T15:05:16Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Lamilla"
   },
   {
     "name_ja": "ヘルシィ・オリビア",
     "name_ja_romaji": "Herushyi Oribia",
+    "name_ko": "헬시 올리비아",
     "attribute": "LIGHT",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -76880,7 +77064,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR023",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23735",
     "archseries": [
       "Healthie"
@@ -76888,13 +77078,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Olivia",
-    "_wiki_ts": "2026-09-13T15:18:03Z",
+    "_wiki_ts": "2026-12-02T15:05:26Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Olivia"
   },
   {
     "name_ja": "ヘルシィ・レム",
     "name_ja_romaji": "Herushyi Remu",
+    "name_ko": "헬시 렘",
     "attribute": "EARTH",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -76922,7 +77113,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR022",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23734",
     "archseries": [
       "Healthie"
@@ -76930,13 +77127,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Rem",
-    "_wiki_ts": "2026-08-21T16:22:35Z",
+    "_wiki_ts": "2026-12-02T15:05:21Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Rem"
   },
   {
     "name_ja": "ヘルシィ・サティー",
     "name_ja_romaji": "Herushyi Satī",
+    "name_ko": "헬시 사티",
     "attribute": "FIRE",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -76968,7 +77166,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR024",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23736",
     "archseries": [
       "Healthie"
@@ -76976,13 +77180,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Sati",
-    "_wiki_ts": "2026-08-22T09:29:13Z",
+    "_wiki_ts": "2026-12-02T15:05:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Sati"
   },
   {
     "name_ja": "ヘルシィ・シャンロン",
     "name_ja_romaji": "Herushyi Shanron",
+    "name_ko": "헬시 샹론",
     "attribute": "WIND",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -77010,7 +77215,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR020",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23732",
     "archseries": [
       "Healthie"
@@ -77018,13 +77229,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Shanlong",
-    "_wiki_ts": "2026-08-21T16:21:43Z",
+    "_wiki_ts": "2026-12-02T15:05:10Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Shanlong"
   },
   {
     "name_ja": "ヘルシィ・ティガサティー",
     "name_ja_romaji": "Herushyi Tigasatī",
+    "name_ko": "헬시 티거사티",
     "attribute": "FIRE",
     "types": "Pyro / Ritual / Effect",
     "card_type": null,
@@ -77052,7 +77264,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR042",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23754",
     "archseries": [
       "Healthie"
@@ -77060,13 +77278,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthie Tigasati",
-    "_wiki_ts": "2026-08-21T16:26:28Z",
+    "_wiki_ts": "2026-12-02T15:06:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthie Tigasati"
   },
   {
     "name_ja": "健康賢明早押しバトル！",
     "name_ja_romaji": "Kenkōkenmei Hayaoshi Batoru!",
+    "name_ko": "건강현명 빨리누르기 배틀!",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -77103,7 +77322,13 @@
         "rarity": "Ultra Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR052",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23764",
     "archseries": [
       "Healthie"
@@ -77111,13 +77336,14 @@
     "password": null,
     "is_legend": false,
     "title": "Healthy Mind Speedy Buzzer Battle!",
-    "_wiki_ts": "2026-09-29T22:41:08Z",
+    "_wiki_ts": "2026-12-02T15:07:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthy Mind Speedy Buzzer Battle!"
   },
   {
     "name_ja": "健康ズハイ！",
     "name_ja_romaji": "Kenkō-zu Hai!",
+    "name_ko": "건강즈하이!",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -77145,7 +77371,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR051",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23763",
     "archseries": [
       "Healthie"
@@ -77153,7 +77385,7 @@
     "password": null,
     "is_legend": false,
     "title": "Healthy's High!",
-    "_wiki_ts": "2026-08-21T16:27:54Z",
+    "_wiki_ts": "2026-12-02T15:07:26Z",
     "card_schema_version": 2,
     "raw_name_en": "Healthy's High!"
   },
@@ -78220,6 +78452,7 @@
   {
     "name_ja": "お助け道具",
     "name_ja_romaji": "Otasuke Aitemu",
+    "name_ko": "도우미 아이템",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -78247,7 +78480,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR054",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23766",
     "archseries": [
       "Goe Goe"
@@ -78255,7 +78494,7 @@
     "password": null,
     "is_legend": false,
     "title": "Helpful Items",
-    "_wiki_ts": "2026-08-21T16:28:26Z",
+    "_wiki_ts": "2026-12-02T15:07:42Z",
     "card_schema_version": 2,
     "raw_name_en": "Helpful Items"
   },
@@ -81409,7 +81648,7 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have 2 face-up Level 7 non-LIGHT Attribute Dragon Type monsters on your field.",
+    "requirement": "If you have 2 face-up Level 7 non-LIGHT Attribute Dragon Type monsters on your field.",
     "effect": "Special Summon 1 LIGHT Attribute Dragon Type monster from your Graveyard face-up to your field.",
     "flavor_text": null,
     "images": [
@@ -81437,7 +81676,7 @@
     "password": null,
     "is_legend": false,
     "title": "Hypernova",
-    "_wiki_ts": "2024-12-06T02:23:13Z",
+    "_wiki_ts": "2026-12-01T08:01:16Z",
     "card_schema_version": 2,
     "raw_name_en": "Hypernova"
   },
@@ -81599,7 +81838,7 @@
     "password": null,
     "is_legend": false,
     "title": "Hyperstrike Dragon Dragiastar IF",
-    "_wiki_ts": "2026-02-26T21:19:54Z",
+    "_wiki_ts": "2026-12-01T08:35:42Z",
     "card_schema_version": 2,
     "raw_name_en": "Hyperstrike Dragon Dragiastar IF"
   },
@@ -81779,7 +82018,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Sparkhearts Passion Girl\" or \"Sparkhearts Passion Anesh\" by sending face-up FIRE Attribute Spellcaster Type monsters from your field to the Graveyard as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material). Then, you can destroy 1 face-up Level 6 or lower Fiend or Warrior Type monster on your opponent's field.",
+    "effect": "Ritual Summon \"Sparkhearts Passion Girl\" or \"Sparkhearts Passion Anesh\" by sending face-up FIRE Attribute Spellcaster Type monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your field to the Graveyard as material (cannot use additional monsters as material). Then, you can destroy 1 face-up Level 6 or lower Fiend or Warrior Type monster on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
@@ -81808,7 +82047,7 @@
     "password": null,
     "is_legend": false,
     "title": "I Need Holy Water to Ward Off Evil Spirits!",
-    "_wiki_ts": "2026-04-22T10:12:11Z",
+    "_wiki_ts": "2026-12-01T17:13:59Z",
     "card_schema_version": 2,
     "raw_name_en": "I Need Holy Water to Ward Off Evil Spirits!"
   },
@@ -81877,7 +82116,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Sparkhearts Passion Girl\" or \"Sparkhearts Passion Makma\" by sending face-up FIRE Attribute Spellcaster Type monsters from your field to the Graveyard as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material). Then, you can destroy 1 face-up Level 6 or lower Beast or Winged Beast Type monster on your opponent's field.",
+    "effect": "Ritual Summon \"Sparkhearts Passion Girl\" or \"Sparkhearts Passion Makma\" by sending face-up FIRE Attribute Spellcaster Type monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your field to the Graveyard as material (cannot use additional monsters as material). Then, you can destroy 1 face-up Level 6 or lower Beast or Winged Beast Type monster on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
@@ -81906,7 +82145,7 @@
     "password": null,
     "is_legend": false,
     "title": "I'm Having Trouble with My Fields Being Destroyed!",
-    "_wiki_ts": "2026-04-22T10:12:05Z",
+    "_wiki_ts": "2026-12-01T17:15:17Z",
     "card_schema_version": 2,
     "raw_name_en": "I'm Having Trouble with My Fields Being Destroyed!"
   },
@@ -83034,6 +83273,7 @@
   {
     "name_ja": "捕らわれの竜姫",
     "name_ja_romaji": "Toraware no Ryūhime",
+    "name_ko": "사로잡힌 용공주",
     "attribute": "WATER",
     "types": "Wyrm / Effect",
     "card_type": null,
@@ -83061,7 +83301,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR009",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23721",
     "archseries": [
       "Star Protector"
@@ -83069,7 +83315,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Imprisoned Dragon Princess",
-    "_wiki_ts": "2026-08-21T16:19:39Z",
+    "_wiki_ts": "2026-12-02T15:04:27Z",
     "card_schema_version": 2,
     "raw_name_en": "The Imprisoned Dragon Princess"
   },
@@ -83877,6 +84123,7 @@
   {
     "name_ja": "インスタント・ギフト",
     "name_ja_romaji": "Insutanto Gifuto",
+    "name_ko": "인스턴트 기프트",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -83904,7 +84151,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR059",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23771",
     "archseries": [
       "Neos"
@@ -83912,7 +84165,7 @@
     "password": null,
     "is_legend": false,
     "title": "Instant Gift",
-    "_wiki_ts": "2026-08-21T16:29:59Z",
+    "_wiki_ts": "2026-12-02T15:08:06Z",
     "card_schema_version": 2,
     "raw_name_en": "Instant Gift"
   },
@@ -85449,7 +85702,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During a turn you have not Ritual Summoned a monster.",
-    "effect": "Ritual Summon \"Rabbewel Ivory\" by sending monsters from your hand to the Graveyard whose total Levels equal 6 or more as material (you cannot use more monsters than necessary as material). When a monster is Special Summoned by this effect, your opponent cannot activate Trap Cards.",
+    "effect": "Ritual Summon \"Rabbewel Ivory\" by sending monsters whose total Levels equal 6 or more from your hand to the Graveyard as material (cannot use additional monsters as material). When a monster is Special Summoned by this effect, your opponent cannot activate Trap Cards.",
     "flavor_text": null,
     "images": [
       {
@@ -85476,7 +85729,7 @@
     "password": null,
     "is_legend": false,
     "title": "Jeweled Tusk Ritual",
-    "_wiki_ts": "2026-08-20T22:11:48Z",
+    "_wiki_ts": "2026-12-01T17:16:54Z",
     "card_schema_version": 2,
     "raw_name_en": "Jeweled Tusk Ritual"
   },
@@ -87597,15 +87850,15 @@
     "def": 1000,
     "maximum_atk": null,
     "materials": null,
-    "condition": "This card's name becomes \"Pliage the Sacred Shooting Star\" while in the Graveyard.",
+    "condition": "This card's name becomes \"Priage of the Shooting Star\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "Send the top card of your Deck to the Graveyard.",
-    "effect": "This turn, this card's name becomes \"Pliage the Sacred Shooting Star\". Then, you can add 1 Normal Monster or 1 \"Fusion\" from your Graveyard to your hand.",
+    "effect": "This turn, this card's name becomes \"Priage of the Shooting Star\". Then, you can add 1 Normal Monster or 1 \"Fusion\" from your Graveyard to your hand.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "JourneyingPliage-RDAP03-JP-UR.png"
+        "file": "JourneyingPriage-RDAP03-JP-UR.png"
       }
     ],
     "sets_jp": [
@@ -87624,14 +87877,17 @@
     ],
     "database_id": "23449",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
-    "title": "Journeying Pliage",
-    "_wiki_ts": "2026-11-03T07:12:45Z",
+    "title": "Journeying Priage",
+    "_wiki_ts": "2026-12-03T12:08:06Z",
     "card_schema_version": 2,
-    "raw_name_en": "Journeying Pliage"
+    "former_titles": [
+      "Journeying Pliage"
+    ],
+    "raw_name_en": "Journeying Priage"
   },
   {
     "name_ja": "旅立ちの三賢者",
@@ -89906,6 +90162,7 @@
   {
     "name_ja": "コイツ",
     "name_ja_romaji": "Koitsu",
+    "name_ko": "코이츠",
     "attribute": "WATER",
     "types": "Fairy / Union / Effect",
     "card_type": null,
@@ -89933,13 +90190,19 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/AP03-KR043",
+        "name": "Advance Pack: Union Base",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23464",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Koitsu",
-    "_wiki_ts": "2026-07-10T16:52:07Z",
+    "_wiki_ts": "2026-12-01T22:09:52Z",
     "card_schema_version": 2,
     "raw_name_en": "Koitsu (Rush Duel)"
   },
@@ -91183,6 +91446,7 @@
   {
     "name_ja": "ラワン冒険隊が行く！！",
     "name_ja_romaji": "Rawan Bōkentai ga Iku!!",
+    "name_ko": "라완 모험대가 간다!!",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -91210,7 +91474,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR050",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23762",
     "archseries": [
       "Lauan Adventurers"
@@ -91218,13 +91488,14 @@
     "password": null,
     "is_legend": false,
     "title": "The Lauan Adventurers Are Go!!",
-    "_wiki_ts": "2026-08-21T16:27:46Z",
+    "_wiki_ts": "2026-12-02T15:07:20Z",
     "card_schema_version": 2,
     "raw_name_en": "The Lauan Adventurers Are Go!!"
   },
   {
     "name_ja": "ラワンリーダー・バルサー",
     "name_ja_romaji": "Rawan Rīdā Barusā",
+    "name_ko": "라완리더 바루사",
     "attribute": "WIND",
     "types": "Plant / Effect",
     "card_type": null,
@@ -91252,7 +91523,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR016",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23728",
     "archseries": [
       "Lauan Adventurers"
@@ -91260,13 +91537,14 @@
     "password": null,
     "is_legend": false,
     "title": "Lauan Leader Balsa",
-    "_wiki_ts": "2026-08-21T16:20:52Z",
+    "_wiki_ts": "2026-12-02T15:04:51Z",
     "card_schema_version": 2,
     "raw_name_en": "Lauan Leader Balsa"
   },
   {
     "name_ja": "ラワンマッチョ・デックス",
     "name_ja_romaji": "Rawan Matcho Dekkusu",
+    "name_ko": "라완마초 덱스",
     "attribute": "WIND",
     "types": "Plant / Union / Effect",
     "card_type": null,
@@ -91299,7 +91577,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR014",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23726",
     "archseries": [
       "Lauan Adventurers"
@@ -91307,13 +91591,14 @@
     "password": null,
     "is_legend": false,
     "title": "Lauan Macho Dex",
-    "_wiki_ts": "2026-09-13T15:07:55Z",
+    "_wiki_ts": "2026-12-02T15:17:14Z",
     "card_schema_version": 2,
     "raw_name_en": "Lauan Macho Dex"
   },
   {
     "name_ja": "ラワンマッパー・アイヴィ",
     "name_ja_romaji": "Rawan Mappā Aivi",
+    "name_ko": "라완매퍼 아이비",
     "attribute": "WIND",
     "types": "Plant / Union / Effect",
     "card_type": null,
@@ -91341,7 +91626,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR013",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23725",
     "archseries": [
       "Lauan Adventurers"
@@ -91349,13 +91640,14 @@
     "password": null,
     "is_legend": false,
     "title": "Lauan Mapper Ivy",
-    "_wiki_ts": "2026-08-21T16:20:23Z",
+    "_wiki_ts": "2026-12-02T15:16:19Z",
     "card_schema_version": 2,
     "raw_name_en": "Lauan Mapper Ivy"
   },
   {
     "name_ja": "ラワンシスター・ハート",
     "name_ja_romaji": "Rawan Shisutā Hāto",
+    "name_ko": "라완시스터 하트",
     "attribute": "WIND",
     "types": "Plant / Effect",
     "card_type": null,
@@ -91383,7 +91675,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR015",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23727",
     "archseries": [
       "Lauan Adventurers"
@@ -91391,7 +91689,7 @@
     "password": null,
     "is_legend": false,
     "title": "Lauan Sister Heart",
-    "_wiki_ts": "2026-08-21T16:20:42Z",
+    "_wiki_ts": "2026-12-02T15:04:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Lauan Sister Heart"
   },
@@ -91596,7 +91894,7 @@
     "condition": "This card is treated as a Legend Card while in the hand or Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Legend Lineage Saber\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 10 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Legend Lineage Saber\" by sending face-up monsters whose total Levels equal 10 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -91625,7 +91923,7 @@
     "password": null,
     "is_legend": false,
     "title": "Legend Advent",
-    "_wiki_ts": "2026-10-16T21:12:30Z",
+    "_wiki_ts": "2026-12-01T17:17:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Legend Advent"
   },
@@ -91890,7 +92188,7 @@
     "condition": "This card is treated as a Legend Card while in the hand or Graveyard.",
     "effect_types": null,
     "requirement": "During a turn you have not activated \"Legend Possessed\".",
-    "effect": "Ritual Summon \"Legend Lineage Magician\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 10 or more as material (you cannot use more monsters than necessary as material). You cannot use non-Legend monsters in the hand as material by this effect.",
+    "effect": "Ritual Summon \"Legend Lineage Magician\" by sending monsters whose total Levels equal 10 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material). You cannot use non-Legend monsters in the hand as material by this effect.",
     "flavor_text": null,
     "images": [
       {
@@ -91919,7 +92217,7 @@
     "password": null,
     "is_legend": false,
     "title": "Legend Possessed",
-    "_wiki_ts": "2026-07-02T01:53:01Z",
+    "_wiki_ts": "2026-12-01T17:19:06Z",
     "card_schema_version": 2,
     "raw_name_en": "Legend Possessed"
   },
@@ -92426,6 +92724,7 @@
     "name_ja": "伝説の種火",
     "name_ja_romaji": "Densetsu no Tanebi",
     "name_ko": "전설의 불씨",
+    "name_translated": "Legendary Pilot Light Seed",
     "attribute": "FIRE",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -92438,12 +92737,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During the turn you Normal Summoned this card.",
-    "effect": "Send the top 2 cards of your Deck to the Graveyard. Then, if you have a FIRE Attribute Pyro Type Legend monster in your Graveyard, you can destroy up to 2 face-up monsters on your opponent's field.",
+    "effect": "Send the top 2 cards of your Deck to the Graveyard. Then, if you have a FIRE Attribute Pyro Type Legend Monster in your Graveyard, you can destroy up to 2 face-up monsters on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "LegendarySparkseed-RD26S1-JP-SPR.png"
+        "file": "LegendaryKindling-RD26S1-JP-SPR.png"
       }
     ],
     "sets_jp": [
@@ -92469,10 +92768,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Legendary Sparkseed",
-    "_wiki_ts": "2026-10-20T16:38:02Z",
+    "title": "Legendary Kindling",
+    "_wiki_ts": "2026-12-01T12:32:34Z",
     "card_schema_version": 2,
-    "raw_name_en": "Legendary Sparkseed"
+    "former_titles": [
+      "Legendary Sparkseed"
+    ],
+    "raw_name_en": "Legendary Kindling"
   },
   {
     "name_ja": "伝説の剣",
@@ -92624,6 +92926,7 @@
   {
     "name_ja": "比翼レンリン",
     "name_ja_romaji": "Hiyoku Renrin",
+    "name_ko": "비익 렌린",
     "attribute": "DARK",
     "types": "Dragon / Union / Effect",
     "card_type": null,
@@ -92663,7 +92966,7 @@
     "password": null,
     "is_legend": false,
     "title": "Leng Ling",
-    "_wiki_ts": "2026-11-25T14:33:33Z",
+    "_wiki_ts": "2026-12-01T22:16:54Z",
     "card_schema_version": 2,
     "raw_name_en": "Leng Ling (Rush Duel)"
   },
@@ -93297,17 +93600,17 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Reveal 1 Warrior or Spellcaster Type Ritual Monster with 2500 or more DEF in your Extra Deck.",
-    "effect": "Set 1 Ritual Spell Card that mentions the monster revealed to meet the requirement from your Graveyard to your Spell & Trap Zone.",
+    "requirement": "Reveal 1 Warrior or Spellcaster Type Ritual Monster with 2500 or higher DEF in your Extra Deck.",
+    "effect": "Set 1 Ritual Spell that mentions the name of the monster revealed to meet the requirement, from your Graveyard to your Spell & Trap Zone.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "LightCallingGriffore-RDSD0E-JP-C.png"
+        "file": "GrifforetheBeckonerofLight-RDSD0E-JP-C.png"
       },
       {
         "artwork": 2,
-        "file": "LightCallingGriffore-RDS254-JP-OP.png"
+        "file": "GrifforetheBeckonerofLight-RDS254-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -93345,10 +93648,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Light-Calling Griffore",
-    "_wiki_ts": "2026-09-28T02:20:32Z",
+    "title": "Griffore the Beckoner of Light",
+    "_wiki_ts": "2026-12-01T09:27:12Z",
     "card_schema_version": 2,
-    "raw_name_en": "Light-Calling Griffore"
+    "former_titles": [
+      "Light-Calling Griffore"
+    ],
+    "raw_name_en": "Griffore the Beckoner of Light"
   },
   {
     "name_ja": "光纏竜－ラテス",
@@ -93771,7 +94077,7 @@
     "password": null,
     "is_legend": false,
     "title": "Lightning Voltcharge",
-    "_wiki_ts": "2025-04-16T03:52:26Z",
+    "_wiki_ts": "2026-12-01T08:08:06Z",
     "card_schema_version": 2,
     "raw_name_en": "Lightning Voltcharge"
   },
@@ -93856,7 +94162,7 @@
     "condition": "If you have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field, you can Special Summon this card from your hand face-up to your field.",
     "effect_types": null,
     "requirement": "If you have \"Lightning Voltcondor\" face-up on your field, send the top card of your Deck to the Graveyard.",
-    "effect": "This turn, this card can attack twice.",
+    "effect": "This card can attack twice this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -93885,7 +94191,7 @@
     "password": null,
     "is_legend": false,
     "title": "Lightning Volteagle",
-    "_wiki_ts": "2025-04-16T03:50:12Z",
+    "_wiki_ts": "2026-12-01T08:05:18Z",
     "card_schema_version": 2,
     "raw_name_en": "Lightning Volteagle"
   },
@@ -93905,7 +94211,7 @@
     "materials": null,
     "condition": "If you have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field, you can Special Summon this card from your hand face-up to your field.",
     "effect_types": null,
-    "requirement": "You have 10 or more cards in your Deck and \"Lightning Voltcondor\" face-up on your field.",
+    "requirement": "You have 10 or more cards in your Deck and you have \"Lightning Voltcondor\" face-up on your field.",
     "effect": "Draw 1 card.",
     "flavor_text": null,
     "images": [
@@ -93935,7 +94241,7 @@
     "password": null,
     "is_legend": false,
     "title": "Lightning Voltkite",
-    "_wiki_ts": "2025-04-16T03:50:45Z",
+    "_wiki_ts": "2026-12-01T08:06:21Z",
     "card_schema_version": 2,
     "raw_name_en": "Lightning Voltkite"
   },
@@ -98979,6 +99285,7 @@
   {
     "name_ja": "魔導兵騎ゼノ・ワン",
     "name_ja_romaji": "Madōheiki Zeno Wan",
+    "name_ko": "마도병의 기사 제노 원",
     "attribute": "WATER",
     "types": "Magical Knight / Fusion / Effect",
     "card_type": null,
@@ -99010,7 +99317,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR038",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23750",
     "archseries": [
       "Star Protector"
@@ -99018,13 +99331,14 @@
     "password": null,
     "is_legend": false,
     "title": "Magical Weapoknight Xeno One",
-    "_wiki_ts": "2026-08-21T16:25:33Z",
+    "_wiki_ts": "2026-12-02T15:06:17Z",
     "card_schema_version": 2,
     "raw_name_en": "Magical Weapoknight Xeno One"
   },
   {
     "name_ja": "魔導兵器トラクト",
     "name_ja_romaji": "Madōheiki Torakuto",
+    "name_ko": "마도병기 트랙트",
     "attribute": "WATER",
     "types": "Machine / Effect",
     "card_type": null,
@@ -99052,7 +99366,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR012",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23724",
     "archseries": [
       "Star Protector"
@@ -99060,7 +99380,7 @@
     "password": null,
     "is_legend": false,
     "title": "Magical Weapon Tract",
-    "_wiki_ts": "2026-08-21T16:20:16Z",
+    "_wiki_ts": "2026-12-02T15:04:41Z",
     "card_schema_version": 2,
     "raw_name_en": "Magical Weapon Tract"
   },
@@ -99119,7 +99439,7 @@
     "password": null,
     "is_legend": false,
     "title": "Magician of Black Chaos",
-    "_wiki_ts": "2026-09-28T02:22:50Z",
+    "_wiki_ts": "2026-12-01T08:13:39Z",
     "card_schema_version": 2,
     "raw_name_en": "Magician of Black Chaos (Rush Duel)"
   },
@@ -101009,7 +101329,7 @@
     "name_ja": "進軍するルイーズ",
     "name_ja_romaji": "Shingunsuru Ruīzu",
     "name_ko": "진군하는 루이즈",
-    "name_translated": "Marching Louise",
+    "name_translated": "Louise on the March",
     "attribute": "EARTH",
     "types": "Beast-Warrior / Effect",
     "card_type": null,
@@ -101022,16 +101342,16 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During the turn you Normal Summoned this card.",
-    "effect": "Send the top 2 cards of your Deck to the Graveyard. Then, you can Special Summon 1 monster with 1200 ATK/1500 DEF or 1400 ATK/1200 DEF from your Graveyard to your field in face-up Defense Position.",
+    "effect": "Send the top 2 cards of your Deck to the Graveyard. Then, you can Special Summon 1 monster with 1200 ATK and 1500 DEF or 1400 ATK and 1200 DEF from your Graveyard in face-up Defense Position to your field.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "MarchingBeaverWarrior-RDSD0E-JP-C.png"
+        "file": "BeaverWarriorontheMarch-RDSD0E-JP-C.png"
       },
       {
         "artwork": 2,
-        "file": "MarchingBeaverWarrior-RDS262-JP-OP.png"
+        "file": "BeaverWarriorontheMarch-RDS262-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -101069,10 +101389,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Marching Beaver Warrior",
-    "_wiki_ts": "2026-09-28T02:20:44Z",
+    "title": "Beaver Warrior on the March",
+    "_wiki_ts": "2026-12-01T12:33:25Z",
     "card_schema_version": 2,
-    "raw_name_en": "Marching Beaver Warrior"
+    "former_titles": [
+      "Marching Beaver Warrior"
+    ],
+    "raw_name_en": "Beaver Warrior on the March"
   },
   {
     "name_ja": "美ノ里のマロンキャット",
@@ -105641,6 +105964,7 @@
   {
     "name_ja": "夜半の繙き",
     "name_ja_romaji": "Yowa no Himotoki",
+    "name_ko": "한밤의 독서",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -105668,13 +105992,19 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR061",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23773",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Midnight Reading",
-    "_wiki_ts": "2026-08-21T16:30:28Z",
+    "_wiki_ts": "2026-12-02T15:08:15Z",
     "card_schema_version": 2,
     "raw_name_en": "Midnight Reading"
   },
@@ -106010,7 +106340,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Fusion Summon a monster that lists \"Elemental HERO Neos\" as material by shuffling monsters from your field or Graveyard into the owner's Deck as material.",
+    "effect": "Fusion Summon a monster that mentions \"Elemental HERO Neos\" as material by shuffling monsters from your field or Graveyard into the owner's Deck as material.",
     "flavor_text": null,
     "images": [
       {
@@ -106045,7 +106375,7 @@
     "password": null,
     "is_legend": false,
     "title": "Miracle Contact",
-    "_wiki_ts": "2026-07-02T01:28:47Z",
+    "_wiki_ts": "2026-12-02T01:16:15Z",
     "card_schema_version": 2,
     "raw_name_en": "Miracle Contact (Rush Duel)"
   },
@@ -107397,7 +107727,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Send 1 \"Offering to Isyria\", 1 \"Sarcophagus of Isyria\", and 1 \"Spirit of Isyria\" from your hand and/or face-down on your field to the Graveyard.",
-    "effect": "Ritual Summon \"Isyria, Deity of the Monumenthes\" by sending face-up \"Yorishiro of Isyria\" from your field to the Graveyard whose total Levels equal 4 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Isyria, Deity of the Monumenthes\" by sending face-up \"Yorishiro of Isyria\" whose total Levels equal 4 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -107426,7 +107756,7 @@
     "password": null,
     "is_legend": false,
     "title": "Monumenthes Festival -The Isyria Seance-",
-    "_wiki_ts": "2026-06-11T11:20:17Z",
+    "_wiki_ts": "2026-12-01T17:20:20Z",
     "card_schema_version": 2,
     "raw_name_en": "Monumenthes Festival -The Isyria Seance-"
   },
@@ -109023,6 +109353,7 @@
   {
     "name_ja": "謎の飛行植物は実在した！！",
     "name_ja_romaji": "Nazo no Hikōshokubutsu wa Jitsuzaishita!!",
+    "name_ko": "수수께끼의 비행식물은 실존한다!!",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -109050,7 +109381,13 @@
         "rarity": "Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR048",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23760",
     "archseries": [
       "Lauan Adventurers"
@@ -109058,7 +109395,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Mysterious Flying Plants Are Real!!",
-    "_wiki_ts": "2026-08-21T16:27:29Z",
+    "_wiki_ts": "2026-12-02T15:07:10Z",
     "card_schema_version": 2,
     "raw_name_en": "The Mysterious Flying Plants Are Real!!"
   },
@@ -110397,7 +110734,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon a Level 7 LIGHT Attribute Zombie Type monster by sending face-up Zombie Type monsters from your field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with Zombie Type monsters.",
+    "effect": "Ritual Summon a Level 7 LIGHT Attribute Zombie Type monster by sending face-up Zombie Type monsters whose total Levels equal 7 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, you can only attack with Zombie Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -110426,7 +110763,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Resize",
-    "_wiki_ts": "2026-02-26T21:20:51Z",
+    "_wiki_ts": "2026-12-01T17:21:48Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Resize"
   },
@@ -110447,7 +110784,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Necromaid Lurker\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Necromaid Lurker\" by sending face-up monsters whose total Levels equal 7 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -110480,7 +110817,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Stitch",
-    "_wiki_ts": "2026-02-26T21:21:49Z",
+    "_wiki_ts": "2026-12-01T17:22:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Stitch"
   },
@@ -111201,6 +111538,7 @@
   {
     "name_ja": "Ｎ・グラン・モール",
     "name_ja_romaji": "Neosupēshian Guran Mōru",
+    "name_ko": "네오 스페이시언 그랜드 몰",
     "attribute": "EARTH",
     "types": "Rock / Effect",
     "card_type": null,
@@ -111228,7 +111566,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR067",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23779",
     "archseries": [
       "Neos"
@@ -111236,7 +111580,7 @@
     "password": null,
     "is_legend": false,
     "title": "Neo-Spacian Grand Mole",
-    "_wiki_ts": "2026-08-21T16:44:07Z",
+    "_wiki_ts": "2026-12-02T15:08:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Neo-Spacian Grand Mole (Rush Duel)"
   },
@@ -111787,6 +112131,7 @@
   {
     "name_ja": "忍法 特殊変化の術",
     "name_ja_romaji": "Ninpō Tokushu Henge no Jutsu",
+    "name_ko": "인법 특수변신의 술",
     "name_translated": "Ninjitsu - Technique of Special Transformation",
     "attribute": null,
     "types": null,
@@ -111800,7 +112145,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon a WIND Attribute Warrior Type monster by sending face-up WIND Attribute Warrior Type monsters from your field to the Graveyard as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon a WIND Attribute Warrior Type monster by sending face-up WIND Attribute Warrior Type monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -111815,7 +112160,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR057",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23769",
     "archseries": [
       "Goe Goe"
@@ -111823,13 +112174,14 @@
     "password": null,
     "is_legend": false,
     "title": "Ninjitsu Art of Special Transformation",
-    "_wiki_ts": "2026-08-21T16:29:14Z",
+    "_wiki_ts": "2026-12-02T15:07:56Z",
     "card_schema_version": 2,
     "raw_name_en": "Ninjitsu Art of Special Transformation"
   },
   {
     "name_ja": "忍法 無敵変化の術",
     "name_ja_romaji": "Ninpō Muteki Henge no Jutsu",
+    "name_ko": "인법 무적변신의 술",
     "name_translated": "Ninjitsu - Technique of Invincible Transformation",
     "attribute": null,
     "types": null,
@@ -111843,7 +112195,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon a Level 8 monster with 2500 ATK/1500 DEF by sending face-up WIND Attribute Warrior Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, the monster Special Summoned by this effect cannot be destroyed by battle or card effects.",
+    "effect": "Ritual Summon a Level 8 monster with 2500 ATK/1500 DEF by sending face-up WIND Attribute Warrior Type monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, the monster Special Summoned by this effect cannot be destroyed by battle or card effects.",
     "flavor_text": null,
     "images": [
       {
@@ -111858,7 +112210,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR056",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23768",
     "archseries": [
       "Goe Goe"
@@ -111866,7 +112224,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ninjitsu Art of Ultimate Transformation",
-    "_wiki_ts": "2026-08-21T16:28:42Z",
+    "_wiki_ts": "2026-12-02T15:07:51Z",
     "card_schema_version": 2,
     "raw_name_en": "Ninjitsu Art of Ultimate Transformation"
   },
@@ -113330,6 +113688,7 @@
   {
     "name_ja": "町のアイドルおみつ",
     "name_ja_romaji": "Machi no Aidoru Omitsu",
+    "name_ko": "마을의 아이돌 오미츠",
     "attribute": "WIND",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -113357,7 +113716,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR025",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23737",
     "archseries": [
       "Goe Goe"
@@ -113365,7 +113730,7 @@
     "password": null,
     "is_legend": false,
     "title": "Omitsu the City's Idol",
-    "_wiki_ts": "2026-08-21T16:23:13Z",
+    "_wiki_ts": "2026-12-02T15:05:35Z",
     "card_schema_version": 2,
     "raw_name_en": "Omitsu the City's Idol"
   },
@@ -115491,6 +115856,7 @@
   {
     "name_ja": "ペアサイクロイド",
     "name_ja_romaji": "Pea Saikuroido",
+    "name_ko": "페어싸이크로이드",
     "attribute": "EARTH",
     "types": "Machine / Fusion / Effect",
     "card_type": null,
@@ -115530,7 +115896,7 @@
     "password": null,
     "is_legend": false,
     "title": "Pair Cycroid",
-    "_wiki_ts": "2026-11-25T15:09:50Z",
+    "_wiki_ts": "2026-12-01T18:14:52Z",
     "card_schema_version": 2,
     "raw_name_en": "Pair Cycroid (Rush Duel)"
   },
@@ -117739,6 +118105,7 @@
     "name_ja": "フェプタニクス・ドラゴン",
     "name_ja_romaji": "Feputanikusu Doragon",
     "name_ko": "펩타닉스 드래곤",
+    "name_translated": "Pheptanix Dragon",
     "attribute": "EARTH",
     "types": "Dragon / Effect",
     "card_type": null,
@@ -117750,13 +118117,13 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have another face-up High Dragon or Dragon Type monster on your field during the turn you Normal Summoned this card.",
+    "requirement": "During the turn you Normal Summoned this card, if you have another face-up High Dragon or Dragon Type monster on your field.",
     "effect": "Add 1 \"Steel Strike Dragon Metagias\" or \"Illusion Strike Dragon Miragias\" from your Graveyard to your hand. Then, you can add 1 \"Fusion\" from your Graveyard to your hand.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "PheptanixDragon-RDKP23-JP-C.png"
+        "file": "FeptanixDragon-RDKP23-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -117777,10 +118144,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Pheptanix Dragon",
-    "_wiki_ts": "2026-02-26T21:13:14Z",
+    "title": "Feptanix Dragon",
+    "_wiki_ts": "2026-12-01T17:07:46Z",
     "card_schema_version": 2,
-    "raw_name_en": "Pheptanix Dragon"
+    "former_titles": [
+      "Pheptanix Dragon"
+    ],
+    "raw_name_en": "Feptanix Dragon"
   },
   {
     "name_ja": "フィーラン・ドワーフ",
@@ -118981,7 +119351,7 @@
     "condition": "This card's name becomes \"Plasmatic Model Docking\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Plasmatic Model Another Rising Lystella\" by sending face-up Thunder Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with Thunder Type monsters.",
+    "effect": "Ritual Summon \"Plasmatic Model Another Rising Risteler\" by sending face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -119010,7 +119380,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Another Docking",
-    "_wiki_ts": "2025-11-11T09:40:08Z",
+    "_wiki_ts": "2026-12-01T17:28:22Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Another Docking"
   },
@@ -119030,7 +119400,7 @@
     "condition": "This card's name becomes \"Plasmatic Model Play\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Plasmatic Model Another Rising Blau\" or \"Plasmatic Model Rising Lystella\" by sending face-up Thunder Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with Thunder Type monsters.",
+    "effect": "Ritual Summon \"Plasmatic Model Another Rising Braun\" or \"Plasmatic Model Rising Risteler\" by sending face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -119064,7 +119434,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Another Play",
-    "_wiki_ts": "2026-09-02T07:32:48Z",
+    "_wiki_ts": "2026-12-01T17:29:47Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Another Play"
   },
@@ -119072,6 +119442,7 @@
     "name_ja": "Ｐ・Ｍ ＡＲ－ブラウ",
     "name_ja_romaji": "Purazumatikku Moderu Anazā Raijingu - Burau",
     "name_ko": "P·M AR－브라우",
+    "name_translated": "Plasmatic Model Another Rising - Brau",
     "attribute": "LIGHT",
     "types": "Thunder / Ritual / Effect",
     "card_type": null,
@@ -119089,7 +119460,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelAnotherRisingBlau-RDORP4-JP-UR.png"
+        "file": "PlasmaticModelAnotherRisingBraun-RDORP4-JP-UR.png"
       }
     ],
     "sets_jp": [
@@ -119112,10 +119483,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Another Rising Blau",
-    "_wiki_ts": "2026-09-02T07:32:39Z",
+    "title": "Plasmatic Model Another Rising Braun",
+    "_wiki_ts": "2026-12-01T12:52:30Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Another Rising Blau"
+    "former_titles": [
+      "Plasmatic Model Another Rising Blau"
+    ],
+    "raw_name_en": "Plasmatic Model Another Rising Braun"
   },
   {
     "name_ja": "Ｐ・Ｍ ＡＲ－リステラ",
@@ -119138,7 +119512,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelAnotherRisingLystella-RDKP22-JP-SR.png"
+        "file": "PlasmaticModelAnotherRisingRisteler-RDKP22-JP-SR.png"
       }
     ],
     "sets_jp": [
@@ -119161,15 +119535,19 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Another Rising Lystella",
-    "_wiki_ts": "2025-11-11T09:38:00Z",
+    "title": "Plasmatic Model Another Rising Risteler",
+    "_wiki_ts": "2026-12-01T10:43:11Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Another Rising Lystella"
+    "former_titles": [
+      "Plasmatic Model Another Rising Lystella"
+    ],
+    "raw_name_en": "Plasmatic Model Another Rising Risteler"
   },
   {
     "name_ja": "Ｐ・Ｍ ブラウ",
     "name_ja_romaji": "Purazumatikku Moderu Burau",
     "name_ko": "P·M 브라우",
+    "name_translated": "Plasmatic Model Brau",
     "attribute": "LIGHT",
     "types": "Thunder / Effect",
     "card_type": null,
@@ -119181,13 +119559,13 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Return 1 Thunder Type Ritual Monster with 1600 DEF from your Graveyard to the Extra Deck.",
+    "requirement": "Shuffle 1 Thunder Type Ritual Monster with 1600 DEF from your Graveyard into the Extra Deck.",
     "effect": "Destroy 1 face-up Level 8 or lower monster on your opponent's field. This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelBlau-RDKP21-JP-SR.png"
+        "file": "PlasmaticModelBraun-RDKP21-JP-SR.png"
       }
     ],
     "sets_jp": [
@@ -119210,10 +119588,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Blau",
-    "_wiki_ts": "2025-09-08T22:18:11Z",
+    "title": "Plasmatic Model Braun",
+    "_wiki_ts": "2026-12-01T12:51:17Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Blau"
+    "former_titles": [
+      "Plasmatic Model Blau"
+    ],
+    "raw_name_en": "Plasmatic Model Braun"
   },
   {
     "name_ja": "Ｐ・Ｍ バニッパー",
@@ -119280,7 +119661,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Plasmatic Model Rising Lenoir\" by sending face-up Thunder Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with Thunder Type monsters.",
+    "effect": "Ritual Summon \"Plasmatic Model Rising Lenoir\" by sending 1 or more face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -119309,7 +119690,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Docking",
-    "_wiki_ts": "2025-10-22T20:09:32Z",
+    "_wiki_ts": "2026-12-01T08:24:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Docking"
   },
@@ -119328,8 +119709,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.",
-    "effect": "Increase this card's Level by 4 until the end of this turn. Then, if you have not drawn a card during this Main Phase, you can draw 1 card.",
+    "requirement": "During the turn you Normal Summoned this card, Send 1 card from your hand to the Graveyard.",
+    "effect": "Increase this card's Level by 4 until the end of this turn. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
     "flavor_text": null,
     "images": [
       {
@@ -119362,7 +119743,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Lenoir",
-    "_wiki_ts": "2025-09-08T22:18:07Z",
+    "_wiki_ts": "2026-12-01T08:21:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Lenoir"
   },
@@ -119387,11 +119768,11 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelLystella-RDKP21-JP-SR.png"
+        "file": "PlasmaticModelRisteler-RDKP21-JP-SR.png"
       },
       {
         "artwork": 2,
-        "file": "PlasmaticModelLystella-RDKP21-JP-ScR-AA.png"
+        "file": "PlasmaticModelRisteler-RDKP21-JP-ScR-AA.png"
       }
     ],
     "sets_jp": [
@@ -119414,10 +119795,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Lystella",
-    "_wiki_ts": "2025-09-08T22:18:09Z",
+    "title": "Plasmatic Model Risteler",
+    "_wiki_ts": "2026-12-01T10:35:33Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Lystella"
+    "former_titles": [
+      "Plasmatic Model Lystella"
+    ],
+    "raw_name_en": "Plasmatic Model Risteler"
   },
   {
     "name_ja": "Ｐ・Ｍ メンテナンス",
@@ -119434,8 +119818,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Equip to 1 face-up LIGHT Attribute Thunder Type monster on your field.",
-    "effect": "The equipped monster gains 500 ATK, and its Level increases by 4. If the equipped monster is a Ritual Monster, it inflicts piercing battle damage.",
+    "requirement": "Equip this card to 1 face-up LIGHT Attribute Thunder Type monster on your field.",
+    "effect": "The equipped monster gains 500 ATK and its Level is increased by 4. If the equipped monster is a Ritual Monster, it inflicts piercing battle damage.",
     "flavor_text": null,
     "images": [
       {
@@ -119464,7 +119848,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Maintenance",
-    "_wiki_ts": "2025-09-08T22:19:35Z",
+    "_wiki_ts": "2026-12-01T08:23:39Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Maintenance"
   },
@@ -119533,7 +119917,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Plasmatic Model Rising Lystella\" or \"Plasmatic Model Rising Blau\" by sending face-up Thunder Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with Thunder Type monsters.",
+    "effect": "Ritual Summon \"Plasmatic Model Rising Risteler\" or \"Plasmatic Model Rising Braun\" by sending 1 or more face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -119562,7 +119946,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Play",
-    "_wiki_ts": "2025-10-22T20:09:41Z",
+    "_wiki_ts": "2026-12-01T10:44:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Play"
   },
@@ -119570,6 +119954,7 @@
     "name_ja": "Ｐ・Ｍ Ｒ－ブラウ",
     "name_ja_romaji": "Purazumatikku Moderu Raijingu - Burau",
     "name_ko": "P·MR－브라우",
+    "name_translated": "Plasmatic Model Rising - Brau",
     "attribute": "LIGHT",
     "types": "Thunder / Ritual / Effect",
     "card_type": null,
@@ -119587,7 +119972,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelRisingBlau-RDKP21-JP-R.png"
+        "file": "PlasmaticModelRisingBraun-RDKP21-JP-R.png"
       }
     ],
     "sets_jp": [
@@ -119610,10 +119995,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Rising Blau",
-    "_wiki_ts": "2025-09-08T22:19:20Z",
+    "title": "Plasmatic Model Rising Braun",
+    "_wiki_ts": "2026-12-01T12:51:54Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Rising Blau"
+    "former_titles": [
+      "Plasmatic Model Rising Blau"
+    ],
+    "raw_name_en": "Plasmatic Model Rising Braun"
   },
   {
     "name_ja": "Ｐ・Ｍ Ｒ－レノアール",
@@ -119631,7 +120019,7 @@
     "condition": null,
     "effect_types": "Continuous",
     "requirement": "None",
-    "effect": "During your turn, this card gains ATK equal to [its Level] x 200.",
+    "effect": "During your turn, this card gains ATK equal to [this card's Level] x 200.",
     "flavor_text": null,
     "images": [
       {
@@ -119660,7 +120048,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Rising Lenoir",
-    "_wiki_ts": "2025-09-08T22:19:16Z",
+    "_wiki_ts": "2026-12-01T08:22:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Rising Lenoir"
   },
@@ -119685,7 +120073,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PlasmaticModelRisingLystella-RDKP21-JP-R.png"
+        "file": "PlasmaticModelRisingRisteler-RDKP21-JP-R.png"
       }
     ],
     "sets_jp": [
@@ -119708,10 +120096,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Plasmatic Model Rising Lystella",
-    "_wiki_ts": "2026-03-22T16:44:25Z",
+    "title": "Plasmatic Model Rising Risteler",
+    "_wiki_ts": "2026-12-01T10:39:07Z",
     "card_schema_version": 2,
-    "raw_name_en": "Plasmatic Model Rising Lystella"
+    "former_titles": [
+      "Plasmatic Model Rising Lystella"
+    ],
+    "raw_name_en": "Plasmatic Model Rising Risteler"
   },
   {
     "name_ja": "Ｐ・Ｍ スマートオウル",
@@ -119758,7 +120149,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Smart Owl",
-    "_wiki_ts": "2025-09-08T22:18:02Z",
+    "_wiki_ts": "2026-12-01T08:19:57Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Smart Owl"
   },
@@ -119778,7 +120169,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Send this face-up card from your field to the Graveyard.",
-    "effect": "Add 1 \"Plasmatic Model Lenoir\" and/or \"Plasmatic Model Docking\" from your Graveyard to your hand. This turn, you can only attack with Thunder Type monsters.",
+    "effect": "Add up to 1 each of \"Plasmatic Model Lenoir\" and \"Plasmatic Model Docking\" from your Graveyard to your hand. This turn, you can only attack with Thunder Type monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -119816,7 +120207,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Sonic Horse",
-    "_wiki_ts": "2025-10-30T22:46:35Z",
+    "_wiki_ts": "2026-12-01T08:19:24Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Sonic Horse"
   },
@@ -119963,7 +120354,7 @@
     "password": null,
     "is_legend": false,
     "title": "Plasmatic Model Universe Glider",
-    "_wiki_ts": "2025-09-08T22:18:04Z",
+    "_wiki_ts": "2026-12-01T08:20:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Plasmatic Model Universe Glider"
   },
@@ -120496,6 +120887,7 @@
     "name_ja": "流聖のプリアージュ",
     "name_ja_romaji": "Ryūsei no Puriāju",
     "name_ko": "류성의 프리아쥬",
+    "name_translated": "Priage of the Sacred Shooting Star",
     "attribute": "LIGHT",
     "types": "Psychic / Effect",
     "card_type": null,
@@ -120507,17 +120899,17 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "You have not drawn a card during this Main Phase.",
+    "requirement": "If you have not drawn a card during the Main Phase.",
     "effect": "Add 1 \"Star Restart\" or \"Star of Beginning\" from your Graveyard to your hand. Then, draw 1 card.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "PliagetheSacredShootingStar-RDAP03-JP-C.png"
+        "file": "PriageoftheShootingStar-RDAP03-JP-C.png"
       },
       {
         "artwork": 2,
-        "file": "PliagetheSacredShootingStar-RDTB02-JP-ORR-AA.png"
+        "file": "PriageoftheShootingStar-RDTB02-JP-ORR-AA.png"
       }
     ],
     "sets_jp": [
@@ -120546,14 +120938,17 @@
     ],
     "database_id": "21114",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
-    "title": "Pliage the Sacred Shooting Star",
-    "_wiki_ts": "2026-11-03T07:12:50Z",
+    "title": "Priage of the Shooting Star",
+    "_wiki_ts": "2026-12-03T12:10:44Z",
     "card_schema_version": 2,
-    "raw_name_en": "Pliage the Sacred Shooting Star"
+    "former_titles": [
+      "Pliage the Sacred Shooting Star"
+    ],
+    "raw_name_en": "Priage of the Shooting Star"
   },
   {
     "name_ja": "星域のプリアージュ",
@@ -120567,7 +120962,7 @@
     "atk": 2700,
     "def": 3200,
     "maximum_atk": null,
-    "materials": "\"Pliage the Sacred Shooting Star\" + 1 Level 4 or lower DARK Attribute monster + 1 Normal Monster",
+    "materials": "\"Priage of the Shooting Star\" + 1 Level 4 or lower DARK Attribute monster + 1 Normal Monster",
     "condition": null,
     "effect_types": null,
     "requirement": "None",
@@ -120576,7 +120971,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PliagetheStarSanctuary-RDAP03-JP-UR.png"
+        "file": "PriagetheStarSanctuary-RDAP03-JP-UR.png"
       }
     ],
     "sets_jp": [
@@ -120595,19 +120990,23 @@
     ],
     "database_id": "23445",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
-    "title": "Pliage the Star Sanctuary",
-    "_wiki_ts": "2026-11-03T07:12:27Z",
+    "title": "Priage the Star Sanctuary",
+    "_wiki_ts": "2026-12-03T12:10:17Z",
     "card_schema_version": 2,
-    "raw_name_en": "Pliage the Star Sanctuary"
+    "former_titles": [
+      "Pliage the Star Sanctuary"
+    ],
+    "raw_name_en": "Priage the Star Sanctuary"
   },
   {
     "name_ja": "綺羅流聖のプリアージュ",
     "name_ja_romaji": "Kiraryūsei no Puriāju",
     "name_ko": "키라류성의 프리아쥬",
+    "name_translated": "Priage of the Shimmering Sacred Shooting Star",
     "attribute": "LIGHT",
     "types": "Psychic / Fusion / Effect",
     "card_type": null,
@@ -120616,7 +121015,7 @@
     "atk": 1700,
     "def": 2500,
     "maximum_atk": null,
-    "materials": "\"Pliage the Sacred Shooting Star\" + 1 Normal Monster",
+    "materials": "\"Priage of the Shooting Star\" + 1 Normal Monster",
     "condition": null,
     "effect_types": null,
     "requirement": "Send the top card of your Deck to the Graveyard.",
@@ -120625,11 +121024,11 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PliagetheStylishSacredShootingStar-RDAP03-JP-C.png"
+        "file": "PriageoftheShimmeringShootingStar-RDAP03-JP-C.png"
       },
       {
         "artwork": 2,
-        "file": "PliagetheStylishSacredShootingStar-RDAP03-JP-ORR.png"
+        "file": "PriageoftheShimmeringShootingStar-RDAP03-JP-ORR.png"
       }
     ],
     "sets_jp": [
@@ -120658,14 +121057,17 @@
     ],
     "database_id": "21301",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
-    "title": "Pliage the Stylish Sacred Shooting Star",
-    "_wiki_ts": "2026-11-03T07:15:56Z",
+    "title": "Priage of the Shimmering Shooting Star",
+    "_wiki_ts": "2026-12-03T12:11:07Z",
     "card_schema_version": 2,
-    "raw_name_en": "Pliage the Stylish Sacred Shooting Star"
+    "former_titles": [
+      "Pliage the Stylish Sacred Shooting Star"
+    ],
+    "raw_name_en": "Priage of the Shimmering Shooting Star"
   },
   {
     "name_ja": "プリアージュの星集め",
@@ -120688,7 +121090,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "PliagesClusteringStars-RDAP03-JP-SR.png"
+        "file": "PriagesClusteringStars-RDAP03-JP-SR.png"
       }
     ],
     "sets_jp": [
@@ -120707,14 +121109,17 @@
     ],
     "database_id": "23452",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
-    "title": "Pliage's Clustering Stars",
-    "_wiki_ts": "2026-11-03T07:13:28Z",
+    "title": "Priage's Clustering Stars",
+    "_wiki_ts": "2026-12-03T12:13:08Z",
     "card_schema_version": 2,
-    "raw_name_en": "Pliage's Clustering Stars"
+    "former_titles": [
+      "Pliage's Clustering Stars"
+    ],
+    "raw_name_en": "Priage's Clustering Stars"
   },
   {
     "name_ja": "惑精のプルアモネ",
@@ -121116,7 +121521,7 @@
     "password": null,
     "is_legend": true,
     "title": "Polymerization",
-    "_wiki_ts": "2026-11-03T07:15:51Z",
+    "_wiki_ts": "2026-12-03T12:06:29Z",
     "card_schema_version": 2,
     "raw_name_en": "Polymerization (Rush Duel)"
   },
@@ -121982,6 +122387,7 @@
   {
     "name_ja": "強力マシン・からくりウォーカー",
     "name_ja_romaji": "Kyōryoku Mashin Karakuri Wōkā",
+    "name_ko": "강력 머신 자동기계 워커",
     "attribute": "WIND",
     "types": "Warrior / Union / Effect",
     "card_type": null,
@@ -122009,7 +122415,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR030",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23742",
     "archseries": [
       "Goe Goe"
@@ -122017,7 +122429,7 @@
     "password": null,
     "is_legend": false,
     "title": "Powerful Machine Clockwork Walker",
-    "_wiki_ts": "2026-08-21T16:23:57Z",
+    "_wiki_ts": "2026-12-02T15:18:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Powerful Machine Clockwork Walker"
   },
@@ -123143,6 +123555,11 @@
         "code": "RD/AP03-KR048",
         "name": "Advance Pack: Union Base",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/KP26-KR002",
+        "name": "Headliner of Reigning",
+        "rarity": "Full Over Rush Rare"
       }
     ],
     "database_id": "16928",
@@ -123152,7 +123569,7 @@
     "password": null,
     "is_legend": false,
     "title": "Priestess of Wise Salvation",
-    "_wiki_ts": "2026-11-03T07:15:07Z",
+    "_wiki_ts": "2026-12-02T15:03:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Priestess of Wise Salvation"
   },
@@ -127123,8 +127540,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Reveal 1 LIGHT Attribute High Dragon Type Fusion Monster in your Extra Deck, and declare 1 card name listed as material on that monster.",
-    "effect": "This turn, this card's name becomes the name declared to meet the requirement. This turn, you can only attack with High Dragon and/or Dragon Type monsters.",
+    "requirement": "Reveal 1 LIGHT Attribute High Dragon Type Fusion Monster in your Extra Deck, and declare 1 Monster Card that is mentioned on that monster as material.",
+    "effect": "This turn, this card's name becomes the monster's card name that was declared to meet the requirement. You can only attack with High Dragon and Dragon Type monsters this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -127151,7 +127568,7 @@
     "password": null,
     "is_legend": false,
     "title": "Rare Dragorite",
-    "_wiki_ts": "2026-06-14T19:03:48Z",
+    "_wiki_ts": "2026-12-01T08:31:41Z",
     "card_schema_version": 2,
     "raw_name_en": "Rare Dragorite"
   },
@@ -127256,6 +127673,7 @@
   {
     "name_ja": "絶超デモンズダイブ",
     "name_ja_romaji": "Zecchō Demonzu Daibu",
+    "name_ko": "절초 데먼즈다이브",
     "name_translated": "Ultimate Demon's Dive",
     "attribute": null,
     "types": null,
@@ -127284,13 +127702,19 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR062",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23774",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Rebel's Dive",
-    "_wiki_ts": "2026-08-21T16:30:36Z",
+    "_wiki_ts": "2026-12-02T15:08:21Z",
     "card_schema_version": 2,
     "raw_name_en": "Rebel's Dive"
   },
@@ -128303,6 +128727,7 @@
   {
     "name_ja": "真紅眼の火竜",
     "name_ja_romaji": "Reddoaizu Māzu Doragon",
+    "name_ko": "붉은 눈의 화룡",
     "attribute": "DARK",
     "types": "Dragon / Effect",
     "card_type": null,
@@ -128330,7 +128755,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR034",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23746",
     "archseries": [
       "Red-Eyes"
@@ -128338,7 +128769,7 @@
     "password": null,
     "is_legend": false,
     "title": "Red-Eyes Mars Dragon",
-    "_wiki_ts": "2026-08-21T16:24:43Z",
+    "_wiki_ts": "2026-12-02T15:05:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Red-Eyes Mars Dragon"
   },
@@ -129640,6 +130071,7 @@
   {
     "name_ja": "大邪神 レシェフ",
     "name_ja_romaji": "Daijashin Reshefu",
+    "name_ko": "대사신 레세프",
     "attribute": "LIGHT",
     "types": "Fiend / Ritual / Effect",
     "card_type": null,
@@ -129676,13 +130108,19 @@
         "rarity": "Ultra Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR069",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23781",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Reshef the Dark Being",
-    "_wiki_ts": "2026-10-13T21:01:00Z",
+    "_wiki_ts": "2026-12-02T15:08:56Z",
     "card_schema_version": 2,
     "raw_name_en": "Reshef the Dark Being (Rush Duel)"
   },
@@ -130030,7 +130468,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Sengenjin\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Sengenjin\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -130053,7 +130491,7 @@
     "password": null,
     "is_legend": false,
     "title": "Revival of Sennen Genjin",
-    "_wiki_ts": "2026-11-06T14:40:38Z",
+    "_wiki_ts": "2026-12-01T17:31:23Z",
     "card_schema_version": 2,
     "raw_name_en": "Revival of Sennen Genjin"
   },
@@ -131693,7 +132131,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ritche of Hope",
-    "_wiki_ts": "2026-11-25T14:18:19Z",
+    "_wiki_ts": "2026-12-01T18:12:08Z",
     "card_schema_version": 2,
     "raw_name_en": "Ritche of Hope"
   },
@@ -131713,7 +132151,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Dead Core the Mad Fiend of Despair\" by sending face-up Fiend Type monsters from your field to the Graveyard whose total Levels equal 3 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Dead Core the Mad Fiend of Despair\" by sending face-up Fiend Type monsters whose total Levels equal 3 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -131742,7 +132180,7 @@
     "password": null,
     "is_legend": false,
     "title": "Rite of Despair",
-    "_wiki_ts": "2026-09-02T07:30:06Z",
+    "_wiki_ts": "2026-12-01T17:32:22Z",
     "card_schema_version": 2,
     "raw_name_en": "Rite of Despair"
   },
@@ -131762,7 +132200,7 @@
     "condition": "This card's name becomes \"Revival of Sennen Genjin\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Sengenjin\" or \"The Unstoppable Sengenjin\" by sending face-up EARTH Attribute monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, you can only attack with EARTH Attribute monsters.",
+    "effect": "Ritual Summon \"Sengenjin\" or \"The Unstoppable Sengenjin\" by sending face-up EARTH Attribute monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, you can only attack with EARTH Attribute monsters.",
     "flavor_text": null,
     "images": [
       {
@@ -131785,7 +132223,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ritual of Sennen Genjin",
-    "_wiki_ts": "2026-11-06T14:40:24Z",
+    "_wiki_ts": "2026-12-01T17:33:10Z",
     "card_schema_version": 2,
     "raw_name_en": "Ritual of Sennen Genjin"
   },
@@ -133288,8 +133726,9 @@
   },
   {
     "name_ja": "ローリング×ローリング",
-    "name_ja_romaji": "Rōringu Rōringu",
+    "name_ja_romaji": "Rōringu × Rōringu",
     "name_ko": "롤링×롤링",
+    "name_translated": "Rolling x Rolling",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -133301,13 +133740,13 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "If you have not drawn a card during this Main Phase, send 2 Dragon and/or Spellcaster Type monsters with 0 ATK/1400 DEF from your hand to the Graveyard.",
+    "requirement": "If you have not drawn a card during the Main Phase, you can send 2 monsters (Dragon and/or Spellcaster Type monsters with 0 ATK and 1400 DEF) from your hand to the Graveyard.",
     "effect": "Draw 3 cards.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "RollingxRolling-RDKP23-JP-C.png"
+        "file": "RollingRings-RDKP23-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -133330,10 +133769,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Rolling x Rolling",
-    "_wiki_ts": "2026-02-26T21:20:40Z",
+    "title": "Rolling Rings",
+    "_wiki_ts": "2026-12-01T12:55:11Z",
     "card_schema_version": 2,
-    "raw_name_en": "Rolling x Rolling"
+    "former_titles": [
+      "Rolling x Rolling"
+    ],
+    "raw_name_en": "Rolling Rings"
   },
   {
     "name_ja": "ロマンス・ピック",
@@ -133558,7 +134000,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Dead Core the Mad Fiend of Despair\" by sending Fiend Type monsters from your hand to the Graveyard whose total Levels equal 3 or more as material (you cannot use more monsters than necessary as material). Then, you can send the top 2 cards of your Deck to the Graveyard.",
+    "effect": "Ritual Summon \"Dead Core the Mad Fiend of Despair\" by sending Fiend Type monsters whose total Levels equal 3 or more from your hand to the Graveyard as material (cannot use additional monsters as material). Then, you can send the top 2 cards of your Deck to the Graveyard.",
     "flavor_text": null,
     "images": [
       {
@@ -133587,7 +134029,7 @@
     "password": null,
     "is_legend": false,
     "title": "Root of Despair",
-    "_wiki_ts": "2026-09-02T07:30:10Z",
+    "_wiki_ts": "2026-12-01T17:33:54Z",
     "card_schema_version": 2,
     "raw_name_en": "Root of Despair"
   },
@@ -134239,6 +134681,7 @@
   {
     "name_ja": "ロイヤルデモンズ・エクストリーム",
     "name_ja_romaji": "Roiyaru Demonzu Ekusutorīmu",
+    "name_ko": "로얄데먼즈 익스트림",
     "name_translated": "Royal Demon's Extreme",
     "attribute": "LIGHT",
     "types": "Fiend / Effect",
@@ -134267,7 +134710,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR006",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23718",
     "archseries": [
       "Royal Rebel's"
@@ -134275,13 +134724,14 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Extreme",
-    "_wiki_ts": "2026-08-21T16:19:14Z",
+    "_wiki_ts": "2026-12-02T15:04:12Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Extreme"
   },
   {
     "name_ja": "ロイヤルデモンズ・ファルセット",
     "name_ja_romaji": "Roiyaru Demonzu Farusetto",
+    "name_ko": "로얄데먼즈 팔세토",
     "name_translated": "Royal Demon's Falsetto",
     "attribute": "LIGHT",
     "types": "Fiend / Effect",
@@ -134310,7 +134760,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR005",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23717",
     "archseries": [
       "Royal Rebel's"
@@ -134318,7 +134774,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Falsetto",
-    "_wiki_ts": "2026-08-21T16:19:06Z",
+    "_wiki_ts": "2026-12-02T15:04:07Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Falsetto"
   },
@@ -134389,6 +134845,7 @@
   {
     "name_ja": "ロイヤルデモンズ・グレートミキサー",
     "name_ja_romaji": "Roiyaru Demonzu Gurēto Mikisā",
+    "name_ko": "로얄데먼즈 그레이트믹서",
     "name_translated": "Royal Demon's Great Mixer",
     "attribute": "LIGHT",
     "types": "Fiend / Effect",
@@ -134422,7 +134879,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR004",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23716",
     "archseries": [
       "Royal Rebel's"
@@ -134430,7 +134893,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Great Mixer",
-    "_wiki_ts": "2026-09-13T15:15:41Z",
+    "_wiki_ts": "2026-12-02T15:04:00Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Great Mixer"
   },
@@ -134756,7 +135219,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Heavy Metal",
-    "_wiki_ts": "2026-11-25T14:22:58Z",
+    "_wiki_ts": "2026-12-01T18:12:25Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Heavy Metal"
   },
@@ -135036,6 +135499,7 @@
   {
     "name_ja": "ロイヤルデモンズ・ピッチシフター",
     "name_ja_romaji": "Roiyaru Demonzu Pitchi Shifutā",
+    "name_ko": "로얄데먼즈 피치시프터",
     "name_translated": "Royal Demon's Pitch Shifter",
     "attribute": "LIGHT",
     "types": "Fiend / Effect",
@@ -135064,7 +135528,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR003",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23715",
     "archseries": [
       "Royal Rebel's"
@@ -135072,7 +135542,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Pitch Shifter",
-    "_wiki_ts": "2026-08-21T16:18:49Z",
+    "_wiki_ts": "2026-12-02T15:03:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Pitch Shifter"
   },
@@ -135256,6 +135726,7 @@
   {
     "name_ja": "ロイヤルデモンズ・スターティング",
     "name_ja_romaji": "Roiyaru Demonzu Sutātingu",
+    "name_ko": "로얄데먼즈 스타팅",
     "name_translated": "Royal Demon's Starting",
     "attribute": null,
     "types": null,
@@ -135284,7 +135755,13 @@
         "rarity": "Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR045",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23757",
     "archseries": [
       "Royal Rebel's"
@@ -135292,7 +135769,7 @@
     "password": null,
     "is_legend": false,
     "title": "Royal Rebel's Starting",
-    "_wiki_ts": "2026-08-21T16:27:00Z",
+    "_wiki_ts": "2026-12-02T15:06:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Royal Rebel's Starting"
   },
@@ -135696,6 +136173,7 @@
   {
     "name_ja": "アルテネの聖盾",
     "name_ja_romaji": "Arutene no Seijun",
+    "name_ko": "아르테네의 성순",
     "attribute": "LIGHT",
     "types": "Fairy / Union / Effect",
     "card_type": null,
@@ -135723,7 +136201,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR032",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23744",
     "archseries": [
       "Arthenée"
@@ -135731,13 +136215,14 @@
     "password": null,
     "is_legend": false,
     "title": "The Sacred Shield of Arthenée",
-    "_wiki_ts": "2026-08-21T16:24:12Z",
+    "_wiki_ts": "2026-12-02T15:21:27Z",
     "card_schema_version": 2,
     "raw_name_en": "The Sacred Shield of Arthenée"
   },
   {
     "name_ja": "アルテネの聖槍",
     "name_ja_romaji": "Arutene no Seisō",
+    "name_ko": "아르테네의 성창",
     "attribute": "LIGHT",
     "types": "Fairy / Union / Effect",
     "card_type": null,
@@ -135765,7 +136250,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR031",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23743",
     "archseries": [
       "Arthenée"
@@ -135773,7 +136264,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Sacred Spear of Arthenée",
-    "_wiki_ts": "2026-08-21T16:24:04Z",
+    "_wiki_ts": "2026-12-02T15:20:36Z",
     "card_schema_version": 2,
     "raw_name_en": "The Sacred Spear of Arthenée"
   },
@@ -135890,6 +136381,7 @@
   {
     "name_ja": "アルテネの聖戦",
     "name_ja_romaji": "Arutene no Seisen",
+    "name_ko": "아르테네의 성전",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -135921,7 +136413,13 @@
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR058",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      }
+    ],
     "database_id": "23770",
     "archseries": [
       "Arthenée"
@@ -135929,7 +136427,7 @@
     "password": null,
     "is_legend": false,
     "title": "Sacred War of Arthenée",
-    "_wiki_ts": "2026-08-22T09:36:33Z",
+    "_wiki_ts": "2026-12-02T15:08:01Z",
     "card_schema_version": 2,
     "raw_name_en": "Sacred War of Arthenée"
   },
@@ -136896,6 +137394,7 @@
   {
     "name_ja": "からくり忍者ＳＡＳＵＫＥ",
     "name_ja_romaji": "Karakuri Ninja Sasuke",
+    "name_ko": "자동기계 첩자 SASUKE",
     "attribute": "WIND",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -136923,7 +137422,13 @@
         "rarity": "Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR026",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23738",
     "archseries": [
       "Goe Goe"
@@ -136931,7 +137436,7 @@
     "password": null,
     "is_legend": false,
     "title": "Sasuke the Clockwork Ninja",
-    "_wiki_ts": "2026-08-21T16:23:24Z",
+    "_wiki_ts": "2026-12-02T15:05:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Sasuke the Clockwork Ninja"
   },
@@ -139694,13 +140199,12 @@
     ],
     "database_id": "21497",
     "archseries": [
-      "Sevens Road",
-      "Strike Dragon"
+      "Sevens Road"
     ],
     "password": null,
     "is_legend": false,
     "title": "Sevens Knight the Multistrike Dragon Knight",
-    "_wiki_ts": "2025-12-31T08:12:47Z",
+    "_wiki_ts": "2026-12-04T00:50:41Z",
     "card_schema_version": 2,
     "raw_name_en": "Sevens Knight the Multistrike Dragon Knight"
   },
@@ -142621,7 +143125,7 @@
     "password": null,
     "is_legend": false,
     "title": "Shiny Shady",
-    "_wiki_ts": "2026-11-25T14:48:05Z",
+    "_wiki_ts": "2026-12-01T18:13:09Z",
     "card_schema_version": 2,
     "raw_name_en": "Shiny Shady"
   },
@@ -144664,7 +145168,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Gaigustvelgr the Defiant Soulclad Sword\" by sending face-up Zombie Type monsters from your field to the Graveyard whose total Levels equal 5 or more as material (you cannot use more monsters than necessary as material). Then, if you sent a monster whose original name is \"Gaigust the Defiant Soul\" to the Graveyard by this effect, you can destroy 1 face-down card on your opponent's field.",
+    "effect": "Ritual Summon \"Gaigustvelgr the Defiant Soulclad Sword\" by sending face-up Zombie Type monsters whose total Levels equal 5 or more from your field to the Graveyard as material (cannot use additional monsters as material). Then, if you sent a monster whose original name is \"Gaigust the Defiant Soul\" to the Graveyard by this effect, you can destroy 1 face-down card on your opponent's field.",
     "flavor_text": null,
     "images": [
       {
@@ -144693,7 +145197,7 @@
     "password": null,
     "is_legend": false,
     "title": "Skullrise Squall",
-    "_wiki_ts": "2026-04-22T10:10:31Z",
+    "_wiki_ts": "2026-12-01T17:35:02Z",
     "card_schema_version": 2,
     "raw_name_en": "Skullrise Squall"
   },
@@ -144713,7 +145217,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Souffraruda the Defiant Soulclad Scripture\" by sending face-up Zombie Type monsters from your field to the Graveyard whose total Levels equal 3 or more as material (you cannot use more monsters than necessary as material). Then, if you sent a monster whose original name is \"Souffraes the Defiant Soul\" to the Graveyard by this effect, you can draw 1 card.",
+    "effect": "Ritual Summon \"Souffraruda the Defiant Soulclad Scripture\" by sending face-up Zombie Type monsters whose total Levels equal 3 or more from your field to the Graveyard as material (cannot use additional monsters as material). Then, if you sent a monster whose original name is \"Souffraes the Defiant Soul\" to the Graveyard by this effect, you can draw 1 card.",
     "flavor_text": null,
     "images": [
       {
@@ -144742,7 +145246,7 @@
     "password": null,
     "is_legend": false,
     "title": "Skullrise Violent",
-    "_wiki_ts": "2026-04-22T10:10:37Z",
+    "_wiki_ts": "2026-12-01T17:35:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Skullrise Violent"
   },
@@ -145373,6 +145877,7 @@
   {
     "name_ja": "救惺の狂撃 スレイ",
     "name_ja_romaji": "Kyūsei no Kyōgeki Surei",
+    "name_ko": "구성의 광격 슬레이",
     "name_translated": "Slay the Wise Salvation Mad Strike",
     "attribute": "WATER",
     "types": "Spellcaster / Effect",
@@ -145401,7 +145906,13 @@
         "rarity": "Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR010",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23722",
     "archseries": [
       "Star Protector"
@@ -145409,7 +145920,7 @@
     "password": null,
     "is_legend": false,
     "title": "Slay the Star Protector's Gunslinger",
-    "_wiki_ts": "2026-08-21T16:19:47Z",
+    "_wiki_ts": "2026-12-02T15:04:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Slay the Star Protector's Gunslinger"
   },
@@ -145966,6 +146477,7 @@
   {
     "name_ja": "ソイツとドイツ",
     "name_ja_romaji": "Soitsu to Doitsu",
+    "name_ko": "소이츠와 도이츠",
     "name_translated": "That Guy and Which Guy?",
     "attribute": "WIND",
     "types": "Fairy / Fusion / Effect",
@@ -145994,13 +146506,19 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR040",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23752",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Soitsu and Doitsu",
-    "_wiki_ts": "2026-09-11T16:20:21Z",
+    "_wiki_ts": "2026-12-02T15:06:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Soitsu and Doitsu"
   },
@@ -146735,6 +147253,7 @@
   {
     "name_ja": "放課後に聞こえるピアノの音",
     "name_ja_romaji": "Hōkago ni Kikoeru Piano no Oto",
+    "name_ko": "방과 후에 들려오는 피아노 소리",
     "attribute": "DARK",
     "types": "Zombie / Effect",
     "card_type": null,
@@ -146762,7 +147281,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR008",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23720",
     "archseries": [
       "Ghost Story"
@@ -146770,7 +147295,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Sounds of a Piano Heard After School",
-    "_wiki_ts": "2026-08-21T16:19:31Z",
+    "_wiki_ts": "2026-12-02T15:04:22Z",
     "card_schema_version": 2,
     "raw_name_en": "The Sounds of a Piano Heard After School"
   },
@@ -147278,7 +147803,7 @@
     "password": null,
     "is_legend": false,
     "title": "Spark Voltegg",
-    "_wiki_ts": "2025-04-16T03:52:02Z",
+    "_wiki_ts": "2026-12-01T08:07:35Z",
     "card_schema_version": 2,
     "raw_name_en": "Spark Voltegg"
   },
@@ -149416,7 +149941,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During your Main Phase that you Normal or Special Summoned this card.",
-    "effect": "Send the top 3 cards of your Deck to the Graveyard. Then, you can Fusion Summon a monster that mentions \"Spirit of the Stars\" or \"Pliage the Sacred Shooting Star\" as material by sending monsters from your hand or field to the Graveyard as material.",
+    "effect": "Send the top 3 cards of your Deck to the Graveyard. Then, you can Fusion Summon a monster that mentions \"Spirit of the Stars\" or \"Priage of the Shooting Star\" as material by sending monsters from your hand or field to the Graveyard as material.",
     "flavor_text": null,
     "images": [
       {
@@ -149440,12 +149965,12 @@
     ],
     "database_id": "23450",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Spirit of the Stars",
-    "_wiki_ts": "2026-11-03T07:12:54Z",
+    "_wiki_ts": "2026-12-03T12:15:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Spirit of the Stars"
   },
@@ -149466,7 +149991,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "Send 1 card from your hand to the Graveyard.",
-    "effect": "This turn, this card's name becomes \"Spirit of the Stars\". Then, you can add 1 \"Pliage the Sacred Shooting Star\" from your Graveyard to your hand.",
+    "effect": "This turn, this card's name becomes \"Spirit of the Stars\". Then, you can add 1 \"Priage of the Shooting Star\" from your Graveyard to your hand.",
     "flavor_text": null,
     "images": [
       {
@@ -149495,12 +150020,12 @@
     ],
     "database_id": "23451",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Spirit Sprite of the Stars",
-    "_wiki_ts": "2026-11-03T07:12:58Z",
+    "_wiki_ts": "2026-12-03T12:15:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Spirit Sprite of the Stars"
   },
@@ -150529,6 +151054,7 @@
   {
     "name_ja": "健康自慢、はじめっ！",
     "name_ja_romaji": "Kenkōjiman, Hajimee!",
+    "name_ko": "건강자랑, 시작!",
     "attribute": null,
     "types": null,
     "card_type": "Trap",
@@ -150556,7 +151082,13 @@
         "rarity": "Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR064",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare, Secret Rare"
+      }
+    ],
     "database_id": "23776",
     "archseries": [
       "Healthie"
@@ -150564,7 +151096,7 @@
     "password": null,
     "is_legend": false,
     "title": "Staaart Boasting About Your Health!",
-    "_wiki_ts": "2026-08-21T16:30:51Z",
+    "_wiki_ts": "2026-12-02T15:08:30Z",
     "card_schema_version": 2,
     "raw_name_en": "Staaart Boasting About Your Health!"
   },
@@ -150898,18 +151430,19 @@
     ],
     "database_id": "20878",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star of Beginning",
-    "_wiki_ts": "2026-11-03T07:11:32Z",
+    "_wiki_ts": "2026-12-03T12:15:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Star of Beginning"
   },
   {
     "name_ja": "救惺覚醒",
     "name_ja_romaji": "Kyūsei Kakusei",
+    "name_ko": "구성각성",
     "name_translated": "Wise Salvation Awakening",
     "attribute": null,
     "types": null,
@@ -150943,7 +151476,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR047",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23759",
     "archseries": [
       "Star Protector"
@@ -150951,13 +151490,14 @@
     "password": null,
     "is_legend": false,
     "title": "Star Protector Awakening",
-    "_wiki_ts": "2026-09-13T15:23:01Z",
+    "_wiki_ts": "2026-12-02T15:07:05Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Protector Awakening"
   },
   {
     "name_ja": "救惺招集",
     "name_ja_romaji": "Kyūsei Shōshū",
+    "name_ko": "구성초집",
     "name_translated": "Wise Salvation Calling",
     "attribute": null,
     "types": null,
@@ -150986,7 +151526,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR046",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23758",
     "archseries": [
       "Star Protector"
@@ -150994,13 +151540,14 @@
     "password": null,
     "is_legend": false,
     "title": "Star Protector Calling",
-    "_wiki_ts": "2026-08-21T16:27:11Z",
+    "_wiki_ts": "2026-12-02T15:07:00Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Protector Calling"
   },
   {
     "name_ja": "救惺奪還",
     "name_ja_romaji": "Kyūsei Dakkan",
+    "name_ko": "구성탈환",
     "name_translated": "Wise Salvation Recapture",
     "attribute": null,
     "types": null,
@@ -151029,7 +151576,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR063",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23775",
     "archseries": [
       "Star Protector"
@@ -151037,7 +151590,7 @@
     "password": null,
     "is_legend": false,
     "title": "Star Protector Recapture",
-    "_wiki_ts": "2026-08-21T16:30:44Z",
+    "_wiki_ts": "2026-12-02T15:08:26Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Protector Recapture"
   },
@@ -151174,12 +151727,12 @@
     ],
     "database_id": "18951",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star Replacer",
-    "_wiki_ts": "2026-05-26T01:15:10Z",
+    "_wiki_ts": "2026-12-03T12:15:42Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Replacer"
   },
@@ -151223,12 +151776,12 @@
     ],
     "database_id": "23448",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star Replete",
-    "_wiki_ts": "2026-11-03T07:12:41Z",
+    "_wiki_ts": "2026-12-03T12:15:53Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Replete"
   },
@@ -151272,12 +151825,12 @@
     ],
     "database_id": "23446",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star Replete of the Star Sanctuary",
-    "_wiki_ts": "2026-11-03T07:12:31Z",
+    "_wiki_ts": "2026-12-03T12:16:04Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Replete of the Star Sanctuary"
   },
@@ -151360,12 +151913,12 @@
     ],
     "database_id": "16929",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star Restart",
-    "_wiki_ts": "2026-11-03T07:13:03Z",
+    "_wiki_ts": "2026-12-03T12:15:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Restart"
   },
@@ -151409,12 +151962,12 @@
     ],
     "database_id": "23455",
     "archseries": [
-      "Pliage"
+      "Priage"
     ],
     "password": null,
     "is_legend": false,
     "title": "Star Sanctuary of the Beginning",
-    "_wiki_ts": "2026-11-03T07:13:45Z",
+    "_wiki_ts": "2026-12-03T12:16:11Z",
     "card_schema_version": 2,
     "raw_name_en": "Star Sanctuary of the Beginning"
   },
@@ -152745,7 +153298,7 @@
     "password": null,
     "is_legend": false,
     "title": "Straigh the Noodle Ninja",
-    "_wiki_ts": "2026-06-11T11:15:12Z",
+    "_wiki_ts": "2026-12-01T08:52:38Z",
     "card_schema_version": 2,
     "raw_name_en": "Straigh the Noodle Ninja"
   },
@@ -156336,6 +156889,7 @@
   {
     "name_ja": "赫奕たる魔剣スルト",
     "name_ja_romaji": "Kakuyakutaru Maken Suruto",
+    "name_ko": "혁혁한 마검 수르트",
     "attribute": "FIRE",
     "types": "Pyro / Effect",
     "card_type": null,
@@ -156367,13 +156921,19 @@
         "rarity": "Ultra Rare, Over Rush Rare (Premium Black Version)"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KRS00",
+        "name": "Headliner of Reigning",
+        "rarity": "Ultra Rare, Over Rush Rare (Premium Black Version)"
+      }
+    ],
     "database_id": "23782",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Surtr the Brilliant Magical Sword",
-    "_wiki_ts": "2026-10-08T16:00:20Z",
+    "_wiki_ts": "2026-12-02T15:11:22Z",
     "card_schema_version": 2,
     "raw_name_en": "Surtr the Brilliant Magical Sword"
   },
@@ -156431,6 +156991,7 @@
   {
     "name_ja": "ＳＷ－阿修羅副打",
     "name_ja_romaji": "Sayonara Wepon - Ashura Batto",
+    "name_ko": "SW－아슈라 배트",
     "name_translated": "Sayonara Weapon - Asura Bat",
     "attribute": "FIRE",
     "types": "Warrior / Union / Effect",
@@ -156459,7 +157020,13 @@
         "rarity": "Common, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/AP03-KR032",
+        "name": "Advance Pack: Union Base",
+        "rarity": "Common, Secret Rare"
+      }
+    ],
     "database_id": "23458",
     "archseries": [
       "Baseball"
@@ -156467,7 +157034,7 @@
     "password": null,
     "is_legend": false,
     "title": "SW - Asura Bat",
-    "_wiki_ts": "2026-07-10T16:50:26Z",
+    "_wiki_ts": "2026-12-01T22:07:21Z",
     "card_schema_version": 2,
     "raw_name_en": "SW - Asura Bat"
   },
@@ -157415,6 +157982,7 @@
   {
     "name_ja": "ひとやすみ",
     "name_ja_romaji": "Hitoyasumi",
+    "name_ko": "한숨 돌리기",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -157442,7 +158010,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR055",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23767",
     "archseries": [
       "Goe Goe"
@@ -157450,7 +158024,7 @@
     "password": null,
     "is_legend": false,
     "title": "Take A Short Break",
-    "_wiki_ts": "2026-10-26T15:37:59Z",
+    "_wiki_ts": "2026-12-02T15:07:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Take A Short Break"
   },
@@ -158995,7 +159569,7 @@
   {
     "name_ja": "三重騎",
     "name_ja_romaji": "Sanjūki",
-    "name_translated": "Three Heavy Cavalries",
+    "name_translated": "The Three Heavy Cavalries",
     "attribute": null,
     "types": null,
     "card_type": "Trap",
@@ -159013,7 +159587,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "ThreeCavalteers-RDB232-JP-C.png"
+        "file": "TheThreeCavalteers-RDB232-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -159028,10 +159602,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Three Cavalteers",
-    "_wiki_ts": "2024-12-06T10:12:35Z",
+    "title": "The Three Cavalteers",
+    "_wiki_ts": "2026-12-01T12:34:43Z",
     "card_schema_version": 2,
-    "raw_name_en": "Three Cavalteers"
+    "former_titles": [
+      "Three Cavalteers"
+    ],
+    "raw_name_en": "The Three Cavalteers"
   },
   {
     "name_ja": "ゲッコーの３不思議",
@@ -159238,6 +159815,7 @@
   {
     "name_ja": "健康あってのもの投げ！",
     "name_ja_romaji": "Kenkō-atte no Mononage!",
+    "name_ko": "건강한 몸으로 힘찬 던지기!",
     "attribute": null,
     "types": null,
     "card_type": "Spell",
@@ -159265,7 +159843,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR053",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23765",
     "archseries": [
       "Healthie"
@@ -159273,7 +159857,7 @@
     "password": null,
     "is_legend": false,
     "title": "A Throw Thanks to Good Health!",
-    "_wiki_ts": "2026-08-21T16:28:16Z",
+    "_wiki_ts": "2026-12-02T15:07:37Z",
     "card_schema_version": 2,
     "raw_name_en": "A Throw Thanks to Good Health!"
   },
@@ -159606,6 +160190,7 @@
   {
     "name_ja": "サンダービート・クラッシュ",
     "name_ja_romaji": "Sandābīto Kurasshu",
+    "name_ko": "썬더비트 크러시",
     "name_translated": "Thunderbeat Crash",
     "attribute": "LIGHT",
     "types": "Thunder / Effect",
@@ -159634,7 +160219,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR007",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23719",
     "archseries": [
       "Thunderbeetle"
@@ -159642,7 +160233,7 @@
     "password": null,
     "is_legend": false,
     "title": "Thunderbeetle Crash",
-    "_wiki_ts": "2026-08-21T16:19:22Z",
+    "_wiki_ts": "2026-12-02T15:04:17Z",
     "card_schema_version": 2,
     "raw_name_en": "Thunderbeetle Crash"
   },
@@ -160022,7 +160613,7 @@
     "password": null,
     "is_legend": false,
     "title": "Tide-Ride Bluefin",
-    "_wiki_ts": "2026-11-01T13:41:03Z",
+    "_wiki_ts": "2026-12-01T16:52:36Z",
     "card_schema_version": 2,
     "raw_name_en": "Tide-Ride Bluefin"
   },
@@ -164683,7 +165274,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "If your opponent has a face-up Level 7 or higher monster on their field, send the top card of your Deck to the Graveyard.",
-    "effect": "Choose 1 face-up Dragon Type monster on your field, and it gains 500 ATK until the end of this turn. Then, if you chose \"Twin Edge Dragon\" by this effect, it gains an additional 500 ATK until the end of this turn.",
+    "effect": "1 face-up Dragon Type monster on your field gains 500 ATK until the end of this turn. Then, if it was \"Twin Edge Dragon\", it gains another 500 ATK until the end of this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -164710,7 +165301,7 @@
     "password": null,
     "is_legend": false,
     "title": "Twin Edge Fire Dragon",
-    "_wiki_ts": "2024-12-06T10:48:30Z",
+    "_wiki_ts": "2026-12-01T08:09:36Z",
     "card_schema_version": 2,
     "raw_name_en": "Twin Edge Fire Dragon"
   },
@@ -166205,6 +166796,7 @@
   {
     "name_ja": "ＵＭＰスカイフォルビア",
     "name_ja_romaji": "Yū Emu Pī Sukaiforubia",
+    "name_ko": "UMP 스카이폴비아",
     "attribute": "WIND",
     "types": "Plant / Effect",
     "card_type": null,
@@ -166232,7 +166824,13 @@
         "rarity": "Common"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR017",
+        "name": "Headliner of Reigning",
+        "rarity": "Common"
+      }
+    ],
     "database_id": "23729",
     "archseries": [
       "Lauan Adventurers"
@@ -166240,7 +166838,7 @@
     "password": null,
     "is_legend": false,
     "title": "UMP Sky Forbia",
-    "_wiki_ts": "2026-08-23T16:20:21Z",
+    "_wiki_ts": "2026-12-02T15:04:55Z",
     "card_schema_version": 2,
     "raw_name_en": "UMP Sky Forbia"
   },
@@ -166497,8 +167095,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Send the top card of your Deck to the Graveyard, and declare 1 card name from among \"X-Head Cannon\", \"Y-Dragon Head\", and \"Z-Metal Tank\".",
-    "effect": "This turn, this card's name becomes the name declared to meet the requirement. Then, you can Special Summon 1 Level 6 LIGHT Attribute Machine Type Fusion Monster from your Graveyard to your field in face-up Defense Position.",
+    "requirement": "Send the top card of your Deck to the Graveyard, and declare 1 monster from among \"X-Head Cannon\", \"Y-Dragon Head\", and \"Z-Metal Tank\".",
+    "effect": "This turn, this card's name becomes the monster's card name that was declared to meet the requirement. Then, you can Special Summon 1 Level 6 LIGHT Attribute Machine Type Fusion Monster from your Graveyard to your field in face-up Defense Position.",
     "flavor_text": null,
     "images": [
       {
@@ -166527,7 +167125,7 @@
     "password": null,
     "is_legend": false,
     "title": "Union Supporter",
-    "_wiki_ts": "2026-11-03T07:12:14Z",
+    "_wiki_ts": "2026-12-01T18:18:21Z",
     "card_schema_version": 2,
     "raw_name_en": "Union Supporter"
   },
@@ -167951,8 +168549,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "Reveal 1 Level 9 Galaxy Type Fusion Monster in your Extra Deck, and declare 1 card name listed as material on that monster.",
-    "effect": "This turn, if you use this face-up card as material for a Fusion Summon by the effect of \"Fusion\", its name becomes the name declared to meet the requirement.",
+    "requirement": "Reveal 1 Level 9 Galaxy Type Fusion Monster in your Extra Deck, and declare 1 monster that is mentioned on that monster as material.",
+    "effect": "This turn, if you use this face-up card as material for a Fusion Summon by the effect of \"Fusion\", its name becomes the monster's card name that was declared to meet the requirement.",
     "flavor_text": null,
     "images": [
       {
@@ -167983,7 +168581,7 @@
     "password": null,
     "is_legend": false,
     "title": "Variable Stellarizer",
-    "_wiki_ts": "2026-06-14T18:58:32Z",
+    "_wiki_ts": "2026-12-01T18:23:52Z",
     "card_schema_version": 2,
     "raw_name_en": "Variable Stellarizer"
   },
@@ -168125,7 +168723,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Fusion Summon a monster that lists \"The Dragias\" as material by shuffling 1 or more Normal Monsters from your field and 1 or more monsters from your Graveyard into the owner's Deck as material. Dragon Type monsters cannot be used as material by this effect, except \"The Dragias\".",
+    "effect": "Fusion Summon a monster that mentions \"The Dragias\" as material by shuffling 1 or more Normal Monsters from your field and 1 or more monsters from your Graveyard into the owner's Deck as material. Dragon Type monsters cannot be used as material by this effect, except \"The Dragias\".",
     "flavor_text": null,
     "images": [
       {
@@ -168154,7 +168752,7 @@
     "password": null,
     "is_legend": false,
     "title": "The Versus Fusion",
-    "_wiki_ts": "2026-06-14T19:05:44Z",
+    "_wiki_ts": "2026-12-02T01:16:33Z",
     "card_schema_version": 2,
     "raw_name_en": "The Versus Fusion"
   },
@@ -171927,7 +172525,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Super War-Lion\" by sending face-up Beast Type monsters from your field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material). The monster Special Summoned by this effect gains 2000 ATK until the end of this turn.",
+    "effect": "Ritual Summon \"Super War-Lion\" by sending face-up Beast Type monsters whose total Levels equal 7 or more from your field to the Graveyard as material (cannot use additional monsters as material). The monster Special Summoned by this effect gains 2000 ATK until the end of this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -171956,7 +172554,7 @@
     "password": null,
     "is_legend": false,
     "title": "War-Lion Assault",
-    "_wiki_ts": "2026-02-26T21:21:36Z",
+    "_wiki_ts": "2026-12-01T17:37:08Z",
     "card_schema_version": 2,
     "raw_name_en": "War-Lion Assault"
   },
@@ -172026,7 +172624,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Super War-Lion\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 7 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Super War-Lion\" by sending monsters whose total Levels equal 7 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -172060,7 +172658,7 @@
     "password": null,
     "is_legend": false,
     "title": "War-Lion Ritual",
-    "_wiki_ts": "2026-10-20T22:21:45Z",
+    "_wiki_ts": "2026-12-01T17:38:42Z",
     "card_schema_version": 2,
     "raw_name_en": "War-Lion Ritual (Rush Duel)"
   },
@@ -173667,12 +174265,12 @@
     "condition": null,
     "effect_types": null,
     "requirement": "During your Main Phase that you Normal or Special Summoned this card.",
-    "effect": "Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. Then, if you have not drawn a card during this Main Phase, you can draw 1 card.",
+    "effect": "Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
     "flavor_text": null,
     "images": [
       {
         "artwork": 1,
-        "file": "WingedDragonofChaos-RDSD0E-JP-C.png"
+        "file": "ChaosWingedDragon-RDSD0E-JP-C.png"
       }
     ],
     "sets_jp": [
@@ -173705,10 +174303,13 @@
     ],
     "password": null,
     "is_legend": false,
-    "title": "Winged Dragon of Chaos",
-    "_wiki_ts": "2026-09-28T02:20:58Z",
+    "title": "Chaos Winged Dragon",
+    "_wiki_ts": "2026-12-01T09:21:16Z",
     "card_schema_version": 2,
-    "raw_name_en": "Winged Dragon of Chaos"
+    "former_titles": [
+      "Winged Dragon of Chaos"
+    ],
+    "raw_name_en": "Chaos Winged Dragon"
   },
   {
     "name_en": "Winged Dragon, Guardian of the Fortress #1",
@@ -176406,6 +177007,7 @@
   {
     "name_ja": "Ｙ－ドラゴン・ヘッド",
     "name_ja_romaji": "Wai - Doragon Heddo",
+    "name_ko": "Y－드래곤 헤드",
     "attribute": "LIGHT",
     "types": "Machine / Union / Effect",
     "card_type": null,
@@ -176433,7 +177035,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/AP03-KR057",
+        "name": "Advance Pack: Union Base",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23470",
     "archseries": [
       "XYZ"
@@ -176441,7 +177049,7 @@
     "password": null,
     "is_legend": false,
     "title": "Y-Dragon Head",
-    "_wiki_ts": "2026-07-10T16:55:51Z",
+    "_wiki_ts": "2026-12-01T22:12:55Z",
     "card_schema_version": 2,
     "raw_name_en": "Y-Dragon Head (Rush Duel)"
   },
@@ -176544,6 +177152,7 @@
   {
     "name_ja": "秘密特捜人魚ヤエ",
     "name_ja_romaji": "Himitsu Tokusō Ningyo Yae",
+    "name_ko": "비밀특수인어 야에",
     "attribute": "WIND",
     "types": "Warrior / Ritual / Effect",
     "card_type": null,
@@ -176575,7 +177184,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR043",
+        "name": "Headliner of Reigning",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23755",
     "archseries": [
       "Goe Goe"
@@ -176583,13 +177198,14 @@
     "password": null,
     "is_legend": false,
     "title": "Yae the Secret Special Investigations Mermaid",
-    "_wiki_ts": "2026-08-21T16:26:44Z",
+    "_wiki_ts": "2026-12-02T15:06:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Yae the Secret Special Investigations Mermaid"
   },
   {
     "name_ja": "特捜忍者ヤエ",
     "name_ja_romaji": "Tokusō Ninja Yae",
+    "name_ko": "특수첩자 야에",
     "attribute": "WIND",
     "types": "Warrior / Effect",
     "card_type": null,
@@ -176622,7 +177238,13 @@
         "rarity": "Super Parallel Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/KP26-KR027",
+        "name": "Headliner of Reigning",
+        "rarity": "Rare"
+      }
+    ],
     "database_id": "23739",
     "archseries": [
       "Goe Goe"
@@ -176630,7 +177252,7 @@
     "password": null,
     "is_legend": false,
     "title": "Yae the Special Investigations Ninja",
-    "_wiki_ts": "2026-09-13T15:13:35Z",
+    "_wiki_ts": "2026-12-02T15:05:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Yae the Special Investigations Ninja"
   },
@@ -177999,6 +178621,7 @@
   {
     "name_ja": "Ｚ－メタル・キャタピラー",
     "name_ja_romaji": "Zetto - Metaru Kyatapirā",
+    "name_ko": "Z－메탈 캐터필러",
     "attribute": "LIGHT",
     "types": "Machine / Union / Effect",
     "card_type": null,
@@ -178026,7 +178649,13 @@
         "rarity": "Super Rare, Secret Rare"
       }
     ],
-    "sets_kr": [],
+    "sets_kr": [
+      {
+        "code": "RD/AP03-KR058",
+        "name": "Advance Pack: Union Base",
+        "rarity": "Super Rare, Secret Rare"
+      }
+    ],
     "database_id": "23471",
     "archseries": [
       "XYZ"
@@ -178034,7 +178663,7 @@
     "password": null,
     "is_legend": false,
     "title": "Z-Metal Tank",
-    "_wiki_ts": "2026-07-10T16:55:59Z",
+    "_wiki_ts": "2026-12-01T22:13:47Z",
     "card_schema_version": 2,
     "raw_name_en": "Z-Metal Tank (Rush Duel)"
   },
@@ -178306,7 +178935,7 @@
     "condition": "This card's name becomes \"Zera Ritual\" while in the Graveyard.",
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Zera the Mant\" or \"Zera the Evil Fiend\" by sending face-up monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Zera the Mant\" or \"Zera the Evil Fiend\" by sending face-up monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -178335,7 +178964,7 @@
     "password": null,
     "is_legend": false,
     "title": "Zera Advent",
-    "_wiki_ts": "2025-10-22T18:03:49Z",
+    "_wiki_ts": "2026-12-01T17:39:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Zera Advent"
   },
@@ -178355,7 +178984,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Zera the Mant\" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "effect": "Ritual Summon \"Zera the Mant\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -178384,7 +179013,7 @@
     "password": null,
     "is_legend": false,
     "title": "Zera Ritual",
-    "_wiki_ts": "2026-07-02T01:55:12Z",
+    "_wiki_ts": "2026-12-01T17:41:57Z",
     "card_schema_version": 2,
     "raw_name_en": "Zera Ritual (Rush Duel)"
   },
@@ -178854,5 +179483,128 @@
     "_wiki_ts": "2026-05-02T16:42:43Z",
     "card_schema_version": 2,
     "raw_name_en": "Zuse the Wisdom Vassal"
+  },
+  {
+    "name_ja": "ダブルタイム・ブリスシーフ",
+    "name_ja_romaji": "Daburutaimu Burisushīfu",
+    "attribute": null,
+    "types": null,
+    "card_type": "Trap",
+    "property": "Normal",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DoubletimeBlissThief-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Shaman Bandit"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Doubletime Bliss Thief",
+    "_wiki_ts": "2026-12-05T12:46:40Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Doubletime Bliss Thief"
+  },
+  {
+    "name_ja": "善良なる仔羊 フェルト",
+    "attribute": "LIGHT",
+    "types": "Beast / Effect",
+    "card_type": null,
+    "property": null,
+    "level": 4,
+    "atk": 0,
+    "def": 500,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "TBA",
+    "effect": "TBA",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "FelttheVirtuousLamb-RDSJMP-JP-OP.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/SJMP-JP071",
+        "name": "Saikyō Jump February 2027 promotional card",
+        "rarity": "Normal Parallel Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Felt the Virtuous Lamb",
+    "_wiki_ts": "2026-12-04T17:29:21Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Felt the Virtuous Lamb"
+  },
+  {
+    "name_ja": "ヴァンパイア・ドレイク",
+    "name_ja_romaji": "Vanpaia Doreiku",
+    "attribute": "DARK",
+    "types": "Zombie / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "VampireDrake-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Vampire"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Vampire Drake",
+    "_wiki_ts": "2026-12-04T12:38:34Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Vampire Drake"
   }
 ]
