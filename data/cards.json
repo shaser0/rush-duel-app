@@ -29727,7 +29727,7 @@
     "name_de": "Kosmoschalotte",
     "name_it": "Cosmoscalogna",
     "name_es": "Cosmocebolleta",
-    "name_translated": "Galactic Scallion",
+    "name_translated": "White-Hair Scallion Galaxier",
     "attribute": "DARK",
     "types": "Pyro / Normal",
     "card_type": null,
@@ -29767,7 +29767,7 @@
     "password": null,
     "is_legend": false,
     "title": "Cosmoscallion",
-    "_wiki_ts": "2024-12-05T19:45:15Z",
+    "_wiki_ts": "2026-12-09T15:54:00Z",
     "card_schema_version": 2,
     "raw_name_en": "Cosmoscallion"
   },
@@ -50823,6 +50823,10 @@
       {
         "artwork": 1,
         "file": "DynamajestyDinoDynakaiser-RDKP20-JP-UR.png"
+      },
+      {
+        "artwork": 2,
+        "file": "DynamajestyDinoDynakaiser-RDS264-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -50830,6 +50834,11 @@
         "code": "RD/KP20-JP019",
         "name": "Galactica of Eternity",
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      },
+      {
+        "code": "RD/S264-JP004",
+        "name": "Special Victory Pack 2026 Vol.4",
+        "rarity": "Ultra Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -50846,7 +50855,7 @@
     "password": null,
     "is_legend": false,
     "title": "Dynamajesty Dino Dynakaiser",
-    "_wiki_ts": "2025-05-16T07:35:31Z",
+    "_wiki_ts": "2026-12-12T16:16:28Z",
     "card_schema_version": 2,
     "raw_name_en": "Dynamajesty Dino Dynakaiser"
   },
@@ -51332,6 +51341,11 @@
         "code": "RD/KP27-JP039",
         "name": "Jointech of Passion",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/B264-JP003",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -51342,7 +51356,7 @@
     "password": null,
     "is_legend": false,
     "title": "Early Access Burn Drake",
-    "_wiki_ts": "2026-11-06T14:36:00Z",
+    "_wiki_ts": "2026-12-12T15:08:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Early Access Burn Drake"
   },
@@ -54899,7 +54913,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "EnemyController-RDSJMP-JP-OP.png"
+        "file": "EnemyController-RDSJMP-JP-NPR.png"
       }
     ],
     "sets_jp": [
@@ -54915,7 +54929,7 @@
     "password": null,
     "is_legend": false,
     "title": "Enemy Controller",
-    "_wiki_ts": "2026-12-03T14:56:56Z",
+    "_wiki_ts": "2026-12-07T20:54:57Z",
     "card_schema_version": 2,
     "raw_name_en": "Enemy Controller (Rush Duel)"
   },
@@ -78024,6 +78038,11 @@
         "code": "RD/5TH1-JP079",
         "name": "5th Anniversary Pack",
         "rarity": "Super Parallel Rare"
+      },
+      {
+        "code": "RD/B264-JP009",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -78045,7 +78064,7 @@
     "password": null,
     "is_legend": false,
     "title": "Heavy Arms - Double Nexcalibur",
-    "_wiki_ts": "2025-07-24T14:49:38Z",
+    "_wiki_ts": "2026-12-12T15:25:32Z",
     "card_schema_version": 2,
     "raw_name_en": "Heavy Arms - Double Nexcalibur"
   },
@@ -84510,6 +84529,11 @@
         "code": "RD/KP16-JP003",
         "name": "Transam of Transcendence",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/B264-JP001",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -84526,7 +84550,7 @@
     "password": null,
     "is_legend": false,
     "title": "Interspraime",
-    "_wiki_ts": "2025-01-13T02:21:20Z",
+    "_wiki_ts": "2026-12-12T14:59:24Z",
     "card_schema_version": 2,
     "raw_name_en": "Interspraime"
   },
@@ -88067,6 +88091,11 @@
         "code": "RD/TB02-JP048",
         "name": "Triple Build Pack: Evolution Impact",
         "rarity": "Normal Parallel Rare"
+      },
+      {
+        "code": "RD/B264-JP010",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -88083,7 +88112,7 @@
     "password": null,
     "is_legend": false,
     "title": "Jurassic Draw",
-    "_wiki_ts": "2025-03-19T10:02:08Z",
+    "_wiki_ts": "2026-12-12T15:28:52Z",
     "card_schema_version": 2,
     "raw_name_en": "Jurassic Draw"
   },
@@ -97723,6 +97752,10 @@
       {
         "artwork": 1,
         "file": "MadRareAmy-RDKP27-JP-C.png"
+      },
+      {
+        "artwork": 2,
+        "file": "MadRareAmy-RDS264-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -97730,6 +97763,11 @@
         "code": "RD/KP27-JP014",
         "name": "Jointech of Passion",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/S264-JP001",
+        "name": "Special Victory Pack 2026 Vol.4",
+        "rarity": "Ultra Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -97740,7 +97778,7 @@
     "password": null,
     "is_legend": false,
     "title": "Mad Rare Amy",
-    "_wiki_ts": "2026-11-06T14:28:59Z",
+    "_wiki_ts": "2026-12-12T15:59:40Z",
     "card_schema_version": 2,
     "raw_name_en": "Mad Rare Amy"
   },
@@ -97850,6 +97888,10 @@
       {
         "artwork": 1,
         "file": "MadRareBeeko-RDKP27-JP-C.png"
+      },
+      {
+        "artwork": 2,
+        "file": "MadRareBeeko-RDS264-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -97857,6 +97899,11 @@
         "code": "RD/KP27-JP015",
         "name": "Jointech of Passion",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/S264-JP002",
+        "name": "Special Victory Pack 2026 Vol.4",
+        "rarity": "Ultra Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -97867,7 +97914,7 @@
     "password": null,
     "is_legend": false,
     "title": "Mad Rare Beeko",
-    "_wiki_ts": "2026-11-06T14:29:10Z",
+    "_wiki_ts": "2026-12-12T16:05:51Z",
     "card_schema_version": 2,
     "raw_name_en": "Mad Rare Beeko"
   },
@@ -100644,7 +100691,7 @@
     "password": null,
     "is_legend": false,
     "title": "Majesty of the Sevens Road",
-    "_wiki_ts": "2025-09-08T22:18:34Z",
+    "_wiki_ts": "2026-12-09T23:59:50Z",
     "card_schema_version": 2,
     "raw_name_en": "Majesty of the Sevens Road"
   },
@@ -110494,6 +110541,11 @@
         "code": "RD/KP23-JP044",
         "name": "Gias Charge of the Nova",
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      },
+      {
+        "code": "RD/B264-JP004",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -110510,7 +110562,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Lurker",
-    "_wiki_ts": "2026-02-26T21:20:17Z",
+    "_wiki_ts": "2026-12-12T15:12:39Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Lurker"
   },
@@ -110697,6 +110749,11 @@
         "code": "RD/KP23-JP045",
         "name": "Gias Charge of the Nova",
         "rarity": "Ultra Rare, Secret Rare, Over Rush Rare"
+      },
+      {
+        "code": "RD/B264-JP005",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -110713,7 +110770,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Re:D",
-    "_wiki_ts": "2026-02-26T21:20:23Z",
+    "_wiki_ts": "2026-12-12T15:15:15Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Re:D"
   },
@@ -110747,6 +110804,11 @@
         "code": "RD/KP23-JP050",
         "name": "Gias Charge of the Nova",
         "rarity": "Super Rare, Secret Rare"
+      },
+      {
+        "code": "RD/B264-JP012",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -110763,7 +110825,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Resize",
-    "_wiki_ts": "2026-12-01T17:21:48Z",
+    "_wiki_ts": "2026-12-12T15:40:38Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Resize"
   },
@@ -110801,6 +110863,11 @@
         "code": "RD/KP23-JP049",
         "name": "Gias Charge of the Nova",
         "rarity": "Super Rare, Secret Rare"
+      },
+      {
+        "code": "RD/B264-JP011",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -110817,7 +110884,7 @@
     "password": null,
     "is_legend": false,
     "title": "Necromaid Stitch",
-    "_wiki_ts": "2026-12-01T17:22:30Z",
+    "_wiki_ts": "2026-12-12T15:35:20Z",
     "card_schema_version": 2,
     "raw_name_en": "Necromaid Stitch"
   },
@@ -113314,6 +113381,11 @@
         "code": "RD/KP27-JP052",
         "name": "Jointech of Passion",
         "rarity": "Rare"
+      },
+      {
+        "code": "RD/B264-JP007",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -113324,7 +113396,7 @@
     "password": null,
     "is_legend": false,
     "title": "Occult Preservation Agency Mad Rare",
-    "_wiki_ts": "2026-11-06T14:39:38Z",
+    "_wiki_ts": "2026-12-12T15:19:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Occult Preservation Agency Mad Rare"
   },
@@ -132213,6 +132285,11 @@
         "code": "RD/KP27-JP056",
         "name": "Jointech of Passion",
         "rarity": "Rare"
+      },
+      {
+        "code": "RD/B264-JP006",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -132223,7 +132300,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ritual of Sennen Genjin",
-    "_wiki_ts": "2026-12-01T17:33:10Z",
+    "_wiki_ts": "2026-12-12T15:17:34Z",
     "card_schema_version": 2,
     "raw_name_en": "Ritual of Sennen Genjin"
   },
@@ -136453,6 +136530,10 @@
       {
         "artwork": 1,
         "file": "SacrificialSummon-RDMRP1-JP-SR.png"
+      },
+      {
+        "artwork": 2,
+        "file": "SacrificialSummon-RDS264-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -136460,6 +136541,11 @@
         "code": "RD/MRP1-JP094",
         "name": "Megaroad Pack",
         "rarity": "Super Rare"
+      },
+      {
+        "code": "RD/S264-JP005",
+        "name": "Special Victory Pack 2026 Vol.4",
+        "rarity": "Ultra Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -136474,7 +136560,7 @@
     "password": null,
     "is_legend": false,
     "title": "Sacrificial Summon",
-    "_wiki_ts": "2024-12-06T07:58:58Z",
+    "_wiki_ts": "2026-12-12T16:23:16Z",
     "card_schema_version": 2,
     "raw_name_en": "Sacrificial Summon"
   },
@@ -136605,6 +136691,11 @@
         "code": "RD/KP27-JP064",
         "name": "Jointech of Passion",
         "rarity": "Common"
+      },
+      {
+        "code": "RD/B264-JP008",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -136615,7 +136706,7 @@
     "password": null,
     "is_legend": false,
     "title": "Saintick Crusade",
-    "_wiki_ts": "2026-11-06T14:42:22Z",
+    "_wiki_ts": "2026-12-12T15:22:09Z",
     "card_schema_version": 2,
     "raw_name_en": "Saintick Crusade"
   },
@@ -144621,6 +144712,11 @@
         "code": "RD/KP27-JP024",
         "name": "Jointech of Passion",
         "rarity": "Rare"
+      },
+      {
+        "code": "RD/B264-JP002",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Super Parallel Rare"
       }
     ],
     "sets_kr": [],
@@ -144631,7 +144727,7 @@
     "password": null,
     "is_legend": false,
     "title": "Sinner of the Blightblaze",
-    "_wiki_ts": "2026-11-06T14:31:44Z",
+    "_wiki_ts": "2026-12-12T15:05:29Z",
     "card_schema_version": 2,
     "raw_name_en": "Sinner of the Blightblaze"
   },
@@ -174271,6 +174367,10 @@
       {
         "artwork": 1,
         "file": "ChaosWingedDragon-RDSD0E-JP-C.png"
+      },
+      {
+        "artwork": 2,
+        "file": "ChaosWingedDragon-RDS264-JP-OP.png"
       }
     ],
     "sets_jp": [
@@ -174283,6 +174383,11 @@
         "code": "RD/SD0E-JPS04",
         "name": "Structure Deck: Black Magic Ritual",
         "rarity": "Super Rare"
+      },
+      {
+        "code": "RD/S264-JP003",
+        "name": "Special Victory Pack 2026 Vol.4",
+        "rarity": "Ultra Parallel Rare"
       }
     ],
     "sets_kr": [
@@ -174304,7 +174409,7 @@
     "password": null,
     "is_legend": false,
     "title": "Chaos Winged Dragon",
-    "_wiki_ts": "2026-12-01T09:21:16Z",
+    "_wiki_ts": "2026-12-12T16:11:19Z",
     "card_schema_version": 2,
     "former_titles": [
       "Winged Dragon of Chaos"
@@ -179528,6 +179633,7 @@
   },
   {
     "name_ja": "善良なる仔羊 フェルト",
+    "name_ja_romaji": "Zenryōnaru Kohitsuji Feruto",
     "attribute": "LIGHT",
     "types": "Beast / Effect",
     "card_type": null,
@@ -179561,7 +179667,7 @@
     "password": null,
     "is_legend": false,
     "title": "Felt the Virtuous Lamb",
-    "_wiki_ts": "2026-12-04T17:29:21Z",
+    "_wiki_ts": "2026-12-06T16:06:13Z",
     "card_schema_version": 2,
     "raw_name_en": "Felt the Virtuous Lamb"
   },
@@ -179606,5 +179712,373 @@
     "_wiki_ts": "2026-12-04T12:38:34Z",
     "card_schema_version": 2,
     "raw_name_en": "Vampire Drake"
+  },
+  {
+    "name_ja": "樹翼の天使",
+    "name_ja_romaji": "Juyoku no Tenshi",
+    "attribute": "???",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AngeloftheTreeWings-OW.png"
+      },
+      {
+        "artwork": 2,
+        "file": "AngeloftheTreeWings-OW-2.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Angel of the Tree Wings",
+    "_wiki_ts": "2026-12-10T15:26:26Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Angel of the Tree Wings"
+  },
+  {
+    "name_ja": "地下室の研究者",
+    "name_ja_romaji": "Chikashitsu no Kenkyūsha",
+    "attribute": "???",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "BasementScientist-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Basement Scientist",
+    "_wiki_ts": "2026-12-12T16:58:55Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Basement Scientist"
+  },
+  {
+    "name_ja": "デュエルマーカー",
+    "name_ja_romaji": "Dyueru Mākā",
+    "attribute": null,
+    "types": null,
+    "card_type": "Duel Marker",
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": null,
+    "effect": "Go First",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DuelMarker-RDB264-JP-OP-YuamuOhdoGoFirst.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/B264-JP015",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Duel Marker",
+    "_wiki_ts": "2026-12-12T15:52:27Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Duel Marker (Yuamu Ohdo - Go First)"
+  },
+  {
+    "name_ja": "デュエルマーカー",
+    "name_ja_romaji": "Dyueru Mākā",
+    "attribute": null,
+    "types": null,
+    "card_type": "Duel Marker",
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": null,
+    "effect": "Go Second",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DuelMarker-RDB264-JP-OP-YuamuOhdoGoSecond.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/B264-JP016",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Duel Marker",
+    "_wiki_ts": "2026-12-12T15:54:53Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Duel Marker (Yuamu Ohdo - Go Second)"
+  },
+  {
+    "name_ja": "デュエルマーカー",
+    "name_ja_romaji": "Dyueru Mākā",
+    "attribute": null,
+    "types": null,
+    "card_type": "Duel Marker",
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": null,
+    "effect": "Go First",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DuelMarker-RDB264-JP-OP-YuhiOhdoGoFirst.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/B264-JP013",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Duel Marker",
+    "_wiki_ts": "2026-12-12T15:46:25Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Duel Marker (Yuhi Ohdo - Go First)"
+  },
+  {
+    "name_ja": "デュエルマーカー",
+    "name_ja_romaji": "Dyueru Mākā",
+    "attribute": null,
+    "types": null,
+    "card_type": "Duel Marker",
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": null,
+    "effect": "Go Second",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DuelMarker-RDB264-JP-OP-YuhiOhdoGoSecond.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/B264-JP014",
+        "name": "Battle Bonus Pack 2026 Vol.4",
+        "rarity": "Normal Parallel Rare, Super Parallel Rare"
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Duel Marker",
+    "_wiki_ts": "2026-12-12T15:48:51Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Duel Marker (Yuhi Ohdo - Go Second)"
+  },
+  {
+    "name_ja": "キョー★ギャル！ ミーア",
+    "name_ja_romaji": "Kyō★Gyaru! Mīa",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "KyoGyaruMeer-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Kyo★Gyaru"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Kyo★Gyaru! Meer",
+    "_wiki_ts": "2026-12-11T10:24:44Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Kyo★Gyaru! Meer"
+  },
+  {
+    "name_ja": "聖皇の統治",
+    "name_ja_romaji": "Jōō no Tōchi",
+    "attribute": null,
+    "types": null,
+    "card_type": "???",
+    "property": "???",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "ReignoftheHolyEmpress-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Reign of the Holy Empress",
+    "_wiki_ts": "2026-12-06T14:12:05Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Reign of the Holy Empress"
+  },
+  {
+    "name_ja": "冥竜の契約者 スレイ",
+    "name_ja_romaji": "Meiryū no Keiyakusha Surei",
+    "attribute": "WATER",
+    "types": "Wyrm / Fusion / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": "(TBA)",
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "SlaytheContractoroftheNetherDragon-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Star Protector"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Slay the Contractor of the Nether Dragon",
+    "_wiki_ts": "2026-12-13T16:11:56Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Slay the Contractor of the Nether Dragon"
   }
 ]

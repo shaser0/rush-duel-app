@@ -6034,5 +6034,19 @@
     "coverImage": "SJMP-2027-2-Cover.png",
     "cardsPerPack": null,
     "declaredSize": null
+  },
+  "Battle Bonus Pack 2026 Vol.4": {
+    "releaseDateJP": "January 1, 2027",
+    "packsPerBox": null,
+    "coverImage": "RDB264-BoosterJP.png",
+    "cardsPerPack": 2,
+    "declaredSize": null
+  },
+  "Special Victory Pack 2026 Vol.4": {
+    "releaseDateJP": "January 1, 2027",
+    "packsPerBox": null,
+    "coverImage": "RDS264-BoosterJP.png",
+    "cardsPerPack": 1,
+    "declaredSize": null
   }
 }
