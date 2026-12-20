@@ -106,6 +106,7 @@ Play against a friend over the internet — no VPN or port-forwarding required.
 - **Spectators welcome** — anyone who joins without claiming a seat watches the duel in real time (cards in hand are hidden).
 - **Claim / release a seat** — click *Sit Down* in the lobby to become a player; *Stand Up* to go back to spectator. You can swap freely between games.
 - **Duel** — full Rush Duel rules: draw phase, main phase, battle phase, pass turn. ATK/DEF stats are shown on field monsters and can be edited live (stat buffs, effects). Combat damage is calculated automatically in the log.
+- **Maximum Monsters (April 2027 field)** — right-click the centre piece → *Maximum Summon*: the 3 pieces go to the centre Monster Zone and the left/right zones stay playable. The *MAX* and *MAX S/T* buttons show or hide the extra [L]/[R] spots. Both players need the same app version.
 - **Win counter** — wins are tracked per seat for the session and shown in the presence panel.
 - **Rematches** — when a game ends you return to the lobby automatically; hit *Sit Down* again to play another game.
 

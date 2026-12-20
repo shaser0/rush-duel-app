@@ -23,6 +23,11 @@ function own(game, seat, iid) {
   return { loc };
 }
 
+// True when `card` is one of the 3 pieces of this board's complete Maximum Monster.
+function inMaxUnit(board, card) {
+  return (S.maxUnit(board) || []).includes(card);
+}
+
 const ACTIONS = {
   // ── Start of game ─────────────────────────────────────────────────────────
   // Load a deck (array of opaque {cardKey,rarity,imgFile}) into the deck zone.
@@ -159,10 +164,26 @@ const ACTIONS = {
     // hidden zone — e.g. shuffling a Graveyard card back into the Deck.
     const srcVisible = fromZone === 'graveyard' || fromZone in S.SLOT_ZONES;
     const srcKey = (srcVisible && o.loc.card && !o.loc.card.faceDown) ? o.loc.card.cardKey : undefined;
+    const board = game.players[seat];
+    // A complete Maximum Monster is a single monster: it never splits across the
+    // field, and its 3 pieces leave together (which also closes Maximum mode).
+    if (inMaxUnit(board, o.loc.card)) {
+      if (p.zone in S.SLOT_ZONES) return { error: 'maximum_locked' };
+      const centreKey = board.monster[S.CENTRE].cardKey;
+      for (const piece of S.maxUnit(board)) {
+        const res = S.move(game, seat, S.locate(game, seat, piece.iid), p);
+        if (res.error) return res;
+      }
+      board.maximum = false;
+      S.pushLog(game, {
+        type: 'move', seat, fromZone: 'monster', zone: p.zone,
+        faceDown: false, cardKey: centreKey, maximum: true,
+      });
+      return { ok: true };
+    }
     const res = S.move(game, seat, o.loc, p);
     if (res.error) return res;
     // Find the card in its new location to read final state for the log.
-    const board = game.players[seat];
     let card = null;
     if (p.zone in S.SLOT_ZONES)    card = board[p.zone][p.slot];
     else if (p.zone !== 'deck')    card = board[p.zone][board[p.zone].length - 1];
@@ -200,7 +221,9 @@ const ACTIONS = {
     const o = own(game, seat, p.iid);
     if (o.error) return o;
     if (S.PILE_ZONES.has(o.loc.zone)) return { error: 'not_on_field' };
-    o.loc.card.faceDown = typeof p.faceDown === 'boolean' ? p.faceDown : !o.loc.card.faceDown;
+    const faceDownNext = typeof p.faceDown === 'boolean' ? p.faceDown : !o.loc.card.faceDown;
+    if (faceDownNext && inMaxUnit(game.players[seat], o.loc.card)) return { error: 'maximum_no_defense' };
+    o.loc.card.faceDown = faceDownNext;
     const card = o.loc.card;
     // Identity is public when the card is now face-up on the field.
     const cardKey = !card.faceDown ? card.cardKey : undefined;
@@ -216,6 +239,7 @@ const ACTIONS = {
     const next = p.position === 'atk' || p.position === 'def'
       ? p.position
       : (o.loc.card.position === 'atk' ? 'def' : 'atk');
+    if (next === 'def' && inMaxUnit(game.players[seat], o.loc.card)) return { error: 'maximum_no_defense' };
     o.loc.card.position = next;
     // Position is always public for face-up cards.
     const cardKey = !o.loc.card.faceDown ? o.loc.card.cardKey : undefined;
@@ -223,10 +247,52 @@ const ACTIONS = {
     return { ok: true };
   },
 
-  // Toggle the visual "Maximum mode" flag (renders the 3 monster slots merged).
+  // Toggle Maximum mode: opens (or closes) the [L]/[R] spots around the centre
+  // zone. payload: { zone?: 'monster'|'spellTrap', on?: bool }
   maximum(game, seat, p) {
-    game.players[seat].maximum = typeof p.on === 'boolean' ? p.on : !game.players[seat].maximum;
-    S.pushLog(game, { type: 'maximum', seat, on: game.players[seat].maximum });
+    const board = game.players[seat];
+    const zone  = p.zone === 'spellTrap' ? 'spellTrap' : 'monster';
+    const side  = zone + 'Max';
+    const flag  = S.MAX_FLAGS[side];
+    const on    = typeof p.on === 'boolean' ? p.on : !board[flag];
+    // Closing the spots while they hold cards would hide those cards.
+    if (!on && board[side].some(Boolean)) return { error: 'maximum_in_play' };
+    board[flag] = on;
+    S.pushLog(game, { type: 'maximum', seat, zone, on });
+    return { ok: true };
+  },
+
+  // Maximum Summon 3 pieces from the hand to the centre Monster Zone. Every monster
+  // already on your field goes to the Graveyard first, whatever its zone.
+  // With zone 'spellTrap', places a 3-piece Maximum Spell/Trap instead. Those cards
+  // are announced but their rules are NOT known yet (Dec 2026), so this assumes as
+  // little as possible: the 3 spots must be free and nothing else is moved.
+  // payload: { centerIid, leftIid, rightIid, zone?: 'monster'|'spellTrap' }
+  maximumSummon(game, seat, p) {
+    const board = game.players[seat];
+    const zone  = p.zone === 'spellTrap' ? 'spellTrap' : 'monster';
+    const side  = zone + 'Max';
+    const iids  = [p.leftIid, p.centerIid, p.rightIid];
+    if (new Set(iids).size !== 3) return { error: 'bad_payload' };
+    // Validate everything before touching the board: all or nothing.
+    for (const iid of iids) {
+      const o = own(game, seat, iid);
+      if (o.error) return o;
+      if (o.loc.zone !== 'hand') return { error: 'not_in_hand' };
+    }
+    if (zone === 'spellTrap') {
+      if (board.spellTrap[S.CENTRE] || board.spellTrapMax.some(Boolean)) return { error: 'slot_occupied' };
+    } else {
+      for (const card of [...board.monster, ...board.monsterMax].filter(Boolean))
+        S.move(game, seat, S.locate(game, seat, card.iid), { zone: 'graveyard' });
+    }
+    board[S.MAX_FLAGS[side]] = true;
+    const place = (iid, dest, slot) =>
+      S.move(game, seat, S.locate(game, seat, iid), { zone: dest, slot, faceDown: false, position: 'atk' });
+    place(p.leftIid,   side, 0);
+    place(p.centerIid, zone, S.CENTRE);
+    place(p.rightIid,  side, 1);
+    S.pushLog(game, { type: 'maximumSummon', seat, zone, cardKey: board[zone][S.CENTRE].cardKey });
     return { ok: true };
   },
 
@@ -234,19 +300,24 @@ const ACTIONS = {
   attack(game, seat, p) {
     const o = own(game, seat, p.attackerIid);
     if (o.error) return { error: o.error };
-    if (o.loc.zone !== 'monster') return { error: 'not_a_monster' };
+    // Any piece of a complete Maximum Monster attacks as the centre piece.
+    const attackerMax = inMaxUnit(game.players[seat], o.loc.card);
+    if (o.loc.zone !== 'monster' && !attackerMax) return { error: 'not_a_monster' };
+    const attacker = attackerMax ? game.players[seat].monster[S.CENTRE] : o.loc.card;
     const opp = game.players[seat === 0 ? 1 : 0];
     const defCard = Number.isInteger(p.defenderSlot) ? opp.monster[p.defenderSlot] : null;
     // Always reveal cardKey on attack — face-down defenders flip during battle.
     const defenderCardKey = defCard ? defCard.cardKey : null;
     S.pushLog(game, {
       type: 'attack', seat,
-      attackerIid:     p.attackerIid,
-      attackerCardKey: o.loc.card.cardKey,
+      attackerIid:     attacker.iid,
+      attackerCardKey: attacker.cardKey,
+      attackerMax,
+      defenderMax:     !!defCard && inMaxUnit(opp, defCard),
       defenderSlot:    Number.isInteger(p.defenderSlot) ? p.defenderSlot : null,
       defenderCardKey,
       // Stat snapshots at time of attack (null = client uses reference data).
-      attackerAtkOvr:  o.loc.card.atkOverride,
+      attackerAtkOvr:  attacker.atkOverride,
       defenderAtkOvr:  defCard?.atkOverride ?? null,
       defenderDefOvr:  defCard?.defOverride ?? null,
       defenderPos:     defCard?.position    ?? null,

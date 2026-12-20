@@ -17,6 +17,8 @@ const STARTING_LP = 8000;
 const MONSTER_SLOTS    = 3;
 const SPELLTRAP_SLOTS  = 3;
 const FIELD_SLOTS      = 1;
+const MAX_SIDE_SLOTS   = 2;   // [L] = 0, [R] = 1, on either side of the centre zone
+const CENTRE           = 1;   // index of the centre Monster / Spell-Trap zone
 const MAX_DECK         = 100; // structural payload bound (legality is à l'honneur)
 const MAX_EXTRA_DECK   = 15;
 const MAX_DRAW         = 20;
@@ -24,7 +26,15 @@ const MAX_DRAW         = 20;
 // Zones that hold an ordered array of instances (piles).
 const PILE_ZONES  = new Set(['hand', 'deck', 'extraDeck', 'graveyard']);
 // Zones that hold a fixed number of single-card slots.
-const SLOT_ZONES  = { monster: MONSTER_SLOTS, spellTrap: SPELLTRAP_SLOTS, field: FIELD_SLOTS };
+// `monsterMax` / `spellTrapMax` are the two extra spots around the CENTRE zone that
+// hold the [L] and [R] pieces of a Maximum card. They only exist on the board while
+// the matching Maximum-mode flag is on; the left/right main zones stay playable.
+const SLOT_ZONES  = {
+  monster: MONSTER_SLOTS, spellTrap: SPELLTRAP_SLOTS, field: FIELD_SLOTS,
+  monsterMax: MAX_SIDE_SLOTS, spellTrapMax: MAX_SIDE_SLOTS,
+};
+// Extra zone → the board flag that makes it available.
+const MAX_FLAGS   = { monsterMax: 'maximum', spellTrapMax: 'maximumST' };
 const ALL_ZONES   = new Set([...PILE_ZONES, ...Object.keys(SLOT_ZONES)]);
 
 // ── Construction ────────────────────────────────────────────────────────────
@@ -40,7 +50,10 @@ function createBoard(token) {
     monster:   new Array(MONSTER_SLOTS).fill(null),
     spellTrap: new Array(SPELLTRAP_SLOTS).fill(null),
     field:     new Array(FIELD_SLOTS).fill(null),
-    maximum:   false,      // visual hint: render the 3 monster slots as one Maximum unit
+    monsterMax:   new Array(MAX_SIDE_SLOTS).fill(null),
+    spellTrapMax: new Array(MAX_SIDE_SLOTS).fill(null),
+    maximum:   false,      // Monster Maximum mode: opens the monsterMax spots
+    maximumST: false,      // Spell/Trap Maximum mode: opens the spellTrapMax spots
   };
 }
 
@@ -118,6 +131,19 @@ function removeAt(board, loc) {
   return card;
 }
 
+// ── Maximum unit ────────────────────────────────────────────────────────────
+// The 3 pieces [L, centre, R] of a complete Maximum Monster, or null.
+function maxUnit(board) {
+  const [l, r] = board.monsterMax;
+  const c = board.monster[CENTRE];
+  return l && c && r ? [l, c, r] : null;
+}
+
+// A complete Maximum Monster is always face-up in Attack Position.
+function normalizeMaxUnit(board) {
+  for (const card of maxUnit(board) || []) { card.faceDown = false; card.position = 'atk'; }
+}
+
 // ── Mutators (structural only — they assume the caller already validated) ────
 
 function loadDeck(game, seat, instances) {
@@ -161,6 +187,7 @@ function move(game, seat, loc, dest) {
     const slot = dest.slot;
     if (!Number.isInteger(slot) || slot < 0 || slot >= SLOT_ZONES[zone])
       return { error: 'bad_slot' };
+    if (zone in MAX_FLAGS && !board[MAX_FLAGS[zone]]) return { error: 'maximum_off' };
     const occupant = board[zone][slot];
     const sameSlot = loc.zone === zone && loc.index === slot;
     if (occupant && !sameSlot) return { error: 'slot_occupied' };
@@ -176,6 +203,8 @@ function move(game, seat, loc, dest) {
     board[zone][dest.slot] = card;
     // Spell/Trap and Field zones have no ATK/DEF orientation — always upright.
     if (zone !== 'monster') card.position = 'atk';
+    if (zone === 'monsterMax') card.faceDown = false; // Maximum pieces are never Set
+    normalizeMaxUnit(board);
   } else if (zone === 'deck') {
     card.faceDown = false; card.position = 'atk';
     const where = dest.deckPos || 'top';
@@ -205,15 +234,18 @@ function takeControl(game, fromSeat, toSeat, loc, destSlot) {
   const fromBoard = game.players[fromSeat];
   const toBoard   = game.players[toSeat];
   if (!fromBoard || !toBoard) return { error: 'bad_seat' };
+  // Common rule: control of a monster in Maximum Mode cannot change.
+  if ((maxUnit(fromBoard) || []).includes(loc.card)) return { error: 'maximum_no_control' };
   if (toBoard.monster[destSlot]) return { error: 'slot_occupied' };
   const card = removeAt(fromBoard, loc);
   toBoard.monster[destSlot] = card;
+  normalizeMaxUnit(toBoard);
   return { ok: true };
 }
 
 module.exports = {
   STARTING_LP, MONSTER_SLOTS, SPELLTRAP_SLOTS, FIELD_SLOTS, MAX_DECK, MAX_EXTRA_DECK, MAX_DRAW,
-  PILE_ZONES, SLOT_ZONES, ALL_ZONES,
+  PILE_ZONES, SLOT_ZONES, ALL_ZONES, MAX_FLAGS, CENTRE, maxUnit,
   createGame, createBoard, nextIid, pushLog, makeInstance,
   locate, removeAt, loadDeck, loadExtraDeck, shuffle, draw, move, takeControl,
 };

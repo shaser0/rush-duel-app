@@ -56,6 +56,7 @@ function boardView(board, isOwner) {
   return {
     lp:        board.lp,
     maximum:   board.maximum,
+    maximumST: board.maximumST,
     // Hand: owner sees identities; opponent sees only backs (count = length).
     handCount: board.hand.length,
     hand:      board.hand.map(c => (isOwner ? pub(c) : hidden(c))),
@@ -69,6 +70,8 @@ function boardView(board, isOwner) {
     monster:   board.monster.map(c => slotView(c, isOwner)),
     spellTrap: board.spellTrap.map(c => slotView(c, isOwner)),
     field:     board.field.map(c => slotView(c, isOwner)),
+    monsterMax:   board.monsterMax.map(c => slotView(c, isOwner)),
+    spellTrapMax: board.spellTrapMax.map(c => slotView(c, isOwner)),
   };
 }
 

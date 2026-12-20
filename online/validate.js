@@ -9,10 +9,11 @@ const TOKEN_RE       = /^[a-f0-9]{16,64}$/i;
 // Duel structural limits (kept in sync with duel/state.js).
 const MAX_DECK       = 100;
 const MAX_EXTRA_DECK = 15;
-const ZONES    = new Set(['hand', 'deck', 'extraDeck', 'graveyard', 'monster', 'spellTrap', 'field']);
+const SLOTS    = { monster: 3, spellTrap: 3, field: 1, monsterMax: 2, spellTrapMax: 2 };
+const ZONES    = new Set(['hand', 'deck', 'extraDeck', 'graveyard', ...Object.keys(SLOTS)]);
 const ACTIONS  = new Set([
   'loadDeck', 'loadExtraDeck', 'ready', 'unready', 'chooseFirst', 'millTop', 'shuffle', 'draw', 'excavate', 'lookDeck', 'lookExtraDeck',
-  'move', 'flip', 'position', 'maximum', 'attack', 'statOverride', 'metaOverride', 'activateEffect', 'target', 'reveal', 'lp', 'coin', 'dice', 'passTurn', 'surrender', 'takeControl',
+  'move', 'flip', 'position', 'maximum', 'maximumSummon', 'attack', 'statOverride', 'metaOverride', 'activateEffect', 'target', 'reveal', 'lp', 'coin', 'dice', 'passTurn', 'surrender', 'takeControl',
 ]);
 const ATTRS = new Set(['LIGHT', 'DARK', 'FIRE', 'WATER', 'EARTH', 'WIND']);
 
@@ -66,7 +67,7 @@ function isDuelAction(data) {
       return p.n === undefined || (Number.isInteger(p.n) && p.n >= 1 && p.n <= 20);
     case 'move':
       return typeof p.iid === 'string' && ZONES.has(p.zone)
-        && (p.slot === undefined || (Number.isInteger(p.slot) && p.slot >= 0 && p.slot < 3))
+        && (p.slot === undefined || (Number.isInteger(p.slot) && p.slot >= 0 && p.slot < (SLOTS[p.zone] || 3)))
         && (p.deckPos === undefined || ['top', 'bottom', 'shuffle'].includes(p.deckPos))
         && (p.faceDown === undefined || typeof p.faceDown === 'boolean')
         && (p.position === undefined || ['atk', 'def'].includes(p.position));
@@ -95,7 +96,11 @@ function isDuelAction(data) {
     case 'reveal':
       return typeof p.iid === 'string';
     case 'maximum':
-      return p.on === undefined || typeof p.on === 'boolean';
+      return (p.on === undefined || typeof p.on === 'boolean')
+        && (p.zone === undefined || ['monster', 'spellTrap'].includes(p.zone));
+    case 'maximumSummon':
+      return [p.centerIid, p.leftIid, p.rightIid].every(v => typeof v === 'string')
+        && (p.zone === undefined || ['monster', 'spellTrap'].includes(p.zone));
     case 'lp':
       return ['delta', 'set'].includes(p.mode) && Number.isFinite(Number(p.value));
     // shuffle, ready, unready, lookDeck, coin, dice, passTurn, surrender → no payload needed

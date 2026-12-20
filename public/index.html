@@ -600,12 +600,12 @@ button,input,select{font-family:inherit}
 .du-zone-row{display:flex;gap:calc(var(--du-cw)*0.5);position:relative}
 /* Full Maximum monster in Maximum mode: hide the per-piece stats/meta and show
    one MAX ATK plus a single Attribute/Level/Type overlay for the merged unit. */
-.du-zone-row.du-max-full .du-stat-bar,
-.du-zone-row.du-max-full .du-meta-attr,
-.du-zone-row.du-max-full .du-meta-lv,
-.du-zone-row.du-max-full .du-meta-type{display:none}
-.du-zone-row.du-max-full .du-max-meta{display:inline-block!important}
-#du-opp-m,#du-opp-st{flex-direction:row-reverse}
+.du-max-group.du-max-full .du-stat-bar,
+.du-max-group.du-max-full .du-meta-attr,
+.du-max-group.du-max-full .du-meta-lv,
+.du-max-group.du-max-full .du-meta-type{display:none}
+.du-max-group.du-max-full .du-max-meta{display:inline-block!important}
+#du-opp-m,#du-opp-st,#du-opp-m .du-max-group,#du-opp-st .du-max-group{flex-direction:row-reverse}
 /* slots */
 .du-slot{width:var(--du-cw);height:var(--du-ch);border:1px dashed var(--border);border-radius:5px;background:rgba(255,255,255,.015);display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0;transition:border-color .15s,background .15s}
 .du-slot.drag-over{border-color:var(--accent)!important;background:rgba(255,158,44,.14)!important}
@@ -621,15 +621,21 @@ button,input,select{font-family:inherit}
 .du-extra-pile{background:radial-gradient(ellipse at 50% 40%,#0e3020,#040f09);border-color:#2d7a4f}
 .du-extra-pile .du-pile-n{color:#5eead4}
 .du-half.atk-zone{outline:2px dashed rgba(255,80,80,.45);outline-offset:-3px;border-radius:6px}
-.du-slot.in-combat-atk{box-shadow:0 0 0 2px rgba(255,200,0,.85),0 0 10px rgba(255,200,0,.35);z-index:2}
-.du-slot.in-combat-def{box-shadow:0 0 0 2px rgba(255,60,60,.85),0 0 10px rgba(255,60,60,.35);z-index:2}
-.du-slot.in-targeted{box-shadow:0 0 0 2px rgba(0,200,255,.9),0 0 12px rgba(0,200,255,.4);z-index:2}
+.du-slot.in-combat-atk,.du-max-group.in-combat-atk{box-shadow:0 0 0 2px rgba(255,200,0,.85),0 0 10px rgba(255,200,0,.35);z-index:2}
+.du-slot.in-combat-def,.du-max-group.in-combat-def{box-shadow:0 0 0 2px rgba(255,60,60,.85),0 0 10px rgba(255,60,60,.35);z-index:2}
+.du-slot.in-targeted,.du-max-group.in-targeted{box-shadow:0 0 0 2px rgba(0,200,255,.9),0 0 12px rgba(0,200,255,.4);z-index:2}
 .du-pile.in-targeted{outline:2px solid rgba(0,200,255,.9);outline-offset:-2px}
-/* Maximum mode: the 3 monster zones read as one merged Maximum unit */
-.du-zone-row.du-max-mode{gap:0;outline:2px solid var(--gold);outline-offset:3px;border-radius:6px;box-shadow:0 0 14px rgba(255,215,0,.4)}
-.du-zone-row.du-max-mode .du-slot{border-radius:0;border-left-width:0;border-style:solid;border-color:rgba(255,215,0,.3)}
-.du-zone-row.du-max-mode .du-slot:first-child{border-left-width:1px;border-top-left-radius:5px;border-bottom-left-radius:5px}
-.du-zone-row.du-max-mode .du-slot:last-child{border-top-right-radius:5px;border-bottom-right-radius:5px}
+/* Maximum mode: the centre zone opens up into [L | centre | R]. The two side spots
+   only exist on screen while the mode is on; the left/right zones are untouched. */
+.du-max-group{display:flex;position:relative;border-radius:6px}
+.du-max-group>.du-max-side{display:none}
+.du-max-group.du-max-mode>.du-max-side{display:flex}
+.du-max-group.du-max-mode{outline:2px solid var(--gold);outline-offset:3px}
+.du-max-group.du-max-mode:not(.in-combat-atk):not(.in-combat-def):not(.in-targeted){box-shadow:0 0 14px rgba(255,215,0,.4)}
+.du-max-group.du-max-mode .du-slot{border-style:solid;border-color:rgba(255,215,0,.3)}
+/* The half's other row keeps the same width, so zones and piles stay aligned */
+.du-max-group.du-max-pad{margin:0 var(--du-cw)}
+.du-max-side:empty::after{content:attr(data-label);font-size:12px;font-weight:800;color:rgba(255,215,0,.45)}
 .du-btn.on{background:var(--gold);color:#1a1407;border-color:var(--gold);font-weight:700}
 .du-log-card{color:#a0e8ff;cursor:pointer;text-decoration:underline dotted;text-underline-offset:2px}
 /* field card */
@@ -1252,7 +1258,8 @@ button,input,select{font-family:inherit}
       <button class="du-btn" id="du-dice-btn">🎲 Dice</button>
       <button class="du-btn" id="du-draw1-btn">Draw</button>
       <button class="du-btn" id="du-shuffle-btn">Shuffle</button>
-      <button class="du-btn" id="du-max-btn" title="Toggle Maximum mode">MAX</button>
+      <button class="du-btn" id="du-max-btn" title="Maximum mode: show the [L] and [R] spots around your centre Monster Zone">MAX</button>
+      <button class="du-btn" id="du-maxst-btn" title="Maximum mode (manual): show two extra spots around your centre Spell/Trap Zone">MAX S/T</button>
       <button class="du-btn danger" id="du-surrender-btn">Surrender</button>
       <button class="du-btn danger" id="du-leave-duel-btn" style="margin-left:auto" title="Leave room (duel in progress)">Leave Room</button>
     </div>
@@ -4917,7 +4924,7 @@ function _duUpdatePhaseBtn(){
 function _duToggleBattleTargets(enable){
   const row = _duEl('du-opp-m');
   if(!row) return;
-  for(const slot of row.children){
+  for(const slot of row.querySelectorAll('.du-slot')){
     slot.style.cursor = enable ? 'crosshair' : '';
   }
 }
@@ -5217,7 +5224,9 @@ function _duPickMeta(e, iid, field, current){
   _duCtxShow(e.clientX, e.clientY, items);
 }
 
-function _duRenderSlot(slotEl, cardData, isOwner, zone, slotIdx){
+// `inMax`: the card is a piece of a complete Maximum Monster — it acts as ONE monster
+// (dragged as such to attack) and its control can never change.
+function _duRenderSlot(slotEl, cardData, isOwner, zone, slotIdx, inMax){
   slotEl.innerHTML = '';
   slotEl.dataset.zone = zone;
   slotEl.dataset.slot = slotIdx;
@@ -5225,7 +5234,7 @@ function _duRenderSlot(slotEl, cardData, isOwner, zone, slotIdx){
   if(!cardData){ return; }
   const fc = _duMkCardEl(cardData, isOwner, zone);
   if(isOwner){
-    fc.addEventListener('pointerdown', e => _duBeginDrag(e, cardData.iid, zone, fc));
+    fc.addEventListener('pointerdown', e => _duBeginDrag(e, cardData.iid, inMax ? 'monster' : zone, fc));
     fc.addEventListener('contextmenu', e => { e.preventDefault(); _duShowCtxField(e, cardData, zone, slotIdx); });
     fc.addEventListener('click', e => { if(e.detail===2) _duShowCtxField(e, cardData, zone, slotIdx); });
   } else {
@@ -5234,7 +5243,7 @@ function _duRenderSlot(slotEl, cardData, isOwner, zone, slotIdx){
     // An opponent's monster can be dragged onto your own monster zone to
     // represent taking control of it via a card effect (manual/trust-based,
     // like every other duel action — the app doesn't enforce why).
-    if(zone === 'monster' && !_olIsSpectator){
+    if(zone === 'monster' && !inMax && !_olIsSpectator){
       fc.addEventListener('pointerdown', e => _duBeginDrag(e, cardData.iid, 'oppMonster', fc));
     }
   }
@@ -5258,6 +5267,19 @@ function _duBuildSlots(container, n, prefix, zone, isOwner){
     slots.push(s);
   }
   return slots;
+}
+
+// Wrap the centre slot of a 3-zone row with its two Maximum side spots.
+function _duAddMaxGroup(row, prefix, zone, isOwner){
+  const centre = row.children[1];
+  const group  = document.createElement('div');
+  group.className = 'du-max-group';
+  row.insertBefore(group, centre);
+  const tmp = document.createElement('div');
+  const [l, r] = _duBuildSlots(tmp, 2, `${prefix}Max`, `${zone}Max`, isOwner);
+  l.classList.add('du-max-side'); l.dataset.label = 'L';
+  r.classList.add('du-max-side'); r.dataset.label = 'R';
+  group.append(l, centre, r);
 }
 
 // ── Full state render ─────────────────────────────────────────────────────────
@@ -5344,11 +5366,11 @@ function _duRenderState(st){
   }
 }
 
-// When a side is in Maximum mode with a full Maximum monster on the field, hide
-// the per-piece stats and show one big MAX ATK spanning the merged rectangle.
+// When a side has a complete Maximum Monster, hide the per-piece stats and show
+// one big MAX ATK spanning the centre group (`row`).
 function _duApplyMaxUnit(row, side, editable){
   row.querySelectorAll('.du-max-atk, .du-max-meta').forEach(el => el.remove());
-  const isFull = side && side.maximum && _duIsFullMaximum(side.monster);
+  const isFull = _duIsFullMaximum(side);
   row.classList.toggle('du-max-full', !!isFull);
   if(!isFull) return;
   const centre = _duMaxCenter(side.monster);
@@ -5408,13 +5430,13 @@ function _duRenderZones(self, opp){
     if(!selfRow || !oppRow) continue;
     // Rebuild if empty (first time)
     const selfOwner = !_olIsSpectator;
-    if(!selfRow.children.length) _duBuildSlots(selfRow, 3, 'du-self-'+z, z, selfOwner);
-    if(!oppRow.children.length)  _duBuildSlots(oppRow,  3, 'du-opp-'+z,  z, false);
+    if(!selfRow.children.length){ _duBuildSlots(selfRow, 3, 'du-self-'+z, z, selfOwner); _duAddMaxGroup(selfRow, 'du-self-'+z, z, selfOwner); }
+    if(!oppRow.children.length){  _duBuildSlots(oppRow,  3, 'du-opp-'+z,  z, false);     _duAddMaxGroup(oppRow,  'du-opp-'+z,  z, false); }
     for(let i=0;i<3;i++){
-      const ss = _duEl(`du-self-${z}-${i}`) || selfRow.children[i];
-      const os = _duEl(`du-opp-${z}-${i}`)  || oppRow.children[i];
-      if(ss) _duRenderSlot(ss, self[z][i],  selfOwner, z, i);
-      if(os) _duRenderSlot(os, opp[z][i],   false,     z, i);
+      const ss = _duEl(`du-self-${z}-${i}`);
+      const os = _duEl(`du-opp-${z}-${i}`);
+      if(ss) _duRenderSlot(ss, self[z][i],  selfOwner, z, i, _duInMaxUnit(self, self[z][i]));
+      if(os) _duRenderSlot(os, opp[z][i],   false,     z, i, _duInMaxUnit(opp,  opp[z][i]));
       // Clear stale glow classes before conditionally re-applying
       if(ss) ss.classList.remove('in-combat-atk','in-combat-def','in-targeted');
       if(os) os.classList.remove('in-combat-atk','in-combat-def','in-targeted');
@@ -5433,28 +5455,40 @@ function _duRenderZones(self, opp){
             ss.classList.add('in-combat-def');
         }
       }
-      // Target glow — highlight the board that OWNS the target. In Maximum mode,
-      // targeting any monster zone highlights all 3 as one big rectangle.
-      if(_duTargetState && _duTargetState.targetZone === z){
-        const ownerIsSelf = _duTargetState.targetOwnerSeat === _duSeat;
-        const ownerSideMax = z === 'monster' && (ownerIsSelf ? !!self.maximum : !!opp.maximum);
-        if(_duTargetState.targetSlot === i || ownerSideMax){
-          const cell = ownerIsSelf ? ss : os;
-          if(cell) cell.classList.add('in-targeted');
-        }
+      // Target glow — highlight the board that OWNS the target.
+      if(_duTargetState && _duTargetState.targetZone === z && _duTargetState.targetSlot === i){
+        const cell = _duTargetState.targetOwnerSeat === _duSeat ? ss : os;
+        if(cell) cell.classList.add('in-targeted');
       }
     }
-    // Maximum mode: merge the 3 monster zones into one unit (per-side flag)
-    if(z === 'monster'){
-      selfRow.classList.toggle('du-max-mode', !!self.maximum);
-      oppRow.classList.toggle('du-max-mode',  !!opp.maximum);
-      _duApplyMaxUnit(selfRow, self, !_olIsSpectator);
-      _duApplyMaxUnit(oppRow,  opp,  false);
+    // The [L]/[R] spots + the group around the centre zone
+    const flag = z === 'monster' ? 'maximum' : 'maximumST';
+    const otherFlag = z === 'monster' ? 'maximumST' : 'maximum';
+    for(const [side, row, pre, owner] of [[self, selfRow, 'du-self-', selfOwner], [opp, oppRow, 'du-opp-', false]]){
+      const zMax  = z + 'Max';
+      const group = row.querySelector('.du-max-group');
+      const ownsTarget = _duTargetState && (_duTargetState.targetOwnerSeat === _duSeat) === (side === self);
+      for(let i=0;i<2;i++){
+        const el = _duEl(`${pre}${zMax}-${i}`);
+        const card = side[zMax] && side[zMax][i];
+        _duRenderSlot(el, card, owner, zMax, i, _duInMaxUnit(side, card));
+        el.classList.toggle('in-targeted', !!(ownsTarget && _duTargetState.targetZone === zMax && _duTargetState.targetSlot === i));
+      }
+      group.classList.toggle('du-max-mode', !!side[flag]);
+      group.classList.toggle('du-max-pad', !side[flag] && !!side[otherFlag]);
+      // A complete Maximum Monster glows as one block, never piece by piece.
+      const full = z === 'monster' && _duIsFullMaximum(side);
+      for(const cls of ['in-combat-atk','in-combat-def','in-targeted']){
+        const lit = full && !!group.querySelector('.' + cls);
+        if(lit) group.querySelectorAll('.' + cls).forEach(el => el.classList.remove(cls));
+        group.classList.toggle(cls, lit);
+      }
+      if(z === 'monster') _duApplyMaxUnit(group, side, owner);
     }
   }
-  // Reflect own Maximum-mode state on the MAX button
-  const maxBtn = _duEl('du-max-btn');
-  if(maxBtn) maxBtn.classList.toggle('on', !!self.maximum);
+  // Reflect own Maximum-mode state on the MAX buttons
+  _duEl('du-max-btn').classList.toggle('on', !!self.maximum);
+  _duEl('du-maxst-btn').classList.toggle('on', !!self.maximumST);
   // Field
   const sf = _duEl('du-self-field-0');
   const of_ = _duEl('du-opp-field-0');
@@ -5614,6 +5648,9 @@ function _duFindDrop(x, y, srcZone){
   if(srcZone === 'monster' && _duPhase === 'battle'){
     const oppMon = el.closest('[data-owner="opp"][data-zone="monster"]');
     if(oppMon) return { el: oppMon, kind:'attack', slotIdx: +oppMon.dataset.slot };
+    // The [L]/[R] pieces stand for the Maximum Monster in the centre zone.
+    const oppMax = el.closest('[data-owner="opp"][data-zone="monsterMax"]');
+    if(oppMax) return { el: oppMax, kind:'attack', slotIdx: 1 };
   }
   const deck  = el.closest('#du-self-deck');  if(deck)  return { el:deck,  kind:'pile', zone:'deck', deckPos:'top' };
   const gy    = el.closest('#du-self-gy');    if(gy)    return { el:gy,    kind:'pile', zone:'graveyard' };
@@ -5650,7 +5687,8 @@ function _duResolveDrop(x, y, iid, srcZone){
   }
   if(d.kind === 'directAttack'){
     let attackerKey = '';
-    for(const m of (_duState?.self?.monster || [])){ if(m && m.iid === iid){ attackerKey = m.cardKey || ''; break; } }
+    if(_duIsMaxPiece(_duState?.self, iid)) attackerKey = _duState.self.monster[1].cardKey;
+    else for(const m of (_duState?.self?.monster || [])){ if(m && m.iid === iid){ attackerKey = m.cardKey || ''; break; } }
     const label = attackerKey ? `⚔ Direct Attack with ${attackerKey}` : '⚔ Declare Direct Attack';
     _duCtxShow(x, y, [
       { label, fn:()=> _duEmit('attack', { attackerIid: iid, defenderSlot: null }) },
@@ -5673,6 +5711,8 @@ function _duHandleDrop(iid, srcZone, zone, slot, x, y){
   }
   // Rush Duel: a card already in a slot zone cannot be repositioned within the same zone type
   if(srcZone && srcZone === zone && zone !== 'field') return;
+  // A complete Maximum Monster never splits across the field.
+  if(_duIsMaxPiece(_duState?.self, iid)) return;
   const payload = { iid, zone };
   if(slot !== undefined) payload.slot = slot;
   // Cards dropped onto a monster zone: ask position first
@@ -5685,7 +5725,7 @@ function _duHandleDrop(iid, srcZone, zone, slot, x, y){
     return;
   }
   // Cards from hand dropped onto a spell/trap or field zone: ask activate or set
-  if((zone === 'spellTrap' || zone === 'field') && srcZone === 'hand'){
+  if((zone === 'spellTrap' || zone === 'spellTrapMax' || zone === 'field') && srcZone === 'hand'){
     _duCtxShow(x, y, [
       { label:'Activate (face-up)', fn:()=> _duEmit('move', {...payload}) },
       { label:'Set (face-down)',    fn:()=> _duEmit('move', {...payload, faceDown:true}) },
@@ -5704,7 +5744,9 @@ function _duCtxShow(x, y, items){
     const btn = document.createElement('button');
     btn.className = 'du-ctx-item';
     btn.textContent = item.label;
-    btn.addEventListener('click', ()=>{ _duCtxHide(); item.fn(); });
+    // Stop here: the document-level click handler would instantly close a follow-up
+    // menu (confirm, piece picker…) opened by item.fn().
+    btn.addEventListener('click', e=>{ e.stopPropagation(); _duCtxHide(); item.fn(); });
     ctx.appendChild(btn);
   }
   ctx.classList.remove('hidden');
@@ -5749,6 +5791,15 @@ function _duIsMaxCenter(card){
   const c = MAP.get(card.cardKey);
   return !!(c && c.maximum_atk != null);
 }
+// True for a Maximum Spell/Trap centre piece: a Spell/Trap whose [L] and [R] pieces
+// exist in the reference data. None is released yet (announced Dec 2026); this assumes
+// they will be split in 3 and named like Maximum Monsters. Until then it never matches.
+function _duIsMaxSpellTrap(card){
+  if(!card || !card.cardKey || typeof MAP === 'undefined') return false;
+  const c = MAP.get(card.cardKey);
+  return !!c && ['Spell','Trap'].includes(cardMainType(c))
+    && MAP.has(`${card.cardKey} (L)`) && MAP.has(`${card.cardKey} (R)`);
+}
 // The reference card of the center piece of a side's monster row, or null.
 function _duMaxCenter(monsterSlots){
   const centre = monsterSlots && monsterSlots[1];
@@ -5756,21 +5807,63 @@ function _duMaxCenter(monsterSlots){
   const c = MAP.get(centre.cardKey);
   return (c && c.maximum_atk != null) ? centre : null;
 }
-// A full Maximum monster = all 3 monster slots filled and the centre carries maximum_atk.
-function _duIsFullMaximum(monsterSlots){
-  if(!monsterSlots || !monsterSlots[0] || !monsterSlots[1] || !monsterSlots[2]) return false;
-  return !!_duMaxCenter(monsterSlots);
+// A complete Maximum Monster = centre piece in the centre zone + both side spots filled.
+function _duIsFullMaximum(side){
+  if(!side || !side.maximum || !side.monsterMax || !side.monsterMax[0] || !side.monsterMax[1]) return false;
+  return !!_duMaxCenter(side.monster);
+}
+// True when `iid` is one of the 3 pieces of this side's complete Maximum Monster.
+// Purely structural (like the server), so it never depends on reference data.
+function _duIsMaxPiece(side, iid){
+  if(!side || !side.monsterMax) return false;
+  const unit = [side.monsterMax[0], side.monster[1], side.monsterMax[1]];
+  return unit.every(Boolean) && unit.some(c => c.iid === iid);
+}
+function _duInMaxUnit(side, card){ return !!card && _duIsMaxPiece(side, card.iid); }
+
+// The name a Maximum piece goes by in the hand. Some pieces are treated as another
+// one there (e.g. Dynamight → "Dynamic Dino Dynamix [L]"). Card texts write [L]/[R],
+// reference titles (L)/(R): normalise to the latter.
+function _duHandPieceName(cardKey){
+  const ref = (typeof MAP !== 'undefined') ? MAP.get(cardKey) : null;
+  const m = /becomes "([^"]+)" while in the hand/.exec(ref?.condition || '');
+  return (m ? m[1] : cardKey).replace(/\[([LR])\]$/, '($1)');
+}
+
+// Maximum Summon (or 3-piece Maximum Spell/Trap placement, zone 'spellTrap') from the
+// hand: find [L] and [R], asking only when several different cards can serve as the
+// same piece.
+function _duMaximumSummon(x, y, centre, zone = 'monster'){
+  const hand = _duState?.self?.hand || [];
+  const options = side => {
+    const seen = new Set();
+    return hand.filter(c => {
+      if(_duHandPieceName(c.cardKey) !== `${centre.cardKey} (${side})` || seen.has(c.cardKey)) return false;
+      seen.add(c.cardKey);
+      return true;
+    });
+  };
+  const left = options('L'), right = options('R');
+  const missing = [!left.length && '[L]', !right.length && '[R]'].filter(Boolean);
+  if(missing.length){ _duToast(`Maximum: ${missing.join(' and ')} not in your hand`); return; }
+  const pick = (list, side, next) => {
+    if(list.length === 1){ next(list[0]); return; }
+    _duCtxShow(x, y, list.map(c => ({ label:`[${side}] ${c.cardKey}`, fn:()=> next(c) })));
+  };
+  pick(left, 'L', l => pick(right, 'R', r =>
+    _duEmit('maximumSummon', { centerIid: centre.iid, leftIid: l.iid, rightIid: r.iid, zone })));
 }
 
 // Rush Duel hand context menu: Summon (ATK face-up) or Set (DEF face-down)
 function _duShowCtxHand(e, card){
   const items = [];
-  // Maximum Summon (centre piece): drop into the middle zone + enable Maximum mode.
+  // Maximum Summon (centre piece): the 3 pieces go to the centre zone together.
   if(_duIsMaxCenter(card)){
-    items.push({ label:'Maximum Summon (center → Zone 2)', fn:()=>{
-      _duEmit('move',{iid:card.iid,zone:'monster',slot:1,position:'atk'});
-      setTimeout(()=> _duEmit('maximum',{on:true}), 60);
-    }});
+    items.push({ label:'Maximum Summon (sends your monsters to the GY)', fn:()=> _duMaximumSummon(e.clientX, e.clientY, card) });
+    items.push('---');
+  }
+  if(_duIsMaxSpellTrap(card)){
+    items.push({ label:'Place as Maximum Spell/Trap (3 pieces)', fn:()=> _duMaximumSummon(e.clientX, e.clientY, card, 'spellTrap') });
     items.push('---');
   }
   items.push(
@@ -5802,7 +5895,16 @@ function _duShowCtxHand(e, card){
 
 function _duShowCtxField(e, card, zone){
   const items = [];
-  if(zone === 'monster'){
+  if(_duInMaxUnit(_duState?.self, card)){
+    // Maximum Mode: always face-up ATK — no Defense Position, no Set.
+    const centre = _duState.self.monster[1];
+    items.push({ label:'Activate Effect', fn:()=> _duEmit('activateEffect',{iid:card.iid}) });
+    items.push({ label:'Target', fn:()=> _duEmit('target',{iid:centre.iid}) });
+    items.push('---');
+  } else if(zone === 'monsterMax'){
+    items.push({ label:'Target', fn:()=> _duEmit('target',{iid:card.iid}) });
+    items.push('---');
+  } else if(zone === 'monster'){
     if(card.faceDown){
       items.push({ label:'Flip Summon (face-up ATK)', fn:()=>{
         _duEmit('flip',{iid:card.iid});
@@ -5826,7 +5928,7 @@ function _duShowCtxField(e, card, zone){
       items.push({ label:'Reveal to opponent', fn:()=> _duEmit('reveal',{iid:card.iid}) });
     }
     items.push('---');
-  } else if(zone === 'spellTrap' || zone === 'field'){
+  } else if(zone === 'spellTrap' || zone === 'spellTrapMax' || zone === 'field'){
     if(card.faceDown){
       items.push({ label:'Flip / Activate', fn:()=> _duEmit('flip',{iid:card.iid}) });
       items.push({ label:'Target',           fn:()=> _duEmit('target',{iid:card.iid}) });
@@ -5856,7 +5958,7 @@ function _duShowCtxOppField(e, card, zone){
     { label:`Target${name}`, fn:()=> _duEmit('target', { iid: card.iid }) },
   ];
   // Take control of an opponent's monster into one of your monster zones.
-  if(zone === 'monster' && !_olIsSpectator){
+  if(zone === 'monster' && !_olIsSpectator && !_duInMaxUnit(_duState?.opp, card)){
     const confLabel = `Take control of${name || ' this monster'}?`;
     items.push('---');
     for(let slot = 0; slot < 3; slot++){
@@ -5877,6 +5979,7 @@ function _duLogCardSpan(cardKey){
 
 const _DU_ZONE_LABEL = {
   monster:'Monster Zone', spellTrap:'Spell/Trap Zone', field:'Field Zone',
+  monsterMax:'Maximum Zone', spellTrapMax:'Spell/Trap Maximum Zone',
   hand:'hand', deck:'deck', graveyard:'Graveyard', extraDeck:'Extra Deck',
 };
 // Calcul des dégâts de combat selon les règles Rush Duel.
@@ -5889,7 +5992,7 @@ function _duCalcDamage(entry){
     return c ? c[stat] : undefined;
   };
   const atkOvr = ovr(entry.attackerAtkOvr);
-  const attackerAtk = atkOvr !== undefined ? atkOvr : lookup(entry.attackerCardKey, 'atk');
+  const attackerAtk = atkOvr !== undefined ? atkOvr : lookup(entry.attackerCardKey, entry.attackerMax ? 'maximum_atk' : 'atk');
   if(attackerAtk == null) return null;
 
   if(entry.defenderSlot == null){
@@ -5907,7 +6010,7 @@ function _duCalcDamage(entry){
     return { damage: 0, note: 'No damage (equal)' };
   } else {
     const defOvr3 = ovr(entry.defenderAtkOvr);
-    const defAtk  = defOvr3 !== undefined ? defOvr3 : lookup(entry.defenderCardKey, 'atk');
+    const defAtk  = defOvr3 !== undefined ? defOvr3 : lookup(entry.defenderCardKey, entry.defenderMax ? 'maximum_atk' : 'atk');
     if(defAtk == null) return null;
     const diff = attackerAtk - defAtk;
     if(diff > 0)  return { damage: diff, victim: 'opp' };
@@ -6007,7 +6110,9 @@ function _duLogEntry(entry){
     case 'move': {
       const fromLbl = _DU_ZONE_LABEL[entry.fromZone] || entry.fromZone || '?';
       const toLbl   = _DU_ZONE_LABEL[entry.zone]     || entry.zone     || '?';
-      if(entry.cardKey){
+      if(entry.maximum){
+        html = `${who} moved Maximum Monster ${_duLogCardSpan(entry.cardKey)} → ${toLbl}`;
+      } else if(entry.cardKey){
         const posStr = entry.zone === 'monster' && entry.position ? ` (${entry.position.toUpperCase()})` : '';
         const fdStr  = entry.faceDown ? ' face-down' : '';
         html = `${who} played ${_duLogCardSpan(entry.cardKey)}${fdStr}${posStr} → ${toLbl}`;
@@ -6025,7 +6130,8 @@ function _duLogEntry(entry){
     case 'unready':       html = `${who} is no longer ready`; break;
     case 'coinToss':      html = entry.tossWinner === _duSeat ? `Coin toss: ${_duSeatName(entry.tossWinner)} won! Choose who goes first.` : `Coin toss: ${_duSeatName(entry.tossWinner)} won — waiting for their choice.`; break;
     case 'chooseFirst':   html = `${_duSeatName(entry.startSeat)} will go first`; break;
-    case 'maximum':       html = `${who} toggled Maximum mode`; break;
+    case 'maximum':       html = `${who} turned ${entry.zone === 'spellTrap' ? 'Spell/Trap ' : ''}Maximum mode ${entry.on ? 'on' : 'off'}`; break;
+    case 'maximumSummon': html = `${who} ${entry.zone === 'spellTrap' ? 'placed Maximum Spell/Trap' : 'Maximum Summoned'} ${_duLogCardSpan(entry.cardKey)}!`; break;
     case 'excavate': {
       const spans = (entry.cardKeys || []).map(_duLogCardSpan).join(', ');
       html = `${who} excavated ${spans} from the top of their deck`;
@@ -6401,6 +6507,10 @@ function _duInitBoard(){
     const on = !(_duState && _duState.self && _duState.self.maximum);
     _duEmit('maximum', { on });
   });
+  _duEl('du-maxst-btn').addEventListener('click', ()=>{
+    const on = !(_duState && _duState.self && _duState.self.maximumST);
+    _duEmit('maximum', { zone:'spellTrap', on });
+  });
 
   // Deck pile: left-click = draw 1; right-click = full menu
   _duEl('du-self-deck').addEventListener('click', ()=> _duEmit('draw',{n:1}));
@@ -6582,10 +6692,19 @@ function _duBindSocket(socket){
     }
   });
   socket.on('duel:error', data=>{
-    _duToast('Duel error: ' + (data && data.code || '?'));
+    const code = data && data.code;
+    _duToast(_DU_ERROR_TEXT[code] || 'Duel error: ' + (code || '?'));
   });
 }
 
+const _DU_ERROR_TEXT = {
+  slot_occupied:      'That zone is already occupied',
+  maximum_off:        'Turn Maximum mode on first',
+  maximum_in_play:    'Move the [L] and [R] cards away before turning Maximum mode off',
+  maximum_locked:     'A Maximum Monster cannot be split across the field',
+  maximum_no_control: 'Control of a Maximum Monster cannot change',
+  maximum_no_defense: 'A Maximum Monster cannot be in Defense Position or face-down',
+};
 function _duToast(msg){ if(typeof toast === 'function') toast(msg); }
 
 // ── Coin toss overlay ─────────────────────────────────────────────────────────
