@@ -14581,11 +14581,13 @@
       }
     ],
     "database_id": "20731",
-    "archseries": [],
+    "archseries": [
+      "Kuribot"
+    ],
     "password": null,
     "is_legend": false,
     "title": "Bikuribot",
-    "_wiki_ts": "2026-06-13T16:44:22Z",
+    "_wiki_ts": "2026-12-14T19:11:26Z",
     "card_schema_version": 2,
     "raw_name_en": "Bikuribot"
   },
@@ -15219,7 +15221,7 @@
     "condition": null,
     "effect_types": null,
     "requirement": "None",
-    "effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material).",
+    "effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your hand and/or field to the Graveyard (cannot use additional monsters as material).",
     "flavor_text": null,
     "images": [
       {
@@ -15262,7 +15264,7 @@
     "password": null,
     "is_legend": false,
     "title": "Black Magic Ritual",
-    "_wiki_ts": "2026-12-01T16:06:44Z",
+    "_wiki_ts": "2026-12-14T15:34:28Z",
     "card_schema_version": 2,
     "raw_name_en": "Black Magic Ritual (Rush Duel)"
   },
@@ -18790,7 +18792,7 @@
     "password": null,
     "is_legend": false,
     "title": "Brassdes of the Diabolic Duds",
-    "_wiki_ts": "2026-09-02T07:33:00Z",
+    "_wiki_ts": "2026-12-19T16:09:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Brassdes of the Diabolic Duds"
   },
@@ -18844,7 +18846,7 @@
     "password": null,
     "is_legend": false,
     "title": "Brassdes of the Wicked Wheels",
-    "_wiki_ts": "2026-09-29T07:06:42Z",
+    "_wiki_ts": "2026-12-20T00:11:43Z",
     "card_schema_version": 2,
     "raw_name_en": "Brassdes of the Wicked Wheels"
   },
@@ -32105,7 +32107,7 @@
     "password": null,
     "is_legend": false,
     "title": "Curtain of Sparks",
-    "_wiki_ts": "2026-11-09T16:30:32Z",
+    "_wiki_ts": "2026-12-17T22:13:59Z",
     "card_schema_version": 2,
     "raw_name_en": "Curtain of Sparks"
   },
@@ -68911,12 +68913,12 @@
       }
     ],
     "sets_kr": [],
-    "database_id": null,
+    "database_id": "24477",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Genie of the Dead Tree",
-    "_wiki_ts": "2026-11-09T16:23:49Z",
+    "_wiki_ts": "2026-12-17T22:12:46Z",
     "card_schema_version": 2,
     "raw_name_en": "Genie of the Dead Tree"
   },
@@ -85633,7 +85635,7 @@
     "images": [
       {
         "artwork": 1,
-        "file": "JespellWizard-RDSJMP-JP-NPR.png"
+        "file": "JuspellWizard-RDSJMP-JP-NPR.png"
       }
     ],
     "sets_jp": [
@@ -85654,10 +85656,13 @@
     "archseries": [],
     "password": null,
     "is_legend": false,
-    "title": "Jespell Wizard",
-    "_wiki_ts": "2024-12-06T03:16:31Z",
+    "title": "Juspell Wizard",
+    "_wiki_ts": "2026-12-14T10:21:53Z",
     "card_schema_version": 2,
-    "raw_name_en": "Jespell Wizard"
+    "former_titles": [
+      "Jespell Wizard"
+    ],
+    "raw_name_en": "Juspell Wizard"
   },
   {
     "name_ja": "ジェット・バラクーダ",
@@ -90552,11 +90557,13 @@
       }
     ],
     "database_id": "15189",
-    "archseries": [],
+    "archseries": [
+      "Kuribot"
+    ],
     "password": null,
     "is_legend": false,
     "title": "Kuribot",
-    "_wiki_ts": "2025-08-21T17:07:33Z",
+    "_wiki_ts": "2026-12-14T19:09:51Z",
     "card_schema_version": 2,
     "raw_name_en": "Kuribot"
   },
@@ -90599,11 +90606,13 @@
       }
     ],
     "database_id": "16903",
-    "archseries": [],
+    "archseries": [
+      "Kuribot"
+    ],
     "password": null,
     "is_legend": false,
     "title": "Kuribotorero",
-    "_wiki_ts": "2025-05-21T14:09:29Z",
+    "_wiki_ts": "2026-12-14T19:10:18Z",
     "card_schema_version": 2,
     "raw_name_en": "Kuribotorero"
   },
@@ -90650,11 +90659,13 @@
       }
     ],
     "database_id": "15607",
-    "archseries": [],
+    "archseries": [
+      "Kuribot"
+    ],
     "password": null,
     "is_legend": false,
     "title": "Kuribotriple",
-    "_wiki_ts": "2024-12-06T03:39:39Z",
+    "_wiki_ts": "2026-12-14T19:10:39Z",
     "card_schema_version": 2,
     "raw_name_en": "Kuribotriple"
   },
@@ -116185,12 +116196,12 @@
       }
     ],
     "sets_kr": [],
-    "database_id": null,
+    "database_id": "24476",
     "archseries": [],
     "password": null,
     "is_legend": false,
     "title": "Paletta the Foot Painter",
-    "_wiki_ts": "2026-11-09T16:15:47Z",
+    "_wiki_ts": "2026-12-17T22:11:45Z",
     "card_schema_version": 2,
     "raw_name_en": "Paletta the Foot Painter"
   },
@@ -132203,7 +132214,7 @@
     "password": null,
     "is_legend": false,
     "title": "Ritche of Hope",
-    "_wiki_ts": "2026-12-01T18:12:08Z",
+    "_wiki_ts": "2026-12-17T22:18:44Z",
     "card_schema_version": 2,
     "raw_name_en": "Ritche of Hope"
   },
@@ -143837,7 +143848,7 @@
     "password": null,
     "is_legend": false,
     "title": "Siesta Hold",
-    "_wiki_ts": "2024-12-06T08:31:45Z",
+    "_wiki_ts": "2026-12-14T19:15:12Z",
     "card_schema_version": 2,
     "raw_name_en": "Siesta Hold"
   },
@@ -143914,7 +143925,7 @@
     "password": null,
     "is_legend": false,
     "title": "Siesta Torero",
-    "_wiki_ts": "2025-09-19T18:49:04Z",
+    "_wiki_ts": "2026-12-14T19:13:14Z",
     "card_schema_version": 2,
     "raw_name_en": "Siesta Torero"
   },
@@ -173999,7 +174010,7 @@
     "password": null,
     "is_legend": false,
     "title": "Widening Whisper",
-    "_wiki_ts": "2025-01-15T15:39:44Z",
+    "_wiki_ts": "2026-12-14T20:19:47Z",
     "card_schema_version": 2,
     "raw_name_en": "Widening Whisper"
   },
@@ -177154,7 +177165,7 @@
     "password": null,
     "is_legend": false,
     "title": "Y-Dragon Head",
-    "_wiki_ts": "2026-12-01T22:12:55Z",
+    "_wiki_ts": "2026-12-19T23:52:28Z",
     "card_schema_version": 2,
     "raw_name_en": "Y-Dragon Head (Rush Duel)"
   },
@@ -178768,7 +178779,7 @@
     "password": null,
     "is_legend": false,
     "title": "Z-Metal Tank",
-    "_wiki_ts": "2026-12-01T22:13:47Z",
+    "_wiki_ts": "2026-12-19T23:52:53Z",
     "card_schema_version": 2,
     "raw_name_en": "Z-Metal Tank (Rush Duel)"
   },
@@ -179591,7 +179602,7 @@
   },
   {
     "name_ja": "ダブルタイム・ブリスシーフ",
-    "name_ja_romaji": "Daburutaimu Burisushīfu",
+    "name_ja_romaji": "Daburutaimu Burisu Shīfu",
     "attribute": null,
     "types": null,
     "card_type": "Trap",
@@ -179627,7 +179638,7 @@
     "password": null,
     "is_legend": false,
     "title": "Doubletime Bliss Thief",
-    "_wiki_ts": "2026-12-05T12:46:40Z",
+    "_wiki_ts": "2026-12-14T16:16:51Z",
     "card_schema_version": 2,
     "raw_name_en": "Doubletime Bliss Thief"
   },
@@ -179645,8 +179656,8 @@
     "materials": null,
     "condition": null,
     "effect_types": null,
-    "requirement": "TBA",
-    "effect": "TBA",
+    "requirement": "During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.",
+    "effect": "Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn.",
     "flavor_text": null,
     "images": [
       {
@@ -179667,7 +179678,7 @@
     "password": null,
     "is_legend": false,
     "title": "Felt the Virtuous Lamb",
-    "_wiki_ts": "2026-12-06T16:06:13Z",
+    "_wiki_ts": "2026-12-16T17:06:37Z",
     "card_schema_version": 2,
     "raw_name_en": "Felt the Virtuous Lamb"
   },
@@ -180080,5 +180091,801 @@
     "_wiki_ts": "2026-12-13T16:11:56Z",
     "card_schema_version": 2,
     "raw_name_en": "Slay the Contractor of the Nether Dragon"
+  },
+  {
+    "name_ja": "好機到来",
+    "name_ja_romaji": "Kōkitōrai",
+    "attribute": null,
+    "types": null,
+    "card_type": "???",
+    "property": "???",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AdventofaGoldenOpportunity-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Mokey Mokey"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Advent of a Golden Opportunity",
+    "_wiki_ts": "2026-12-14T09:59:49Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Advent of a Golden Opportunity"
+  },
+  {
+    "name_ja": "灰異の獣",
+    "name_ja_romaji": "Asshu Bīsuto",
+    "attribute": "FIRE",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AshBeast-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Ash Beast"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ash Beast",
+    "_wiki_ts": "2026-12-14T16:24:39Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ash Beast"
+  },
+  {
+    "name_ja": "灰異の獣－改－",
+    "name_ja_romaji": "Asshu Bīsuto -Neo-",
+    "attribute": "FIRE",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AshBeastNeo-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Ash Beast"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ash Beast -Neo-",
+    "_wiki_ts": "2026-12-14T16:24:58Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ash Beast -Neo-"
+  },
+  {
+    "name_ja": "灰異の獣－神－",
+    "name_ja_romaji": "Asshu Bīsuto -Teo-",
+    "attribute": "FIRE",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AshBeastTheo-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Ash Beast"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ash Beast -Theo-",
+    "_wiki_ts": "2026-12-14T16:28:21Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ash Beast -Theo-"
+  },
+  {
+    "name_ja": "灰異の獣－異－",
+    "name_ja_romaji": "Asshu Bīsuto -Zeno-",
+    "attribute": "FIRE",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AshBeastXeno-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Ash Beast"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ash Beast -Xeno-",
+    "_wiki_ts": "2026-12-14T16:25:46Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ash Beast -Xeno-"
+  },
+  {
+    "name_ja": "灰異の使役者",
+    "name_ja_romaji": "Asshu Meikā",
+    "attribute": "FIRE",
+    "types": "??? / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "AshMaker-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Ash Beast"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Ash Maker",
+    "_wiki_ts": "2026-12-14T16:30:44Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Ash Maker"
+  },
+  {
+    "name_ja": "チョー★ギャル！ クレッタ",
+    "name_ja_romaji": "Chō★Gyaru! Kuretta",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "ChoGyaruCretta-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Kyo★Gyaru"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Cho★Gyaru! Cretta",
+    "_wiki_ts": "2026-12-14T09:30:18Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Cho★Gyaru! Cretta"
+  },
+  {
+    "name_ja": "ディサイプル・オブ・ヴァンパイア",
+    "name_ja_romaji": "Disaipuru Obu Vanpaia",
+    "attribute": "DARK",
+    "types": "Zombie / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "DiscipleofVampire-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Vampire"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Disciple of Vampire",
+    "_wiki_ts": "2026-12-14T09:34:56Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Disciple of Vampire"
+  },
+  {
+    "name_ja": "緊急需要",
+    "name_ja_romaji": "Kinkyūjuyou",
+    "attribute": null,
+    "types": null,
+    "card_type": "???",
+    "property": "???",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "EmergencyDemand-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Mokey Mokey"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Emergency Demand",
+    "_wiki_ts": "2026-12-14T10:02:34Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Emergency Demand"
+  },
+  {
+    "name_ja": "絶凌竜グレイディラス",
+    "name_ja_romaji": "Zetsuryōryū Gureidirasu",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "GlaydryastheAbsoluteIceDragon-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [],
+    "password": null,
+    "is_legend": false,
+    "title": "Glaydryas the Absolute Ice Dragon",
+    "_wiki_ts": "2026-12-14T09:33:25Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Glaydryas the Absolute Ice Dragon"
+  },
+  {
+    "name_ja": "解放吟歌－ハルパアニマ",
+    "name_ja_romaji": "Ōpun Serena - Harupa Anima",
+    "attribute": "WIND",
+    "types": "Psychic / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "HarpaAnimatheOdeofLiberation-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Shaman Bandit"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Harpa Anima the Ode of Liberation",
+    "_wiki_ts": "2026-12-20T10:07:35Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Harpa Anima the Ode of Liberation"
+  },
+  {
+    "name_ja": "キョー★ギャル！ クレッタ",
+    "name_ja_romaji": "Kyō★Gyaru! Kuretta",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "KyoGyaruCretta-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Kyo★Gyaru"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Kyo★Gyaru! Cretta",
+    "_wiki_ts": "2026-12-14T09:26:26Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Kyo★Gyaru! Cretta"
+  },
+  {
+    "name_ja": "キョー★リュー！ プテルン",
+    "name_ja_romaji": "Kyō★Ryū! Puterun",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "KyoRyuPtern-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Kyo★Gyaru"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Kyo★Ryu! Ptern",
+    "_wiki_ts": "2026-12-14T09:29:11Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Kyo★Ryu! Ptern"
+  },
+  {
+    "name_ja": "キョー★リュー！ ティラ",
+    "name_ja_romaji": "Kyō★Ryū! Tira",
+    "attribute": "???",
+    "types": "Dinosaur / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "KyoRyuTyra-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Kyo★Gyaru"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Kyo★Ryu! Tyra",
+    "_wiki_ts": "2026-12-14T09:28:10Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Kyo★Ryu! Tyra"
+  },
+  {
+    "name_ja": "疾風極装のマッハヴァイオレイ",
+    "name_ja_romaji": "Shippū Kyokusō no Mahhavaiorei",
+    "attribute": "WIND",
+    "types": "Psychic / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "MahavaioraytheMelodyMakerWhirlwind-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Shaman Bandit"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Mahavaioray the Melody Maker Whirlwind",
+    "_wiki_ts": "2026-12-20T09:03:43Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Mahavaioray the Melody Maker Whirlwind"
+  },
+  {
+    "name_ja": "こみあげるもけもけ",
+    "name_ja_romaji": "Komiageru Moke Moke",
+    "attribute": null,
+    "types": null,
+    "card_type": "???",
+    "property": "???",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "MokeyMokeyEnragement-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Mokey Mokey"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Mokey Mokey Enragement",
+    "_wiki_ts": "2026-12-14T10:03:30Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Mokey Mokey Enragement"
+  },
+  {
+    "name_ja": "ひしめくもけもけ",
+    "name_ja_romaji": "Hishimeku Moke Moke",
+    "attribute": null,
+    "types": null,
+    "card_type": "???",
+    "property": "???",
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "MokeyMokeyMultitude-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Mokey Mokey"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Mokey Mokey Multitude",
+    "_wiki_ts": "2026-12-14T10:04:20Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Mokey Mokey Multitude"
+  },
+  {
+    "name_ja": "覇海風砕のアスポートレスパイレーツ",
+    "name_ja_romaji": "Hakai Fūsai no Asupōtoresu Pairētsu",
+    "attribute": "WIND",
+    "types": "Psychic / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "PirateoftheAportlessSupremeSeaWinds-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Shaman Bandit"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Pirate of the Aportless Supreme Sea Winds",
+    "_wiki_ts": "2026-12-20T09:08:18Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Pirate of the Aportless Supreme Sea Winds"
+  },
+  {
+    "name_ja": "吟風彩月のプロディジーフレーズ",
+    "name_ja_romaji": "Ginfūsaigetsu no Purodijī Furēzu",
+    "attribute": "WIND",
+    "types": "Psychic / ???",
+    "card_type": null,
+    "property": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "maximum_atk": null,
+    "materials": null,
+    "condition": null,
+    "effect_types": null,
+    "requirement": "(TBA)",
+    "effect": "(TBA)",
+    "flavor_text": null,
+    "images": [
+      {
+        "artwork": 1,
+        "file": "ProdigyPhrasetheOdetotheColorsoftheMoon-OW.png"
+      }
+    ],
+    "sets_jp": [
+      {
+        "code": "RD/KP28-JP0??",
+        "name": "Shaman Bandit of the Ensemble",
+        "rarity": ""
+      }
+    ],
+    "sets_kr": [],
+    "database_id": null,
+    "archseries": [
+      "Shaman Bandit"
+    ],
+    "password": null,
+    "is_legend": false,
+    "title": "Prodigy Phrase the Ode to the Colors of the Moon",
+    "_wiki_ts": "2026-12-14T15:35:07Z",
+    "card_schema_version": 2,
+    "raw_name_en": "Prodigy Phrase the Ode to the Colors of the Moon"
   }
 ]

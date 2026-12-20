@@ -6048,5 +6048,12 @@
     "coverImage": "RDS264-BoosterJP.png",
     "cardsPerPack": 1,
     "declaredSize": null
+  },
+  "Game Change Starter": {
+    "releaseDateJP": "April 17, 2027",
+    "packsPerBox": null,
+    "coverImage": null,
+    "cardsPerPack": null,
+    "declaredSize": null
   }
 }
